@@ -1,3 +1,20 @@
+# Review 7 — exact narration subtitles and subject footage
+
+**106 visual slots, 78 footage slots, 28 animated explanation slots, 57 distinct real sources. Maximum source assignment: twice.**
+
+155 subtitle cues preserve every word of the owner-supplied 35-paragraph script, with REHAN / ZOYA names. The original script is kept unchanged in this repository. Cue times are estimates from the owner's approximate bracket timestamps, NOT acoustically verified alignment. Each cue is editable in CONFIG.subtitleCues and the Roman Urdu cue editor (browser-local save and JSON download). 18 chapter starts now follow that script.
+
+Phone repair: system Arial fallback, contrasting canvas subtitle backing, and a mobile HTML overlay at 390px. Canvas captions are burned into exports.
+
+New screened moving sources: Egyptian camel caravan (illustration, not Arabia), Bolivian flamingos (illustration, not Kutch), fossil handling (not proven Gobi), coastal fog (not proven Namibia), and actual Great Indian Bustard. Source-location labels remain visible. A candidate Okavango time-lapse was static when inspected and was rejected. Luni, canal, Welwitschia and Okavango passages use original explanatory motion where no suitable moving source was established; no wrong species is substituted.
+
+### Licenses and credit
+All credits, source URLs, license URLs, modifications and assigned slots are in collection.json. New Pexels material uses the Pexels License. Great Indian Bustard call: Shiv's fotografia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Great_Indian_Bustard_call.webm ; https://creativecommons.org/licenses/by-sa/4.0/ . Source sound muted; trimmed/graded with overlays. Adapted material retains the same ShareAlike license; this project does not claim exclusive ownership or unrestricted licensing of that material. Review ShareAlike obligations before distributing a final combined film.
+
+New moving media adds about 3.12 MB streamed on demand. Prior active Pexels transfers total 66,903,845 bytes, with NASA/Commons media and 7,404,190-byte narration additional. Full viewing can exceed 80 MB; this is not an offline-small download. Only current/next footage is loaded. Low-resolution streams keep the repository light.
+
+Facts and script figures are owner narration, not independently verified here; captions are deliberately verbatim. Exact line sync and the full 10:17 export still need owner listening/device review. No YouTube upload has been made.
+
 # Review 6 — clip limit and phone subtitle repair
 
 Current plan: **106 slots = 74 real-footage slots + 32 animated explanation slots; 52 unique real sources, maximum two uses per source.** The source-level counts and slot starts are in collection.json / reuseAudit. Geographic footage is kept with its region; broad climate shots are marked illustrative. Salt-flat explanation uses original animation rather than mislabelled sand footage.
