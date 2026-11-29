@@ -1,3 +1,11 @@
+# Current review 7d — subject correction
+
+106 editable visuals: **73 real-footage slots + 33 original animated explanation slots, 54 distinct active real sources, maximum two assignments per source**. Previous review counts below are historical.
+
+The final Namib shots now show Namibian dunes rather than stars. Water/canal passages use new animated Luni/Indira Gandhi Canal schematics, and Okavango uses an animated delta-flow explanation instead of unrelated orbital footage. A Welwitschia schematic is explicitly labelled as an illustration, not real plant footage. All schematics are conceptual, not surveyed maps or measured reconstructions.
+
+155 verbatim Roman Urdu narration cues retain REHAN/ZOYA names. Cue times remain approximate and individually editable, not acoustically verified. Mobile 390px captions and a mixed-audio MP4 test are subject to review; full-length device export is not claimed tested.
+
 # Review 7 — exact narration subtitles and subject footage
 
 **106 visual slots, 78 footage slots, 28 animated explanation slots, 57 distinct real sources. Maximum source assignment: twice.**
