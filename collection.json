@@ -1668,6 +1668,23 @@
         15
       ],
       "visualScreening": "Source metadata checked; full visual screening pending"
+    },
+    {
+      "id": "nasa-rats",
+      "title": "NASA Desert RATS field tests, Arizona, 2004",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/KSC-04-S-00323_%28ksc_092204_desertrats%29.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:KSC-04-S-00323_(ksc_092204_desertrats).webm",
+      "credit": "NASA Kennedy Space Center",
+      "license": "Public domain / PD-USGov-NASA",
+      "licenseURL": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "start": 7,
+      "end": 15,
+      "label": "NASA DESERT RATS / ARIZONA / RESEARCH CONTEXT",
+      "bytes": 3136407,
+      "chapters": [
+        2
+      ],
+      "visualScreening": "Watched: 7–15 seconds equipment/mobility tests; original soundtrack/music excluded by muted video"
     }
   ],
   "visualSlots": [
@@ -1678,7 +1695,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Jahan pani kahani likhta hai",
+      "subtitleVerified": false
     },
     {
       "start": 5.5,
@@ -1687,7 +1706,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Pehla sawal: sehra sirf rait hai?",
+      "subtitleVerified": false
     },
     {
       "start": 11,
@@ -1696,7 +1717,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Jahan pani kahani likhta hai",
+      "subtitleVerified": false
     },
     {
       "start": 16.5,
@@ -1705,7 +1728,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Pehla sawal: sehra sirf rait hai?",
+      "subtitleVerified": false
     },
     {
       "start": 22,
@@ -1714,7 +1739,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Jahan pani kahani likhta hai",
+      "subtitleVerified": false
     },
     {
       "start": 27.5,
@@ -1723,7 +1750,9 @@
       "in": 3,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Pehla sawal: sehra sirf rait hai?",
+      "subtitleVerified": false
     },
     {
       "start": 33,
@@ -1732,7 +1761,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Rait nahin — pani ka tawazun",
+      "subtitleVerified": false
     },
     {
       "start": 39.25,
@@ -1741,7 +1772,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Barish • bukharat • zameen",
+      "subtitleVerified": false
     },
     {
       "start": 45.5,
@@ -1750,7 +1783,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Rait nahin — pani ka tawazun",
+      "subtitleVerified": false
     },
     {
       "start": 51.75,
@@ -1759,7 +1794,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Barish • bukharat • zameen",
+      "subtitleVerified": false
     },
     {
       "start": 58,
@@ -1768,7 +1805,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Rait nahin — pani ka tawazun",
+      "subtitleVerified": false
     },
     {
       "start": 64.25,
@@ -1777,7 +1816,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Barish • bukharat • zameen",
+      "subtitleVerified": false
     },
     {
       "start": 70.5,
@@ -1786,7 +1827,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Rait nahin — pani ka tawazun",
+      "subtitleVerified": false
     },
     {
       "start": 76.75,
@@ -1795,7 +1838,9 @@
       "in": 21,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Barish • bukharat • zameen",
+      "subtitleVerified": false
     },
     {
       "start": 83,
@@ -1804,16 +1849,20 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Garm, sard aur sahili sehra",
+      "subtitleVerified": false
     },
     {
       "start": 88.9,
       "chapter": 2,
-      "asset": "px28713590",
-      "in": 0.25,
+      "asset": "nasa-rats",
+      "in": 7,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Har sehra aik jaisa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 94.8,
@@ -1822,7 +1871,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Garm, sard aur sahili sehra",
+      "subtitleVerified": false
     },
     {
       "start": 100.7,
@@ -1831,7 +1882,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Har sehra aik jaisa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 106.6,
@@ -1840,7 +1893,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Garm, sard aur sahili sehra",
+      "subtitleVerified": false
     },
     {
       "start": 112.5,
@@ -1849,7 +1904,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Har sehra aik jaisa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 118.4,
@@ -1858,7 +1915,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Garm, sard aur sahili sehra",
+      "subtitleVerified": false
     },
     {
       "start": 124.3,
@@ -1867,7 +1926,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Har sehra aik jaisa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 130.2,
@@ -1876,7 +1937,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Garm, sard aur sahili sehra",
+      "subtitleVerified": false
     },
     {
       "start": 136.1,
@@ -1885,7 +1948,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Har sehra aik jaisa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 142,
@@ -1894,7 +1959,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Shumali Africa ka wasee sehra",
+      "subtitleVerified": false
     },
     {
       "start": 148.33,
@@ -1903,7 +1970,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Maqam ka naqsha — hudood tamseeli",
+      "subtitleVerified": false
     },
     {
       "start": 154.67,
@@ -1912,7 +1981,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Shumali Africa ka wasee sehra",
+      "subtitleVerified": false
     },
     {
       "start": 161,
@@ -1921,7 +1992,9 @@
       "in": 3,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Maqam ka naqsha — hudood tamseeli",
+      "subtitleVerified": false
     },
     {
       "start": 167.33,
@@ -1930,7 +2003,9 @@
       "in": 21,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Shumali Africa ka wasee sehra",
+      "subtitleVerified": false
     },
     {
       "start": 173.67,
@@ -1939,7 +2014,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Maqam ka naqsha — hudood tamseeli",
+      "subtitleVerified": false
     },
     {
       "start": 180,
@@ -1948,7 +2025,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Badalti zameen, hawa ke naqsh",
+      "subtitleVerified": false
     },
     {
       "start": 186.11,
@@ -1957,7 +2036,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
+      "subtitleVerified": false
     },
     {
       "start": 192.22,
@@ -1966,7 +2047,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Badalti zameen, hawa ke naqsh",
+      "subtitleVerified": false
     },
     {
       "start": 198.33,
@@ -1975,7 +2058,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
+      "subtitleVerified": false
     },
     {
       "start": 204.44,
@@ -1984,7 +2069,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Badalti zameen, hawa ke naqsh",
+      "subtitleVerified": false
     },
     {
       "start": 210.56,
@@ -1993,7 +2080,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
+      "subtitleVerified": false
     },
     {
       "start": 216.67,
@@ -2002,7 +2091,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Badalti zameen, hawa ke naqsh",
+      "subtitleVerified": false
     },
     {
       "start": 222.78,
@@ -2011,7 +2102,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
+      "subtitleVerified": false
     },
     {
       "start": 228.89,
@@ -2020,7 +2113,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Badalti zameen, hawa ke naqsh",
+      "subtitleVerified": false
     },
     {
       "start": 235,
@@ -2029,7 +2124,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Climate aur zameen ka badalta rishta",
+      "subtitleVerified": false
     },
     {
       "start": 241,
@@ -2038,7 +2135,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Maazi mein aik mukhtalif manzar",
+      "subtitleVerified": false
     },
     {
       "start": 247,
@@ -2047,7 +2146,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Climate aur zameen ka badalta rishta",
+      "subtitleVerified": false
     },
     {
       "start": 253,
@@ -2056,7 +2157,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Maazi mein aik mukhtalif manzar",
+      "subtitleVerified": false
     },
     {
       "start": 259,
@@ -2065,7 +2168,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Climate aur zameen ka badalta rishta",
+      "subtitleVerified": false
     },
     {
       "start": 265,
@@ -2074,7 +2179,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Pani ke gird zindagi",
+      "subtitleVerified": false
     },
     {
       "start": 270.67,
@@ -2083,7 +2190,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Tamseeli parallax manzar",
+      "subtitleVerified": false
     },
     {
       "start": 276.33,
@@ -2092,7 +2201,9 @@
       "in": 1,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Pani ke gird zindagi",
+      "subtitleVerified": false
     },
     {
       "start": 282,
@@ -2101,7 +2212,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "NASA ISS footage: Arabia / Red Sea context",
+      "subtitleVerified": false
     },
     {
       "start": 287.5,
@@ -2110,7 +2223,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Jazeerat-ul-Arab ka raitila manzar",
+      "subtitleVerified": false
     },
     {
       "start": 293,
@@ -2119,7 +2234,9 @@
       "in": 18,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "NASA ISS footage: Arabia / Red Sea context",
+      "subtitleVerified": false
     },
     {
       "start": 298.5,
@@ -2128,7 +2245,9 @@
       "in": 3,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Jazeerat-ul-Arab ka raitila manzar",
+      "subtitleVerified": false
     },
     {
       "start": 304,
@@ -2137,7 +2256,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Rang aur harkat se mahaul ki tashreeh",
+      "subtitleVerified": false
     },
     {
       "start": 309.25,
@@ -2146,7 +2267,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Din, raat aur sehra ki satah",
+      "subtitleVerified": false
     },
     {
       "start": 314.5,
@@ -2155,7 +2278,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Rang aur harkat se mahaul ki tashreeh",
+      "subtitleVerified": false
     },
     {
       "start": 319.75,
@@ -2164,7 +2289,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Din, raat aur sehra ki satah",
+      "subtitleVerified": false
     },
     {
       "start": 325,
@@ -2173,7 +2300,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Tamseeli wave diagram — field recording nahin",
+      "subtitleVerified": false
     },
     {
       "start": 331,
@@ -2182,7 +2311,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Rait ki harkat aur zindagi",
+      "subtitleVerified": false
     },
     {
       "start": 337,
@@ -2191,7 +2322,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Tamseeli wave diagram — field recording nahin",
+      "subtitleVerified": false
     },
     {
       "start": 343,
@@ -2200,7 +2333,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Rait ki harkat aur zindagi",
+      "subtitleVerified": false
     },
     {
       "start": 349,
@@ -2209,7 +2344,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Tamseeli wave diagram — field recording nahin",
+      "subtitleVerified": false
     },
     {
       "start": 355,
@@ -2218,7 +2355,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Hindustan aur Pakistan",
+      "subtitleVerified": false
     },
     {
       "start": 360.67,
@@ -2227,7 +2366,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Maqam ki nishandahi, sarhad ka daawa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 366.33,
@@ -2236,7 +2377,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Hindustan aur Pakistan",
+      "subtitleVerified": false
     },
     {
       "start": 372,
@@ -2245,7 +2388,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Maqam ki nishandahi, sarhad ka daawa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 377.67,
@@ -2254,7 +2399,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Hindustan aur Pakistan",
+      "subtitleVerified": false
     },
     {
       "start": 383.33,
@@ -2263,7 +2410,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Maqam ki nishandahi, sarhad ka daawa nahin",
+      "subtitleVerified": false
     },
     {
       "start": 389,
@@ -2272,7 +2421,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Sehra khali nahin",
+      "subtitleVerified": false
     },
     {
       "start": 395,
@@ -2281,7 +2432,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Zameen • pani • pauday • habitat",
+      "subtitleVerified": false
     },
     {
       "start": 401,
@@ -2290,7 +2443,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sehra khali nahin",
+      "subtitleVerified": false
     },
     {
       "start": 407,
@@ -2299,7 +2454,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Zameen • pani • pauday • habitat",
+      "subtitleVerified": false
     },
     {
       "start": 413,
@@ -2308,7 +2465,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Sehra khali nahin",
+      "subtitleVerified": false
     },
     {
       "start": 419,
@@ -2317,7 +2476,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Zameen • pani • pauday • habitat",
+      "subtitleVerified": false
     },
     {
       "start": 425,
@@ -2326,7 +2487,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sehra khali nahin",
+      "subtitleVerified": false
     },
     {
       "start": 431,
@@ -2335,7 +2498,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Har rang ek tamseeli layer hai",
+      "subtitleVerified": false
     },
     {
       "start": 436.5,
@@ -2344,7 +2509,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Zameen aur sabzay ka rishta",
+      "subtitleVerified": false
     },
     {
       "start": 442,
@@ -2353,7 +2520,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Har rang ek tamseeli layer hai",
+      "subtitleVerified": false
     },
     {
       "start": 447.5,
@@ -2362,7 +2531,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Zameen aur sabzay ka rishta",
+      "subtitleVerified": false
     },
     {
       "start": 453,
@@ -2371,7 +2542,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Har rang ek tamseeli layer hai",
+      "subtitleVerified": false
     },
     {
       "start": 458.5,
@@ -2380,7 +2553,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Zameen aur sabzay ka rishta",
+      "subtitleVerified": false
     },
     {
       "start": 464,
@@ -2389,7 +2564,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Tamseeli namkeen satah",
+      "subtitleVerified": false
     },
     {
       "start": 469.25,
@@ -2398,7 +2575,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Namak, pani aur khula ufaq",
+      "subtitleVerified": false
     },
     {
       "start": 474.5,
@@ -2407,7 +2586,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Tamseeli namkeen satah",
+      "subtitleVerified": false
     },
     {
       "start": 479.75,
@@ -2416,7 +2597,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Namak, pani aur khula ufaq",
+      "subtitleVerified": false
     },
     {
       "start": 485,
@@ -2425,7 +2608,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Sard sehra, pathar aur wasee faslay",
+      "subtitleVerified": false
     },
     {
       "start": 490.78,
@@ -2434,7 +2619,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Mongolia aur Cheen",
+      "subtitleVerified": false
     },
     {
       "start": 496.56,
@@ -2443,7 +2630,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sard sehra, pathar aur wasee faslay",
+      "subtitleVerified": false
     },
     {
       "start": 502.33,
@@ -2452,7 +2641,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Mongolia aur Cheen",
+      "subtitleVerified": false
     },
     {
       "start": 508.11,
@@ -2461,7 +2652,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Sard sehra, pathar aur wasee faslay",
+      "subtitleVerified": false
     },
     {
       "start": 513.89,
@@ -2470,7 +2663,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Mongolia aur Cheen",
+      "subtitleVerified": false
     },
     {
       "start": 519.67,
@@ -2479,7 +2674,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sard sehra, pathar aur wasee faslay",
+      "subtitleVerified": false
     },
     {
       "start": 525.44,
@@ -2488,7 +2685,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Mongolia aur Cheen",
+      "subtitleVerified": false
     },
     {
       "start": 531.22,
@@ -2497,7 +2696,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sard sehra, pathar aur wasee faslay",
+      "subtitleVerified": false
     },
     {
       "start": 537,
@@ -2506,7 +2707,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Junoobi Africa ka manzar",
+      "subtitleVerified": false
     },
     {
       "start": 542.71,
@@ -2515,7 +2718,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Botswana aur gird-o-nawah",
+      "subtitleVerified": false
     },
     {
       "start": 548.43,
@@ -2524,7 +2729,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Junoobi Africa ka manzar",
+      "subtitleVerified": false
     },
     {
       "start": 554.14,
@@ -2533,7 +2740,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Botswana aur gird-o-nawah",
+      "subtitleVerified": false
     },
     {
       "start": 559.86,
@@ -2542,7 +2751,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Junoobi Africa ka manzar",
+      "subtitleVerified": false
     },
     {
       "start": 565.57,
@@ -2551,7 +2762,9 @@
       "in": 1,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Botswana aur gird-o-nawah",
+      "subtitleVerified": false
     },
     {
       "start": 571.29,
@@ -2560,7 +2773,9 @@
       "in": 3,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Junoobi Africa ka manzar",
+      "subtitleVerified": false
     },
     {
       "start": 577,
@@ -2569,7 +2784,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Dhundle ufaq aur paudon ki duniya",
+      "subtitleVerified": false
     },
     {
       "start": 582.5,
@@ -2578,7 +2795,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Sahil aur sehra ka milap",
+      "subtitleVerified": false
     },
     {
       "start": 588,
@@ -2587,7 +2806,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Dhundle ufaq aur paudon ki duniya",
+      "subtitleVerified": false
     },
     {
       "start": 593.5,
@@ -2596,7 +2817,9 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sahil aur sehra ka milap",
+      "subtitleVerified": false
     },
     {
       "start": 599,
@@ -2605,7 +2828,9 @@
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
-      "graphic": "topic"
+      "graphic": "topic",
+      "subtitle": "Dhundle ufaq aur paudon ki duniya",
+      "subtitleVerified": false
     },
     {
       "start": 604.5,
@@ -2614,7 +2839,9 @@
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none"
+      "graphic": "none",
+      "subtitle": "Sahil aur sehra ka milap",
+      "subtitleVerified": false
     },
     {
       "start": 610,
@@ -2623,13 +2850,15 @@
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator"
+      "graphic": "locator",
+      "subtitle": "Ilm ka safar jaari hai",
+      "subtitleVerified": false
     }
   ],
   "delivery": {
     "pexelsStreamBytes": 69256702,
     "pexelsClipCount": 50,
-    "realClipCount": 56,
+    "realClipCount": 57,
     "streaming": "Lazy-loaded SD CORS video; 50 Pexels sources fetched HTTP200; no bulk loading on initial visit",
     "limit": "Largest streamed source 5,512,763 bytes; complete remote collection plus existing local media exceeds 80 MB. Not all clips are exact named-desert locations; illustrative labels required."
   }
