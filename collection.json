@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "Review draft; chapter timings estimated, not word aligned",
+  "status": "Deserts-themed collection assembled before final-edit integration; 18 editable topic cues. The 216 archived owner presets are not 216 rendered assets.",
   "narration": {
     "file": "geography-audio-01-2026-11-29.mp3",
     "source": "https://github.com/mohdsohailbaig786-lab/geography-audio",
@@ -31,7 +31,7 @@
       "id": "arabia-eight-scenes",
       "source": "https://github.com/mohdsohailbaig786-lab/arabia-video",
       "permission": "Owner-authorized adaptation",
-      "used": "All eight chapter frameworks, globe, map, routes, dunes, sea/glow and markers"
+      "used": "Adapted map/globe/particles/audio studio framework. Old Arabia-only chapter text and locations replaced by worldwide-desert renderer."
     },
     {
       "id": "madinah-type",
@@ -60,7 +60,7 @@
       "date": "2011-09-17",
       "license": "Public domain / PD-USGov-NASA as recorded by Commons",
       "credit": "NASA / ISS Expedition 29",
-      "use": "Red Sea chapter; moving segment 3–11 seconds",
+      "use": "Rub al-Khali chapter only, orbital Red Sea context; moving 3–11s segment",
       "bytes": 289713
     },
     {
@@ -70,7 +70,7 @@
       "date": "2011-10-21",
       "license": "Public domain / PD-USGov-NASA as recorded by Commons",
       "credit": "NASA / ISS Expedition 29",
-      "use": "Opening/closing orbital inserts; moving segment 18–26 seconds",
+      "use": "Rub al-Khali chapter only, orbital Arabia context; moving 18–26s segment",
       "bytes": 1018862
     },
     {
@@ -91,7 +91,7 @@
       "id": "new-motion",
       "source": "index.html",
       "license": "Created for owner project; not relicensing adapted owner code",
-      "use": "Parallax landforms, Urdu title, atlas reticle, light sweeps, shot cadence"
+      "use": "18 desert chapters: world globe, geographic locator, dunes, water balance, desert types, oasis, habitats, salt flats, cold terrain, fog, moving Urdu labels, sweeps/wipes"
     },
     {
       "id": "d3",
@@ -110,17 +110,430 @@
       "source": "https://fonts.google.com/noto/specimen/Noto+Nastaliq+Urdu",
       "license": "SIL Open Font License 1.1",
       "use": "Urdu chapter titles"
+    },
+    {
+      "file": "nasa-sahara-240p.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Evening_Pass_over_the_Sahara_Desert_and_the_Middle_East.ogv",
+      "officialSource": "https://eol.jsc.nasa.gov/beyondthephotography/crewearthobservationsvideos/Africa.htm",
+      "license": "Public domain / NASA crew Earth observations",
+      "credit": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center; ISS Expedition 29 crew",
+      "date": "2011-10-06",
+      "bytes": 451169,
+      "use": "Sahara chapter, 3–7 seconds only; cards and later Middle East section excluded"
+    },
+    {
+      "file": "teri-sands-cc0-240p.webm",
+      "source": "https://commons.wikimedia.org/wiki/File:Teri_sands.webm",
+      "license": "CC0 1.0 Universal",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "L. Shyamal, Teri sands, CC0",
+      "bytes": 3042814,
+      "use": "General sand/vegetation illustration only, 1–14s. Actual location Tamil Nadu; NEVER labeled as Sahara/Thar/Gobi/Kalahari/Namib. Muted."
     }
   ],
-  "rightsCaveat": "Official NASA sites failed through the browser network on repeated attempts; per-file Commons PD evidence checked, but NASA official per-clip verification remains unresolved. No NASA endorsement implied.",
+  "rightsCaveat": "Official NASA FAQ now verified: astronaut photographs and videos may be used freely; acknowledge Earth Science and Remote Sensing Unit, NASA Johnson Space Center, do not imply endorsement. Sahara clip identified on official Africa video page; the two Arabia files have Commons PD-USGov-NASA per-file records plus the NASA crew-media policy. No NASA logos/people used.",
   "starts": [
     0,
-    35.18,
-    119.06,
-    205.65,
-    292.24,
-    376.13,
-    446.48,
-    549.31
-  ]
+    33,
+    83,
+    142,
+    180,
+    235,
+    265,
+    282,
+    304,
+    325,
+    355,
+    389,
+    431,
+    464,
+    485,
+    537,
+    577,
+    610
+  ],
+  "chapters": [
+    {
+      "start": 0,
+      "name": "SEHRA",
+      "urdu": "صحرا کی دنیا",
+      "mode": "globe",
+      "center": [
+        15,
+        22
+      ]
+    },
+    {
+      "start": 33,
+      "name": "KAMI-E-AAB",
+      "urdu": "پانی کا توازن",
+      "mode": "climate",
+      "center": [
+        20,
+        20
+      ]
+    },
+    {
+      "start": 83,
+      "name": "SEHRA KI AQSAAM",
+      "urdu": "صحرا کی اقسام",
+      "mode": "types",
+      "center": [
+        25,
+        25
+      ]
+    },
+    {
+      "start": 142,
+      "name": "SAHARA",
+      "urdu": "صحرائے صحارا",
+      "mode": "map",
+      "center": [
+        13,
+        24
+      ]
+    },
+    {
+      "start": 180,
+      "name": "RAIT AUR PATHAR",
+      "urdu": "ریت اور پتھر",
+      "mode": "dunes",
+      "center": [
+        13,
+        24
+      ]
+    },
+    {
+      "start": 235,
+      "name": "BADALTA SAHARA",
+      "urdu": "بدلتا صحارا",
+      "mode": "green",
+      "center": [
+        13,
+        23
+      ]
+    },
+    {
+      "start": 265,
+      "name": "NAKHLISTAN",
+      "urdu": "نخلستان",
+      "mode": "oasis",
+      "center": [
+        10,
+        25
+      ]
+    },
+    {
+      "start": 282,
+      "name": "RUB AL-KHALI",
+      "urdu": "ربع الخالی",
+      "mode": "orbital",
+      "center": [
+        50,
+        21
+      ]
+    },
+    {
+      "start": 304,
+      "name": "GARAM HAWA",
+      "urdu": "صحرا کی آب و ہوا",
+      "mode": "dunes",
+      "center": [
+        50,
+        21
+      ]
+    },
+    {
+      "start": 325,
+      "name": "GOONJTE TEELAY",
+      "urdu": "گونجتے ٹیلے",
+      "mode": "waves",
+      "center": [
+        50,
+        21
+      ]
+    },
+    {
+      "start": 355,
+      "name": "THAR",
+      "urdu": "صحرائے تھر",
+      "mode": "map",
+      "center": [
+        70,
+        27
+      ]
+    },
+    {
+      "start": 389,
+      "name": "ZINDAGI KA NIZAM",
+      "urdu": "صحرا میں زندگی",
+      "mode": "habitat",
+      "center": [
+        70,
+        27
+      ]
+    },
+    {
+      "start": 431,
+      "name": "BADALTA THAR",
+      "urdu": "بدلتا تھر",
+      "mode": "green",
+      "center": [
+        70,
+        27
+      ]
+    },
+    {
+      "start": 464,
+      "name": "RANN OF KUTCH",
+      "urdu": "رن کچھ",
+      "mode": "salt",
+      "center": [
+        70,
+        24
+      ]
+    },
+    {
+      "start": 485,
+      "name": "GOBI",
+      "urdu": "صحرائے گوبی",
+      "mode": "cold",
+      "center": [
+        104,
+        42
+      ]
+    },
+    {
+      "start": 537,
+      "name": "KALAHARI",
+      "urdu": "صحرائے کالاہاری",
+      "mode": "habitat",
+      "center": [
+        23,
+        -23
+      ]
+    },
+    {
+      "start": 577,
+      "name": "NAMIB",
+      "urdu": "صحرائے نمیب",
+      "mode": "fog",
+      "center": [
+        15,
+        -24
+      ]
+    },
+    {
+      "start": 610,
+      "name": "IKHTITAM",
+      "urdu": "ہر صحرا ایک دنیا",
+      "mode": "globe",
+      "center": [
+        20,
+        5
+      ]
+    }
+  ],
+  "officialNASATerms": "https://esrs.jsc.nasa.gov/FAQ/",
+  "engineSources": {
+    "desertRenderer": "function renderBase(){c.setTransform(.75,0,0,.75,0,0);c.globalAlpha=1;c.globalCompositeOperation='source-over';c.clearRect(0,0,W,H);c.fillStyle=CONFIG.ink;c.fillRect(0,0,W,H);let i=FILM.starts.reduce((a,s,j)=>t>=s?j:a,0),u=t-FILM.starts[i],ch=CONFIG.chapters[i],shot=Math.floor(u/CONFIG.shotSeconds),b=u%CONFIG.shotSeconds,mode=ch.mode;\nif(i!==prevScene){prevScene=i;updateCaptions(i);can.setAttribute('aria-label',SCENES[i][0]+': '+SCENES[i][1])}if(!ready){text('SEHRA / ATLAS',640,330,60);text('Geography load ho rahi hai…',640,400,24);return}\nc.save();c.beginPath();c.rect(0,135,W,410);c.clip();c.translate(Math.sin(t*.16)*7,Math.cos(t*.2)*5);\nif(mode==='globe'){let p=d3.geoOrthographic().rotate([-20-t*.4,-12,-8]).scale(shot%2?390:290+u*8).translate([640,350]);let path=d3.geoPath(p,c);c.beginPath();path({type:'Sphere'});c.fillStyle='#103843';c.fill();c.strokeStyle='#74d7de66';c.stroke();c.beginPath();path(land110);c.fillStyle='#6d7560';c.fill();c.beginPath();path(d3.geoGraticule10());c.strokeStyle='#b6cec133';c.stroke();stars(t);if(i===0&&u<5){c.fillStyle='#061322bb';c.fillRect(120,220,1040,160);text('JAHAN BARISH KAM HOTI HAI…',640,300,45,'#fff4d2');text('SEHRA • EK ZINDA DUNIYA',640,347,23,CONFIG.gold)}}\nelse {let p=d3.geoMercator().center(ch.center).scale(ch.scale*(1+.035*Math.sin(t*.1)+.05*(b/6))).translate([640,345]);let path=d3.geoPath(p,c);c.fillStyle=mode==='cold'?'#122c40':'#0c2835';c.fillRect(-20,120,W+40,440);for(let f of countries){c.beginPath();path(f);c.fillStyle=mode==='cold'?'#65777a':'#616953';c.fill();c.strokeStyle='#c9d4bb44';c.lineWidth=.7;c.stroke()}c.beginPath();path(d3.geoGraticule10());c.strokeStyle='#a5c6c322';c.stroke();let xy=p(ch.center);glow(xy[0],xy[1],95+Math.sin(t)*10,'#efc86744');c.strokeStyle=CONFIG.gold;c.lineWidth=2;c.beginPath();c.arc(xy[0],xy[1],18+(u*10)%65,0,TAU);c.stroke();text('ATLAS / '+ch.center[0]+'°, '+ch.center[1]+'°',970,505,16,'#eff0dd');\nif(mode==='orbital'){drawFootage(shot%2?5:0);c.fillStyle='#061322aa';c.fillRect(20,465,630,55);text('NASA ISS • ARABIA / RED SEA CONTEXT',40,499,19,'#fff4d2','left')}\nif(mode==='climate'||mode==='types'){c.fillStyle='#071727ed';c.fillRect(85,175,1110,325);let words=mode==='types'?['GARM','SARD','SAHILI']:['BARISH','BUKHARAT','ZAMEEN'];words.forEach((s,j)=>{let x=270+j*370;glow(x,305,80+Math.sin(t+j)*10,['#d29b4b66','#72b9e166','#9dbc7d66'][j]);text(s,x,320,36,'#fff0cf');for(let n=0;n<10;n++){let y=195+((t*(mode==='types'?12:40)+n*29+j*13)%270);c.strokeStyle='#98d9e788';c.beginPath();c.moveTo(x-75+n*16,y);c.lineTo(x-75+n*16,y+9);c.stroke()}})}\nlet terrain=['dunes','green','oasis','waves','habitat','salt','cold','fog'].includes(mode)||shot%3===2&&mode==='map';if(terrain){let g=c.createLinearGradient(0,140,0,550);g.addColorStop(0,mode==='cold'?'#7895a1':'#423f36');g.addColorStop(1,'#0c2431');c.fillStyle=g;c.fillRect(0,140,W,410);for(let layer=0;layer<5;layer++){c.beginPath();c.moveTo(-30,560);for(let x=-30;x<W+60;x+=24){let y=290+layer*49+Math.sin((x+t*(8+layer*7))/(mode==='cold'?72:155)+layer)*((mode==='salt'?5:24)+layer*3);c.lineTo(x,y)}c.lineTo(W+40,560);c.fillStyle=(mode==='green'||mode==='habitat'||mode==='oasis'?['#778468','#607252','#465e49','#304a40','#1c3436']:mode==='cold'?['#a2aaa1','#869493','#647c80','#44616d','#2c4658']:['#c1a16c','#a3855c','#7b674d','#534e43','#343e3d'])[layer];c.fill()}\nif(mode==='oasis'){c.fillStyle='#528b8a';c.beginPath();c.ellipse(680,454,200+Math.sin(t)*6,24,0,0,TAU);c.fill();rays(t)}if(mode==='habitat'||mode==='green'){for(let n=0;n<27;n++){let x=(n*71+t*3)%W,y=405+n%4*30;c.strokeStyle='#afc58088';c.lineWidth=2;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+Math.sin(t+n)*7,y-25,x+9,y-34);c.stroke()}}if(mode==='waves'){for(let n=0;n<3;n++){c.beginPath();for(let x=80;x<1200;x+=8){let y=300+n*62+Math.sin(x*.021-t*3+n)*22;x===80?c.moveTo(x,y):c.lineTo(x,y)}c.strokeStyle='#e2c47e99';c.lineWidth=2;c.stroke()}}if(mode==='fog'){for(let n=0;n<6;n++){c.fillStyle='#c7d9d218';c.fillRect(-100+(t*13+n*100)%250,230+n*38,1400,22)}}text('TAMSEELI MANZAR / NOT A SURVEY',40,515,15,'#f1e6cb','left')}\n}\nfor(let a of particles){c.fillStyle='#edd9a266';c.fillRect((a.x+t*a.v*12)%W,150+(a.y+t*a.v)%380,a.s*2,a.s)}c.restore();\n// Adapted Satr-e-Noor diagonal wipe; alternate with a directional light sweep and map match cuts.\nif(b<.5&&shot>0){c.save();c.beginPath();c.rect(0,135,W,410);c.clip();if(shot%3===0){let x=-W+b*W*5;c.fillStyle='#cfb17b';c.beginPath();c.moveTo(x,135);c.lineTo(x+440,135);c.lineTo(x+200,545);c.lineTo(x-240,545);c.fill()}else if(shot%3===1){c.globalAlpha=.23*(1-b/.5);c.fillStyle='#d5f3ff';c.fillRect(b*W*2,135,170,410)}c.restore()}\nc.save();c.globalAlpha=.13;c.drawImage(grain,-(t*25)%100,130,1400,420);c.restore();let vig=c.createRadialGradient(640,340,190,640,340,700);vig.addColorStop(0,'transparent');vig.addColorStop(1,'#03101acc');c.fillStyle=vig;c.fillRect(0,135,W,410);\nc.fillStyle='#061322';c.fillRect(0,0,W,135);c.fillRect(0,545,W,175);text('SEHRA / WORLD DESERT ATLAS',40,40,16,CONFIG.gold,'left');text(String(i+1).padStart(2,'0')+' / '+CONFIG.chapters.length,1240,40,16,CONFIG.gold,'right');c.direction='rtl';c.textAlign='right';c.font='500 35px \"Noto Nastaliq Urdu\",serif';c.fillStyle='#fff1d8';c.fillText(CONFIG.urdu[i],1210+Math.sin(t*.2)*5,105);c.direction='ltr';text(SCENES[i][0],45,108,25,CONFIG.gold,'left');text(SCENES[i][1],45,595,36,'#fff1d8','left');text(SCENES[i][2],45,641,23,'#b8d6d7','left');text('SHOT '+(shot+1)+' / '+mode.toUpperCase(),45,685,15,CONFIG.gold,'left');c.fillStyle='#b89e5e';c.fillRect(0,716,W*clamp(t/duration()),4);if(recording){$('export-progress').textContent=(recordTest?'TEST • ':'EXPORT • ')+fmt(audio.currentTime)+' / '+fmt(recordLimit)+' • tab khula rakhein';if(audio.currentTime>=recordLimit)finishRecording(false)}$('clock').textContent=fmt(t)+' / '+fmt(duration());$('seek').value=t;can.dataset.chapter=i;can.dataset.time=t.toFixed(2);can.dataset.audioDuration=audio?.duration||0}\n",
+    "presets": {
+      "starts": [
+        0,
+        33,
+        83,
+        142,
+        180,
+        235,
+        265,
+        282,
+        304,
+        325,
+        355,
+        389,
+        431,
+        464,
+        485,
+        537,
+        577,
+        610
+      ],
+      "duration": 616.96,
+      "shotSeconds": 6,
+      "gold": "#ffd45b",
+      "ink": "#061322",
+      "urdu": [
+        "صحرا کی دنیا",
+        "پانی کا توازن",
+        "صحرا کی اقسام",
+        "صحرائے صحارا",
+        "ریت اور پتھر",
+        "بدلتا صحارا",
+        "نخلستان",
+        "ربع الخالی",
+        "صحرا کی آب و ہوا",
+        "گونجتے ٹیلے",
+        "صحرائے تھر",
+        "صحرا میں زندگی",
+        "بدلتا تھر",
+        "رن کچھ",
+        "صحرائے گوبی",
+        "صحرائے کالاہاری",
+        "صحرائے نمیب",
+        "ہر صحرا ایک دنیا"
+      ],
+      "chapters": [
+        {
+          "center": [
+            15,
+            22
+          ],
+          "scale": 350,
+          "mode": "globe"
+        },
+        {
+          "center": [
+            20,
+            20
+          ],
+          "scale": 300,
+          "mode": "climate"
+        },
+        {
+          "center": [
+            25,
+            25
+          ],
+          "scale": 280,
+          "mode": "types"
+        },
+        {
+          "center": [
+            13,
+            24
+          ],
+          "scale": 1350,
+          "mode": "map"
+        },
+        {
+          "center": [
+            13,
+            24
+          ],
+          "scale": 1600,
+          "mode": "dunes"
+        },
+        {
+          "center": [
+            13,
+            23
+          ],
+          "scale": 1400,
+          "mode": "green"
+        },
+        {
+          "center": [
+            10,
+            25
+          ],
+          "scale": 1700,
+          "mode": "oasis"
+        },
+        {
+          "center": [
+            50,
+            21
+          ],
+          "scale": 2200,
+          "mode": "orbital"
+        },
+        {
+          "center": [
+            50,
+            21
+          ],
+          "scale": 2400,
+          "mode": "dunes"
+        },
+        {
+          "center": [
+            50,
+            21
+          ],
+          "scale": 2000,
+          "mode": "waves"
+        },
+        {
+          "center": [
+            70,
+            27
+          ],
+          "scale": 2500,
+          "mode": "map"
+        },
+        {
+          "center": [
+            70,
+            27
+          ],
+          "scale": 2600,
+          "mode": "habitat"
+        },
+        {
+          "center": [
+            70,
+            27
+          ],
+          "scale": 2300,
+          "mode": "green"
+        },
+        {
+          "center": [
+            70,
+            24
+          ],
+          "scale": 3100,
+          "mode": "salt"
+        },
+        {
+          "center": [
+            104,
+            42
+          ],
+          "scale": 1350,
+          "mode": "cold"
+        },
+        {
+          "center": [
+            23,
+            -23
+          ],
+          "scale": 1600,
+          "mode": "habitat"
+        },
+        {
+          "center": [
+            15,
+            -24
+          ],
+          "scale": 2400,
+          "mode": "fog"
+        },
+        {
+          "center": [
+            20,
+            5
+          ],
+          "scale": 300,
+          "mode": "globe"
+        }
+      ],
+      "audio": "geography-audio-01-2026-11-29.mp3",
+      "nasa": "nasa-red-sea-240p.webm",
+      "nasaNight": "nasa-arabia-night-240p.webm"
+    },
+    "sound": "\n// Original procedural score and SFX, composed for this project; CC0-1.0.\nlet soundBus,scoreBus,ambBus,voiceMeter,voiceData,soundNodes=[],soundBeat=-1,lastChord=-1;\nfunction makeSoundDesign(){if(soundBus)return;soundBus=ac.createGain();soundBus.gain.value=0;soundBus.connect(mainMix);scoreBus=ac.createGain();scoreBus.gain.value=.025;scoreBus.connect(soundBus);ambBus=ac.createGain();ambBus.gain.value=.012;ambBus.connect(soundBus);let notes=[110,130.8128,164.8138];for(let k=0;k<3;k++){let o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=notes[k];g.gain.value=.24;o.connect(g).connect(scoreBus);o.start();soundNodes.push(o)}let buf=ac.createBuffer(1,ac.sampleRate*3,ac.sampleRate),d=buf.getChannelData(0),seed=771;for(let i=0;i<d.length;i++){seed=(seed*16807)%2147483647;d[i]=seed/1073741824-1}let wind=ac.createBufferSource(),filter=ac.createBiquadFilter();wind.buffer=buf;wind.loop=true;filter.type='lowpass';filter.frequency.value=420;wind.connect(filter).connect(ambBus);wind.start();soundNodes.push({wind,filter,buf});}\nfunction soundFrame(){if(!ac||!soundBus)return;let active=running&&$('sound-on').checked;soundBus.gain.setTargetAtTime(active?.6:0,ac.currentTime,.18);if(!active)return;let rms=0;if(voiceMeter){voiceMeter.getByteTimeDomainData(voiceData);for(let x of voiceData)rms+=((x-128)/128)**2;rms=Math.sqrt(rms/voiceData.length)}scoreBus.gain.setTargetAtTime(rms>.012?.018:.055,ac.currentTime,.15);let i=FILM.starts.reduce((a,s,j)=>t>=s?j:a,0),ch=Math.floor(t/16),chords=[[110,130.8128,164.8138],[87.3071,110,130.8128],[130.8128,164.8138,196],[97.9989,123.4708,146.8324]];if(ch!==lastChord){lastChord=ch;soundNodes.slice(0,3).forEach((o,k)=>o.frequency.setTargetAtTime(chords[ch%4][k],ac.currentTime,1.4))}let noise=soundNodes[3];noise.filter.frequency.setTargetAtTime(i===5?850:i===3?300:420,ac.currentTime,.5);ambBus.gain.setTargetAtTime((i===3?.025:i===5?.018:.008)*(1+.3*Math.sin(t*.8)),ac.currentTime,.2);let beat=Math.floor(t/CONFIG.shotSeconds);if(beat!==soundBeat){soundBeat=beat;let s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=noise.buf;f.type='bandpass';f.frequency.setValueAtTime(400,ac.currentTime);f.frequency.exponentialRampToValueAtTime(1800,ac.currentTime+.28);g.gain.setValueAtTime(.001,ac.currentTime);g.gain.linearRampToValueAtTime(.04,ac.currentTime+.13);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.45);s.connect(f).connect(g).connect(soundBus);s.start();s.stop(ac.currentTime+.5)}}\n",
+    "baseArabia": "<!doctype html><html lang=\"ur-Latn\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Arabia • Wo Peninsula Jisne Tareekh Badal Di</title><style>*{box-sizing:border-box}body{margin:0;background:#050e0e;color:#e6dfc9;font:14px system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:20px}header{display:flex;justify-content:space-between;align-items:center;margin:8px 0 18px;letter-spacing:3px;font-size:11px;color:#c5ac70}.stage{position:relative;width:100%;aspect-ratio:16/9;background:#020808;overflow:hidden;border:1px solid #324538;box-shadow:0 20px 90px #000}canvas{display:block;width:100%;height:100%}.stage:fullscreen{width:100vw;height:100vh;border:0;display:grid;place-items:center;background:#000}.stage:fullscreen canvas{width:min(100vw,177.777vh);height:min(100vh,56.25vw)}.panel{padding:20px 0;display:grid;gap:14px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}button,select,input::file-selector-button{font:inherit;background:#133d32;color:#f5e6bd;border:1px solid #54735a;border-radius:5px;padding:11px 15px;cursor:pointer}button:disabled{opacity:.4;cursor:wait}input[type=range]{width:100%;accent-color:#d1b46d}input[type=file]{max-width:100%;font:inherit;color:#b7c5b9}label{color:#c2b58e}#status{color:#a6c9b5;min-height:20px;font-size:13px}small,p{color:#8fa79c;line-height:1.8}details{border-top:1px solid #284235;padding-top:16px}a{color:#c9b777}.nudge{display:flex;gap:8px;align-items:center}#clock{font-variant-numeric:tabular-nums;min-width:110px}.badge{color:#96baa6;border:1px solid #365646;padding:6px;font-size:10px;letter-spacing:1px}@media(max-width:500px){main{padding:10px}header{letter-spacing:1px;font-size:9px}.panel{padding-top:14px}button,select{padding:10px;font-size:12px}.row{gap:8px}small{font-size:11px}}:focus-visible{outline:2px solid #f0cf79;outline-offset:3px}.stage{container-type:inline-size}.captions{position:absolute;z-index:3;left:0;right:0;bottom:1%;padding:1.4% 4%;min-height:26%;background:linear-gradient(0deg,#03110ff5 75%,#03110fdd);border-top:1px solid #c6a95988;pointer-events:none;text-shadow:0 2px 4px #000;display:flex;flex-direction:column;justify-content:center;gap:5px}.cap-kicker{font-size:clamp(9px,1.5cqw,20px);color:#e8cb7d;letter-spacing:2px}.cap-title{font:bold clamp(17px,3.1cqw,40px)/1.15 Georgia,serif;color:#ffdfa0}.cap-sub{font-size:clamp(12px,2.3cqw,29px);color:#aef2cb;line-height:1.25}.caption-enter{animation:captionIn .45s ease-out}@keyframes captionIn{from{transform:translateY(8px)}to{transform:translateY(0)}}.export-box{border:1px solid #857342;padding:14px;border-radius:6px;background:#0a241e}.export-box strong{color:#f4d991}.export-box a{display:inline-block;padding:12px;background:#dac07d;color:#061b14;border-radius:4px;font-weight:bold}.export-box small{display:block}#export-progress{color:#b5efcc;font-variant-numeric:tabular-nums;margin:10px 0}[hidden]{display:none!important}</style></head><body><main><header><span>FIKR-E-AKHIRAT / ATLAS FILMS</span><span>ARABIA — 01</span></header><div class=\"stage\" id=\"stage\"><canvas id=\"film\" width=\"1280\" height=\"720\" role=\"img\" aria-label=\"IBTIDA: Arabia\"></canvas><div id=\"captions\" class=\"captions\" aria-live=\"polite\"><span id=\"cap-kicker\" class=\"cap-kicker\">IBTIDA</span><span id=\"cap-title\" class=\"cap-title\">Ek zameen. Kai sadiyon ki kahani.</span><span id=\"cap-sub\" class=\"cap-sub\">Wo Peninsula Jisne Tareekh Badal Di</span></div></div><section class=\"panel\"><div class=\"row\"><button id=\"play\">Chalayein ▶</button><button id=\"restart\">Dobarah ↺</button><button id=\"preview\">Bina audio preview</button><button id=\"full\">Sirf film ⛶</button><span id=\"clock\">00:00 / 03:48</span></div><input id=\"seek\" aria-label=\"Film timeline\" type=\"range\" min=\"0\" max=\"228\" step=\"0.1\" value=\"0\"><div class=\"row\"><label>Awaaz <select id=\"sound\" aria-label=\"Music and sound effects\"><option value=\"all\">MUSIC ON + SFX</option><option value=\"sfx\">MUSIC OFF · SFX ON</option><option value=\"off\">SAB AAWAAZ OFF</option></select></label><label><input type=\"checkbox\" id=\"footage-on\" checked> NASA clips ON</label><span class=\"badge\" id=\"mode\">TIMER PREVIEW</span></div><div class=\"row\"><label for=\"file\">Audio file choose karein</label><input id=\"file\" type=\"file\" accept=\"audio/*,.opus,.mp3,.m4a,.aac,.wav,.ogg\"></div><div class=\"export-box\"><strong>Apni film ki video file banayein</strong><div class=\"row\"><button id=\"export\" hidden>Video download karein</button><button id=\"test-export\" hidden>5 sec test export</button><button id=\"cancel-export\" hidden>Export rokein</button></div><p id=\"export-hint\">Pehle voiceover audio choose karein. Audio file paste bhi kar sakte hain.</p><div id=\"export-progress\" role=\"status\" aria-live=\"polite\"></div><a id=\"download\" hidden>Video file download karein</a><small>Export real time mein hota hai (3–4 minute). Tab khula aur screen ON rakhein. Low-end phone par frames drop ho sakte hain: pehle 5 sec test karein. MP4 support ho to MP4, warna WebM milega — YouTube WebM seedha accept karta hai. Na chale to Sirf film se screen-record karein. NASA clips OFF karne se kamzor phone par load kam hoga.</small></div><small>WhatsApp voice note (.opus): file picker mein Internal storage → Android/media/com.whatsapp/WhatsApp/Media/WhatsApp Voice Notes kholein (purane phone: WhatsApp/Media/WhatsApp Voice Notes). Date se sort karke sab se nayi .opus file chunein. Zarurat ho to WhatsApp se pehle file storage mein save karein. File upload nahin hoti.</small><div class=\"row\"><span>Scene sync</span><div class=\"nudge\"><button id=\"minus\" aria-label=\"Visual timeline minus 0.25 seconds\">−0.25s</button><output id=\"offset\">+0.00s</output><button id=\"plus\" aria-label=\"Visual timeline plus 0.25 seconds\">+0.25s</button></div><small>+ se tasveer audio se aage hoti hai.</small></div><div id=\"status\" role=\"status\" aria-live=\"polite\">Asli geography tayyar. Audio choose karein ya Bina audio preview.</div></section><details><summary>Recording aur timing guide</summary><p>Landscape mein kholein → audio choose karein → Chalayein → Sirf film → screen-record karein. Browser ki sound recording pehle test karein. Music band karne ke liye MUSIC OFF · SFX ON ya SAB AAWAAZ OFF chunein. Local audio sirf isi browser mein rehta hai; upload nahin hota. Video download karein se audio ke saath file banayein; 5 sec test pehle karein.</p><p>Repo root mein voiceover.mp3, voiceover.m4a ya voiceover.ogg ya voiceover.opus rakhne par woh khud load hota hai. index.html ke JavaScript ke shuru mein FILM timing config hai: starts seconds mein hain. Exact voiceover ke mutabiq starts badlein. Preview 228 sec; voiceover ho to uski duration master clock hai. Aakhri scene audio khatam hone tak rehta hai. Agar audio 203 sec se chhota ho to baad ke scenes ke starts bhi kam karein.</p><p>Natural Earth coastlines; aaj ki sarhadain sirf geographic reference hain, tareekhi siyasi hudood nahin. 25 lakh sq km script mein diya gaya estimate hai; isay definitive peninsula area na samjhein. YouTube par publish karne se pehle voiceover aur is caption ka raqba verify karein. Ridges, raaste, reef colors aur underwater zarraat illustrative hain, scientific survey ya exact historical routes nahin. Uhud aur Khandaq pins ilaqai context hain. Na chehray, na insani ya jandaar ashkaal.</p><p>Browser export MP4/WebM support par depend karta hai; screen recording fallback bhi hai. Internet pehli geography/CDN loading ke liye chahiye. Tab chhupne par playback rukta hai. Low-end phone par performance aur screen-recorded audio ko apne device par test karein. Geography: Natural Earth public domain via world-atlas; rendering: D3 + topojson-client (ISC). <a href=\"https://github.com/topojson/world-atlas\">Data credits</a>.</p><p>Satellite textures (public domain): <a href=\"https://commons.wikimedia.org/wiki/File:Arabian_Peninsula_(MODIS_2019-12-09).jpg\">NASA MODIS Arabia</a>; <a href=\"https://commons.wikimedia.org/wiki/File:Rub%E2%80%99_al_Khali-Empty_Quarter-2001.jpg\">NASA Landsat 7 Rub al-Khali</a> (false colour); <a href=\"https://commons.wikimedia.org/wiki/File:Red_Sea_37.95521E_21.41271N.jpg\">NASA World Wind Red Sea</a>. Atmospheric textures, not georeferenced scientific overlays. No NASA endorsement.</p><p>Mazeed public-domain NASA tasaveer: Apollo 17 Blue Marble; ISS-49 Arabia star trails; Rub-al-Khali 800 (false colour); ISS064 Red Sea reefs. Teen local NASA ISS clips: night orbit (8 sec loop), Western Europe to Arabia (Arabia segment 18–26 sec), Red Sea day pass (3–11 sec). Sirf aik clip ek waqt decode hoti hai; na load ho to film phir bhi chalti hai. Clips ko NASA clips OFF se band kar sakte hain. Sources, credit aur licenses: <a href=\"ASSETS.md\">asset register</a>. NASA endorsement implied nahin.</p></details></main><script src=\"https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js\"></script><script src=\"https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js\"></script><script>\n// ═══ TIMING CONFIG — EDIT ALL SCENE STARTS HERE (SECONDS) ═══\nconst FILM={starts:[0,13,44,76,108,139,165,203],previewDuration:228};\n// Audio is the master clock. Positive sync offset advances visuals. Do not scale timings automatically.\nconst SCENES=[['IBTIDA','Arabia','Wo Peninsula Jisne Tareekh Badal Di'],['JAZEERAT-UL-ARAB','Teen samundaron ke darmiyan','Arabia — raaston aur rishton ki sarzameen'],['HIJAZ','Paharon ke saaye mein','Makkah al-Mukarramah · Madinah Munawwarah'],['RUB AL-KHALI','Rait ka be-kinara samandar','Khamoshi, garmi aur wasee sehra'],['TIJARATI RAASTE','Raaste jo duniya ko jorte thay','Yemen → Hijaz → Sham aur Misr'],['BAHR-E-AHMAR','Sahil ke neeche ek aur duniya','Rang, roshni aur samundar ki gehraai'],['TAREEKHI MAQAMAT','Zameen jo tareekh ki gawah hai','Badr · Uhud · Khandaq'],['IKHTITAM','Geography — Tareekh ki Chaabi','FIKR-E-AKHIRAT | Ilm ka safar jaari rakhein']];\nconst $=id=>document.getElementById(id),can=$('film'),c=can.getContext('2d'),W=1280,H=720,TAU=Math.PI*2,gold='#ddc282',mint='#8bdab6';let mainMix,recordDest,voiceSource,voiceElement,recorder,recording=false,recordLimit=0,recordTest=false,recordURL=null,capture,wakeLock,exportStarted=0;let countries,coast50,reefPoints=[],land110,ready=false,running=false,t=0,offset=0,last=0,stamp=0,prevScene=-1,events=new Set(),audio=null,audioURL=null,repoAudio=false,ac,musicBus,fxBus,voices=[],wind,windGain,fxTick=-1;const clamp=(n,a=0,b=1)=>Math.max(a,Math.min(b,n)),ease=x=>{x=clamp(x);return x*x*(3-2*x)},mix=(a,b,q)=>a+(b-a)*q;let seed=81;const rand=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};const particles=Array.from({length:95},()=>({x:rand()*W,y:rand()*H,s:rand()*2+.4,v:rand()*3+.4}));const grain=document.createElement('canvas');grain.width=160;grain.height=90;let gc=grain.getContext('2d'),im=gc.createImageData(160,90);for(let j=0;j<im.data.length;j+=4){let n=rand()*255;im.data[j]=im.data[j+1]=im.data[j+2]=n;im.data[j+3]=24}gc.putImageData(im,0,0);\nconst pts={makkah:[39.82333,21.4225],madinah:[39.61,24.47],badr:[38.79056,23.78],uhud:[39.61389,24.51028],khandaq:[39.6,24.5]};const arabIDs=new Set(['682','887','512','784','634','048','414']);const regionalIDs=new Set(['682','887','512','784','634','048','414','818','729','232','262','706','231','400','376','275','422','760','368','364','792','196','300','004','586','795','031','268','051']);\nfunction text(s,x,y,size=25,color=gold,align='center'){c.fillStyle=color;c.textAlign=align;c.font=(size>40?'500':'400')+' '+size+'px '+(size>40?'Georgia,serif':'system-ui,sans-serif');c.fillText(s,x,y)}\nfunction line(p,points,color=gold,width=2,progress=1,dash=false){let projected=points.map(p);c.beginPath();let count=(projected.length-1)*clamp(progress);for(let j=0;j<=Math.floor(count);j++){let a=projected[j];j?c.lineTo(...a):c.moveTo(...a)}if(count%1&&projected[Math.ceil(count)]){let a=projected[Math.floor(count)],b=projected[Math.ceil(count)],q=count%1;c.lineTo(mix(a[0],b[0],q),mix(a[1],b[1],q))}c.strokeStyle=color;c.lineWidth=width;if(dash){c.setLineDash([7,12]);c.lineDashOffset=-t*25}c.stroke();c.setLineDash([])}\nfunction glow(x,y,r,color){let g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,color);g.addColorStop(1,'transparent');c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r)}\nfunction marker(p,point,label,age,dy=0){if(age<0)return;let [x,y]=p(point),q=ease(age/1.4);c.save();c.globalAlpha=q;glow(x,y,45+Math.sin(t*2)*8,'#c6b56c55');c.strokeStyle=gold;c.lineWidth=1.4;c.beginPath();c.arc(x,y,5+((age*.5)%1)*24,0,TAU);c.stroke();c.fillStyle='#f4e5b8';c.beginPath();c.arc(x,y,4,0,TAU);c.fill();c.beginPath();c.moveTo(x+8,y);c.lineTo(x+32,y+dy);c.lineTo(x+195,y+dy);c.stroke();text(label,x+38,y+dy-10,19,'#f5e7c1','left');c.restore()}\nfunction initSound(){if(ac)return;ac=new(window.AudioContext||window.webkitAudioContext)();musicBus=ac.createGain();musicBus.gain.value=0;mainMix=ac.createGain();mainMix.gain.value=.85;let limiter=ac.createDynamicsCompressor();limiter.threshold.value=-6;limiter.ratio.value=12;mainMix.connect(limiter);limiter.connect(ac.destination);recordDest=ac.createMediaStreamDestination();limiter.connect(recordDest);musicBus.connect(mainMix);fxBus=ac.createGain();fxBus.gain.value=.45;fxBus.connect(mainMix);[55,82.41,110,164.81].forEach((f,j)=>{let o=ac.createOscillator(),g=ac.createGain(),lp=ac.createBiquadFilter();o.type=j%2?'sine':'triangle';o.frequency.value=f;o.detune.value=j*3-4;g.gain.value=.13;lp.type='lowpass';lp.frequency.value=440;o.connect(lp);lp.connect(g);g.connect(musicBus);o.start();voices.push(o)});let b=ac.createBuffer(1,ac.sampleRate*3,ac.sampleRate),d=b.getChannelData(0);for(let j=0;j<d.length;j++)d[j]=(Math.random()*2-1)*.4;wind=ac.createBufferSource();wind.buffer=b;wind.loop=true;let lp=ac.createBiquadFilter();lp.type='lowpass';lp.frequency.value=420;windGain=ac.createGain();windGain.gain.value=0;wind.connect(lp);lp.connect(windGain);windGain.connect(fxBus);wind.start()}\nfunction tone(f,dur,vol=.3,type='sine',end=0){if(!ac||$('sound').value==='off')return;let o=ac.createOscillator(),g=ac.createGain(),now=ac.currentTime;o.type=type;o.frequency.setValueAtTime(f,now);if(end)o.frequency.exponentialRampToValueAtTime(end,now+dur);g.gain.setValueAtTime(.001,now);g.gain.exponentialRampToValueAtTime(vol,now+.015);g.gain.exponentialRampToValueAtTime(.001,now+dur);o.connect(g);g.connect(fxBus);o.start();o.stop(now+dur+.05)}\nfunction whoosh(){if(!ac||$('sound').value==='off')return;let src=ac.createBufferSource(),bp=ac.createBiquadFilter(),g=ac.createGain(),n=ac.currentTime;src.buffer=wind.buffer;bp.type='bandpass';bp.Q.value=.8;bp.frequency.setValueAtTime(160,n);bp.frequency.exponentialRampToValueAtTime(2200,n+.5);g.gain.setValueAtTime(.001,n);g.gain.linearRampToValueAtTime(.6,n+.2);g.gain.exponentialRampToValueAtTime(.001,n+.8);src.connect(bp);bp.connect(g);g.connect(fxBus);src.start();src.stop(n+.85)}\nfunction soundscape(i,u){if(!ac)return;let enabled=$('sound').value;musicBus.gain.setTargetAtTime(running&&enabled==='all'?(audio?.12:.25)*(i===6?1.35:i===7?.8:1):0,ac.currentTime,.45);fxBus.gain.setTargetAtTime(running&&enabled!=='off'?.45:0,ac.currentTime,.12);windGain.gain.setTargetAtTime(i===3?.3:i===5?.12:0,ac.currentTime,1);let chord=i===7?[65.41,98,130.81,196]:i===6?[55,82.41,130.81,164.81]:[55,82.41,110,164.81];voices.forEach((o,j)=>o.frequency.setTargetAtTime(chord[j],ac.currentTime,2));let beat=Math.floor(t/(i===6?1.5:3));if(running&&beat!==fxTick){fxTick=beat;if(enabled==='all'){let o=ac.createOscillator(),g=ac.createGain(),n=ac.currentTime;o.frequency.setValueAtTime(85,n);o.frequency.exponentialRampToValueAtTime(35,n+.35);g.gain.setValueAtTime(.28,n);g.gain.exponentialRampToValueAtTime(.001,n+.6);o.connect(g);g.connect(musicBus);o.start();o.stop(n+.65)}}let cues=i===6?[2,10,18]:i===2?[2,8]:[2];cues.forEach((at,j)=>{let key=i+'-'+j;if(u>=at&&!events.has(key)){events.add(key);if(running){tone(74,.9,.4,'sine',26);tone(660,.65,.06,'sine',990)}}})}\nfunction map(proj,i,u){let path=d3.geoPath(proj,c);c.fillStyle=i===5?'#052e38':'#09272a';c.fillRect(0,0,W,H);c.lineWidth=.7;c.strokeStyle='#60968022';c.beginPath();path(d3.geoGraticule10());c.stroke();for(let f of countries){c.beginPath();path(f);c.fillStyle=arabIDs.has(f.id)?'#3a5039':'#1e3832';c.fill();c.strokeStyle='#87a88b55';c.stroke()}let sa=countries.find(f=>f.id==='682');if(sa&&i===1){c.save();c.strokeStyle=gold;c.shadowColor=gold;c.shadowBlur=10;c.lineWidth=2;c.setLineDash([Math.max(1,ease(u/7)*6000),10000]);c.beginPath();path(sa);c.stroke();c.restore()}let v=c.createRadialGradient(640,330,80,640,330,750);v.addColorStop(0,'transparent');v.addColorStop(1,'#001015bb');c.fillStyle=v;c.fillRect(0,0,W,H)}\nfunction coastGlow(p,u,color=mint){let a=p([32,30]),b=p([43,12]);c.save();c.beginPath();c.rect(a[0],a[1],b[0]-a[0],b[1]-a[1]);c.clip();c.beginPath();d3.geoPath(p,c)(coast50);c.strokeStyle=color;c.lineWidth=2.5;c.shadowColor=color;c.shadowBlur=13;c.globalAlpha=ease(u/3);c.stroke();c.restore()}\nfunction globe(u,out=false){let q=out?ease(u/9):ease((u-2)/6),p=d3.geoOrthographic().rotate([out?mix(-44,-25,q):mix(30,-44,q),out?-16:mix(-6,-20,q),-8]).scale(out?mix(1100,250,q):mix(245,1100,q)).translate([640,355]).clipAngle(90);let path=d3.geoPath(p,c);glow(640,355,310,'#2f897544');c.beginPath();path({type:'Sphere'});c.fillStyle='#0a2930';c.fill();c.strokeStyle='#8bdab666';c.stroke();c.save();c.beginPath();path({type:'Sphere'});c.clip();c.beginPath();path(land110);c.fillStyle='#456146';c.fill();c.strokeStyle='#a0c99b77';c.lineWidth=.8;c.stroke();c.beginPath();path(d3.geoGraticule10());c.strokeStyle='#a4cbbe22';c.stroke();c.restore();if(!out){let xy=p([44,23]);glow(...xy,70,'#d3bd7555')}}\nfunction render(){c.clearRect(0,0,W,H);c.fillStyle='#020b0d';c.fillRect(0,0,W,H);let i=FILM.starts.reduce((a,s,j)=>t>=s?j:a,0),u=t-FILM.starts[i],end=FILM.starts[i+1]??duration(),q=clamp(u/Math.max(1,end-FILM.starts[i]));if(i!==prevScene){if(running&&prevScene>=0){whoosh();tone(880,.8,.055,'sine',1320);}prevScene=i;updateCaptions(i);$('film').setAttribute('aria-label',SCENES[i][0]+': '+SCENES[i][1])}if(!ready){text('ARABIA',640,325,75);text('Asli geography load ho rahi hai…',640,390,22);return}c.save();let shake=Math.max(0,1-u*2)*(i===1?8:3);c.translate(Math.sin(t*69)*shake,Math.cos(t*83)*shake);if(i===0||i===7){texture(i,u);drawFootage(i);stars(t);globe(u,i===7)}else{let centers=[[45,23],[45,23],[39.6,mix(21.8,25.3,ease(q))],[49,21],[42,24],[38,22],[39.5,24.2]],scales=[1400,mix(1650,1250,ease(u/10)),mix(4100,4600,ease(q)),mix(2350,2650,ease(q)),1550,mix(2900,4100,ease(u/10)),u<8?7200:16500];if(i===6)centers[6]=u<8?[38.85,23.8]:[39.61,24.49];let p=d3.geoMercator().center(centers[i]).scale(scales[i]).translate([i===6?490:640,355]);map(p,i,u);texture(i,u);drawFootage(i);if(i===1){text('BAHR-E-AHMAR',...p([35,21]),17,mint);text('KHALEEJ-E-FARSI',...p([53,28]),17,mint);text('BAHR-E-ARAB',...p([57,15]),18,mint);text('JAZEERAT-UL-ARAB',...p([46,24]),26);if(u>7){text('25 lakh sq km',930,440,35);text('Script ka estimate — tasdeeq darkaar*',930,469,15);text('*Poore peninsula ka verified raqba nahin',930,491,14)}}if(i===2){coastGlow(p,u);for(let j=0;j<26;j++){let y=18+j*.36,x=41-(y-18)*.48;let a=p([x,y]),b=p([x+.45,y+.12]);c.fillStyle='#a2a17644';c.beginPath();c.moveTo(...a);c.lineTo(b[0],b[1]-18-j%3*6);c.lineTo(b[0]+12,b[1]+4);c.fill()}marker(p,pts.makkah,'Makkah al-Mukarramah',u-2,25);marker(p,pts.madinah,'Madinah Munawwarah',u-8,-25)}if(i===3){dunes(u);let night=ease((u-10)/10),g=c.createLinearGradient(0,0,W,H);g.addColorStop(0,'rgba(210,136,52,'+(.3*(1-night))+')');g.addColorStop(1,'rgba(4,12,55,'+(.6*night)+')');c.fillStyle=g;c.fillRect(0,0,W,H);for(let j=0;j<15;j++){c.beginPath();for(let x=0;x<=W;x+=24){let y=330+j*16+Math.sin(x/150+j*.5+t*.25)*16;x?c.lineTo(x,y):c.moveTo(x,y)}c.strokeStyle='#d7b47822';c.lineWidth=2;c.stroke()}for(let y=250;y<500;y+=7)c.drawImage(can,0,y,W,5,Math.sin(t*2+y*.09)*2,y,W,5);text('RUB AL-KHALI',...p([50,20.5]),43);text('THE EMPTY QUARTER',...p([50,19.4]),15)}if(i===4){let routes=[[[44.2,15.4],[42.5,18],[39.82333,21.4225],[39.61,24.47],[37.5,29],[36.3,33.5]],[[39.61,24.47],[36,28],[32.5,30],[31.2,30.1]]];routes.forEach((r,j)=>{c.save();c.shadowColor='#eccb72';c.shadowBlur=16;line(p,r,'#ddc28255',14,ease((u-j*4)/10));c.restore();line(p,r,gold,2,ease((u-j*4)/10),true);for(let n=0;n<8;n++){let z=((u*.12+n/8)%(r.length-1)),k=Math.floor(z),a=p(r[k]),b=p(r[k+1]),v=z-k;if(u<j*4+2)continue;c.save();c.translate(mix(a[0],b[0],v),mix(a[1],b[1],v));c.rotate(Math.atan2(b[1]-a[1],b[0]-a[0]));c.fillStyle=gold;c.beginPath();c.moveTo(6,0);c.lineTo(-4,-3);c.lineTo(-4,3);c.fill();c.restore()}});marker(p,pts.makkah,'Makkah al-Mukarramah',u-2,40);text('YEMEN',...p([45,14.7]),18);text('SHAM',...p([38,33]),18);text('MISR',...p([28,29]),18);glow(...p(pts.makkah),30+q*90,'#f5c86b44')}if(i===5){rays(u);coastGlow(p,u,'#66dcd4');let sub=ease((u-5)/7);c.fillStyle='rgba(0,36,65,'+(sub*.8)+')';c.fillRect(0,0,W,H);for(let j=0;j<40;j++){let a=p(reefPoints[j%Math.max(1,reefPoints.length)]||[39,21]);glow(a[0],a[1],9+Math.sin(t+j)*4,j%2?'#e49ac655':'#3ae4c455')}for(let j=0;j<8;j++){c.strokeStyle='#7ec9e31a';c.lineWidth=30;c.beginPath();c.moveTo(100+j*170,-30);c.lineTo(350+j*150,700);c.stroke()}text('BAHR-E-AHMAR',940,220,25,mint);text('Underwater manzar — tamseeli',930,250,15)}if(i===6){if(u<8)marker(p,pts.badr,'Badr',u-2,0);else{marker(p,pts.uhud,'Uhud',u-10,-35);marker(p,pts.khandaq,'Khandaq',u-18,55)}if(u>23){let inset=d3.geoMercator().center([39.7,23]).scale(3100).translate([1010,350]);c.fillStyle='#061d20ee';c.fillRect(865,140,360,365);line(inset,[pts.madinah,pts.makkah],mint,2,ease((u-23)/5));text('Madinah → Makkah',1045,180,17);text('Tamseeli rabt',1045,475,14)}}}c.restore();if(i===3||i===5){for(let a of particles){let x=(a.x+t*a.v*(i===3?18:6))%W,y=a.y+Math.sin(t*.8+a.x)*9;if(i===5)y=(a.y-t*a.v*8+10000)%H;c.fillStyle=i===3?'#e8c88466':'#a0e4df55';c.fillRect(x,y,a.s*(i===3?8:2),a.s)}}c.save();c.globalAlpha=.18;c.drawImage(grain,(Math.floor(t*12)%4)*-12,0,1320,750);c.restore();let vign=c.createRadialGradient(640,350,160,640,350,720);vign.addColorStop(0,'transparent');vign.addColorStop(1,'#000b');c.fillStyle=vign;c.fillRect(0,0,W,H);if(i===0&&u>5||i===7){let a=i===0?ease((u-5)/2):ease((u-3)/3);c.fillStyle='rgba(2,15,14,'+(a*.7)+')';c.fillRect(0,180,W,320);c.save();c.globalAlpha=a;text(i===0?'ARABIA':'Geography',640,310,82);text(i===0?SCENES[0][2]:'Tareekh ki Chaabi',640,365,32,'#e5eddc');text(i===0?'A CINEMATIC ATLAS FILM':'Ilmi safar pasand aaye to subscribe karein',640,421,19,mint);c.restore()}c.fillStyle='#020707';c.fillRect(0,0,W,66);c.fillRect(0,625,W,95);text('FIKR-E-AKHIRAT  /  ATLAS FILMS',40,40,13,gold,'left');text(String(i+1).padStart(2,'0')+' / 08',1240,40,13,gold,'right');c.save();c.globalAlpha=1;c.fillStyle='#03110ff5';c.fillRect(0,505,W,204);c.fillStyle=gold;c.fillRect(48,521,68,3);text(SCENES[i][0],48,551,20,gold,'left');text(i===0?'Ek zameen. Kai sadiyon ki kahani.':SCENES[i][1],48,600,40,'#ffdfa0','left');text(SCENES[i][2],48,650,28,'#aef2cb','left');c.restore();c.fillStyle='#b89e5e';c.fillRect(0,716,W*clamp(t/duration()),4);if(u<.65&&i>0){c.fillStyle='rgba(221,194,130,'+((1-u/.65)*.18)+')';c.fillRect(0,66,W,559)}soundscape(i,u);if(recording){$('export-progress').textContent=(recordTest?'TEST · ':'EXPORT · ')+fmt(audio.currentTime)+' / '+fmt(recordLimit)+' · tab khula rakhein';if(audio.currentTime>=recordLimit)finishRecording(false);}$('clock').textContent=fmt(t)+' / '+fmt(duration());$('seek').value=t}\nfunction duration(){return audio&&Number.isFinite(audio.duration)?audio.duration:FILM.previewDuration}function fmt(n){n=Math.max(0,Math.floor(n));return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}\nfunction stop(msg){running=false;footage.forEach(f=>f.v.pause());audio?.pause();$('play').textContent='Chalayein ▶';if(ac){musicBus.gain.setTargetAtTime(0,ac.currentTime,.1);fxBus.gain.setTargetAtTime(0,ac.currentTime,.1)}if(msg)$('status').textContent=msg}\nasync function play(){if(!ready)return;if(running){stop('Ruka hua hai.');return}try{initSound();ensureVoice();await ac.resume();if(t>=duration()-.1){t=0;if(audio)audio.currentTime=0;events.clear();prevScene=-1}if(audio){audio.currentTime=clamp(t-offset,0,duration());await audio.play()}running=true;last=performance.now();$('play').textContent='Rokein Ⅱ';$('status').textContent=audio?'Voiceover master clock · music auto-duck active':'Bina audio preview · 30fps target'}catch(e){stop('Playback start nahin hua. Dobarah Chalayein dabayein. '+e.message)}}\nfunction loop(now){requestAnimationFrame(loop);if(now-stamp<33)return;let dt=Math.min(.15,(now-last)/1000);last=now;stamp=now;if(running){t=audio?clamp(audio.currentTime+offset,0,duration()):t+dt;if(audio?audio.ended:t>=duration()){t=duration();if(recording)finishRecording(false);else stop('Film mukammal. Dobarah dekhein.')}}render()}\nfunction seek(v){t=clamp(v,0,duration());if(audio)audio.currentTime=clamp(t-offset,0,duration());events.clear();fxTick=-1;render()}\nasync function loadAudio(url,fromRepo=false){stop();if(audio){audio.pause();audio.src=''}if(voiceSource){voiceSource.disconnect();voiceSource=null;voiceElement=null}let a=new Audio();a.preload='auto';a.src=url;a.addEventListener('ended',()=>{t=duration();if(recording)finishRecording(false);else stop('Film mukammal.');render()});await new Promise((resolve,reject)=>{a.onloadedmetadata=resolve;a.onerror=reject});audio=a;repoAudio=fromRepo;syncExportButtons();$('seek').max=duration();$('mode').textContent='VOICEOVER SYNC';$('status').textContent='Audio tayyar · '+fmt(duration())+' · '+(duration()<203?'Scene timings chhote audio ke liye re-tune karein.':'Chalayein dabayein.');t=0;events.clear();render()}\n$('play').onclick=play;$('restart').onclick=()=>{stop();seek(0);prevScene=-1};$('preview').onclick=()=>{stop();if(audio)audio.src='';audio=null;syncExportButtons();$('seek').max=FILM.previewDuration;$('mode').textContent='TIMER PREVIEW';t=0;events.clear();play()};$('seek').oninput=e=>seek(+e.target.value);$('sound').onchange=()=>render();$('file').onchange=async e=>{let f=e.target.files[0];if(!f)return;if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(f);try{await loadAudio(audioURL)}catch{audio=null;$('status').textContent='Audio nahin khul saka. MP3/M4A/OGG/Opus/WAV try karein; codec support browser par depend karta hai.'}};function nudge(v){offset=Math.round((offset+v)*100)/100;$('offset').textContent=(offset>=0?'+':'')+offset.toFixed(2)+'s';if(audio)t=clamp(audio.currentTime+offset,0,duration());render()}$('minus').onclick=()=>nudge(-.25);$('plus').onclick=()=>nudge(.25);$('full').onclick=()=>{let el=$('stage');if(el.requestFullscreen)el.requestFullscreen().catch(()=>{$('status').textContent='Fullscreen available nahin; landscape browser use karein.'});else $('status').textContent='Landscape mein browser bars hide karke record karein.'};document.addEventListener('visibilitychange',()=>{if(document.hidden&&recording)finishRecording(true,'Tab chhup gaya — export adhoora.');else if(document.hidden&&running)stop('Tab chhupne par playback ruka. Wapas Chalayein dabayein.')});document.addEventListener('keydown',e=>{if(recording||e.target.matches('input,select,button'))return;if(e.code==='Space'){e.preventDefault();play()}if(e.code==='ArrowRight')seek(t+5);if(e.code==='ArrowLeft')seek(t-5)});\n\n// LOCAL PUBLIC-DOMAIN IMAGE LAYERS — atmospheric, not georeferenced map overlays.\nconst textures={};const textureReady=Promise.all(['arabia-modis','rub-al-khali-landsat','red-sea-worldwind','blue-marble-apollo','arabia-star-trails','rub-al-khali-dunes','red-sea-reefs'].map(name=>new Promise(resolve=>{let im=new Image();im.onload=()=>{textures[name]=im;resolve()};im.onerror=resolve;im.src='assets/'+name+'.jpg'})));\nfunction updateCaptions(i){$('cap-kicker').textContent=SCENES[i][0];$('cap-title').textContent=i===0?'Ek zameen. Kai sadiyon ki kahani.':SCENES[i][1];$('cap-sub').textContent=SCENES[i][2];let el=$('captions');el.classList.remove('caption-enter');void el.offsetWidth;el.classList.add('caption-enter')}\nfunction stars(time){c.save();for(let j=0;j<85;j++){let a=particles[j];c.globalAlpha=.25+.3*(.5+.5*Math.sin(time*.5+j));c.fillStyle='#def8ec';c.fillRect((a.x+time*.7)%W,a.y,1.4,1.4)}c.restore()}\nfunction dunes(time){c.save();for(let layer=0;layer<3;layer++){c.beginPath();c.moveTo(0,H);for(let x=0;x<=W+32;x+=32)c.lineTo(x,365+layer*58+Math.sin((x+time*(8+layer*6))/190+layer*2)*35+Math.sin(x/420)*26);c.lineTo(W,H);c.closePath();c.fillStyle=['#c08f4330','#9c713c44','#634d3544'][layer];c.fill()}c.restore()}\nfunction rays(time){c.save();c.globalCompositeOperation='screen';for(let j=0;j<7;j++){let x=j*220+Math.sin(time*.3+j)*35,g=c.createLinearGradient(x,80,x+150,580);g.addColorStop(0,'#b4eacb33');g.addColorStop(1,'#63cdd000');c.fillStyle=g;c.beginPath();c.moveTo(x,70);c.lineTo(x+35,70);c.lineTo(x+270,610);c.lineTo(x+80,610);c.fill()}c.restore()}\nfunction texture(i,u){let choices=[['blue-marble-apollo','arabia-star-trails'],['arabia-modis'],['red-sea-worldwind','arabia-modis'],['rub-al-khali-landsat','rub-al-khali-dunes'],['arabia-modis'],['red-sea-worldwind','red-sea-reefs'],[],['blue-marble-apollo','arabia-star-trails']][i],name=choices[Math.floor(u/9)%Math.max(1,choices.length)],im=textures[name];if(!im)return;c.save();c.beginPath();c.rect(0,66,W,440);c.clip();c.globalAlpha=i===3?.32:(i===0||i===7)?.14:.2;let z=1.04+Math.min(u,40)*.001,s=Math.max(W/im.width,560/im.height)*z;c.drawImage(im,(W-im.width*s)/2,66+(440-im.height*s)/2,im.width*s,im.height*s);c.restore();c.save();text('NASA / PUBLIC DOMAIN · ATMOSPHERIC TEXTURE',1235,97,13,'#d9d0b3','right');c.restore()}\nconst footage=[['night-orbit.webm',.5,8.5],['peninsula-orbit.webm',18,26],['red-sea-orbit.webm',3,11]].map(([name,start,end])=>{let v=document.createElement('video');v.muted=true;v.playsInline=true;v.preload='metadata';v.src='assets/'+name;v.addEventListener('loadedmetadata',()=>{v.currentTime=start});v.addEventListener('timeupdate',()=>{if(v.currentTime>=end||v.currentTime<start-.2)v.currentTime=start});return{v,start,end}});\nlet activeFootage=-1;\nfunction drawFootage(i){let k=(i===0||i===7)?0:i===1?1:i===5?2:-1;if(!$('footage-on').checked)k=-1;if(k!==activeFootage){footage.forEach(f=>f.v.pause());activeFootage=k}if(k<0)return;let f=footage[k],v=f.v;if(running&&v.paused&&!v.error)v.play().catch(()=>{});if(!running&&!v.paused)v.pause();if(v.readyState<2||!v.videoWidth)return;c.save();c.beginPath();c.rect(0,66,W,440);c.clip();c.globalAlpha=i===5?.28:.2;let s=Math.max(W/v.videoWidth,440/v.videoHeight);c.drawImage(v,(W-v.videoWidth*s)/2,66+(440-v.videoHeight*s)/2,v.videoWidth*s,v.videoHeight*s);c.restore()}\nfunction ensureVoice(){if(!audio||voiceElement===audio)return;if(voiceSource)voiceSource.disconnect();voiceSource=ac.createMediaElementSource(audio);voiceSource.connect(mainMix);voiceElement=audio}\nfunction syncExportButtons(){let ok=!!audio;$('export').hidden=!ok;$('test-export').hidden=!ok;$('export-hint').textContent=ok?'Voiceover tayyar. Pehle 5 sec test export karein.':'Pehle voiceover audio choose karein. Audio file paste bhi kar sakte hain.'}\nfunction lockExport(on){['play','restart','preview','seek','sound','file','minus','plus','export','test-export'].forEach(id=>$(id).disabled=on);$('cancel-export').hidden=!on}\nasync function startRecording(test=false){if(recording||!audio||!ready)return;if(!window.MediaRecorder||!can.captureStream){$('export-progress').textContent='Is browser mein export support nahin. Screen-recording fallback use karein.';return}let type=['video/mp4','video/webm;codecs=vp9,opus','video/webm;codecs=vp8,opus','video/webm'].find(x=>MediaRecorder.isTypeSupported(x));if(!type){$('export-progress').textContent='Video codec available nahin. Doosra browser ya screen-recording use karein.';return}try{stop();initSound();ensureVoice();await ac.resume();await textureReady;if(recordURL){URL.revokeObjectURL(recordURL);recordURL=null}$('download').hidden=true;t=0;audio.currentTime=0;events.clear();prevScene=-1;fxTick=-1;render();capture=can.captureStream(30);let stream=new MediaStream([...capture.getVideoTracks(),...recordDest.stream.getAudioTracks()]);recorder=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:4000000,audioBitsPerSecond:128000});let chunks=[],thisRecorder=recorder,thisCapture=capture;recordTest=test;recordLimit=test?Math.min(5,duration()):duration();recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};recorder.onerror=()=>finishRecording(true,'Recorder error — screen-recording try karein.');recorder.onstop=()=>{let actual=thisRecorder.mimeType||type,blob=new Blob(chunks,{type:actual}),ext=actual.includes('mp4')?'mp4':'webm';thisCapture.getVideoTracks().forEach(x=>x.stop());lockExport(false);if(blob.size){recordURL=URL.createObjectURL(blob);let link=$('download');link.href=recordURL;link.download=(recordTest?'arabia-test.':'arabia-video.')+ext;link.textContent=(exportInterrupted?'Adhoori file':'Video file')+' download karein · '+(blob.size/1048576).toFixed(1)+' MB';link.hidden=false;$('export-progress').textContent=(exportInterrupted?'Export adhoora. ':'Download tayyar hai! ')+(recordTest?'5 sec test · ':'')+ext.toUpperCase();link.dataset.bytes=blob.size}else $('export-progress').textContent='Video khali hai — screen-recording fallback use karein.'};exportInterrupted=false;recording=true;lockExport(true);recorder.start(1000);try{wakeLock=await navigator.wakeLock?.request('screen')}catch{}await audio.play();running=true;last=performance.now();exportStarted=last;$('play').textContent='Rokein Ⅱ';$('status').textContent='Export chal raha hai — audio aur visuals record ho rahe hain.'}catch(e){if(recording)finishRecording(true);else lockExport(false);$('export-progress').textContent='Export shuru nahin hua: '+e.message+' · screen-recording fallback use karein.'}}\nlet exportInterrupted=false;\nfunction finishRecording(interrupted=false,message=''){if(!recording)return;recording=false;exportInterrupted=interrupted;stop(message||'Export render mukammal. File tayyar ho rahi hai…');if(recorder?.state!=='inactive')recorder.stop();wakeLock?.release().catch(()=>{});wakeLock=null}\n$('export').onclick=()=>startRecording(false);$('test-export').onclick=()=>startRecording(true);$('cancel-export').onclick=()=>finishRecording(true,'Export roka gaya — file adhoori hai.');\ndocument.addEventListener('paste',async e=>{if(recording)return;let f=Array.from(e.clipboardData?.files||[]).find(f=>f.type.startsWith('audio/')||/\\.(opus|mp3|m4a|aac|wav|ogg)$/i.test(f.name));if(!f)return;e.preventDefault();if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(f);try{await loadAudio(audioURL)}catch{$('status').textContent='Pasted audio nahin khula. File picker se try karein.'}});\n\n(async()=>{try{let [hi,lo]=await Promise.all([fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(r=>r.json()),fetch('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/land-110m.json').then(r=>r.json())]);countries=topojson.feature(hi,hi.objects.countries).features.filter(f=>regionalIDs.has(f.id));coast50=topojson.merge(hi,hi.objects.countries.geometries.filter(f=>regionalIDs.has(f.id)));let sa=countries.find(f=>f.id==='682');let rings=sa.geometry.type==='MultiPolygon'?sa.geometry.coordinates.flat():sa.geometry.coordinates;let coast=rings.flat().filter(([x,y])=>y>17&&y<28&&x<42-(y-16)*.45);reefPoints=coast.filter((_,j)=>j%Math.max(1,Math.floor(coast.length/40))===0).slice(0,40);land110=topojson.feature(lo,lo.objects.land);ready=true;$('play').disabled=false;$('status').textContent='Asli geography tayyar. Audio choose karein ya Bina audio preview.';render();if(location.hostname==='task-files.invalid')return;for(let ext of ['mp3','m4a','ogg','opus']){if(audio)break;try{let url='voiceover.'+ext,r=await fetch(url,{method:'HEAD'});if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html')){await loadAudio(url,true);break}}catch{}}}catch(e){$('status').textContent='Geography load nahin hui. Internet check karke page reload karein.'}})();requestAnimationFrame(loop);\n</script>\n</body></html>\n",
+    "madinahTypographyReference": "<!doctype html>\n<html lang=\"ur-Latn\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"theme-color\" content=\"#071b16\"><title>Madinah • Sukoon ka safar</title><link href=\"https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap\" rel=\"stylesheet\"><style>\n*{box-sizing:border-box}body{margin:0;background:#061611;color:#e8eee5;font:14px/1.65 Inter,system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:28px 22px}header{border-bottom:1px solid #294336;padding-bottom:24px;margin-bottom:24px}.eyebrow{font-size:10px;color:#cbb678;letter-spacing:3px}h1{font:400 clamp(34px,6vw,60px)/1.15 Georgia,serif;margin:14px 0;color:#f0e0b6}p{color:#a2b9aa;margin:10px 0}.layout{display:grid;grid-template-columns:minmax(260px,390px) 1fr;gap:38px;align-items:start}.frame{aspect-ratio:9/16;border:1px solid #6e633e;border-radius:8px;overflow:hidden;background:#010906;box-shadow:0 20px 70px #0008}canvas{display:block;width:100%;height:100%}.kicker{display:flex;justify-content:space-between;color:#a6b9a8;font-size:10px;letter-spacing:2px;margin:0 0 12px}.panel{padding-top:4px}.pill{display:inline-block;border:1px solid #3a5946;border-radius:99px;padding:5px 10px;font-size:10px;letter-spacing:1px;color:#cdbd85;margin:0 5px 8px 0}h2{font:28px Georgia;color:#e4d6ac;margin:12px 0}.box{background:#0d261d;border:1px solid #2a4938;border-radius:10px;padding:18px;margin:18px 0}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}button,select,input::file-selector-button{font:600 12px Inter,system-ui;border:1px solid #476952;border-radius:6px;background:#173d2e;color:#efe6cd;padding:12px 14px;cursor:pointer}button.primary{background:#d4bd79;color:#10281c;border-color:#d4bd79}button:disabled,input:disabled,select:disabled{opacity:.45;cursor:wait}input[type=file]{max-width:100%;font:12px Inter,system-ui;color:#b5c9b9;margin-top:10px}input[type=range]{width:100%;accent-color:#d4bd79}label{display:block;font-size:12px;color:#d1ddcd;margin-bottom:6px}small{color:#92ac9b;font-size:11px;line-height:1.7;display:block}a{color:#e1c77e}#download{display:inline-block;background:#d9c286;color:#10251a;font-weight:700;border-radius:6px;padding:12px 16px;margin-top:12px;text-decoration:none}#download[hidden]{display:none}progress{width:100%;height:6px;accent-color:#cbb573;margin:12px 0}#status{min-height:44px;color:#cae1ce;font-size:12px;margin-top:12px}#clock{font-variant-numeric:tabular-nums;font-size:12px;color:#b9c6af}details{margin:20px 0;border-top:1px solid #294638;padding-top:16px}summary{cursor:pointer;color:#d4c38b;font-size:12px}.notice{border-left:2px solid #c1a463;padding-left:12px}footer{border-top:1px solid #294638;margin-top:30px;padding-top:15px;font-size:10px;letter-spacing:1px;color:#809b89}:focus-visible{outline:2px solid #f9d886;outline-offset:4px}@media(max-width:700px){main{padding:22px 18px}.layout{grid-template-columns:1fr;gap:20px}.film{max-width:354px;width:100%;margin:auto}.panel{padding:0}header{margin-bottom:20px;padding-bottom:17px}h1{font-size:38px}.box{padding:15px}.eyebrow{letter-spacing:2px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}\n</style></head><body><main><header><div class=\"eyebrow\">MADINAH / A MOMENT OF REMEMBRANCE</div><h1>Sukoon ka safar.</h1><p>Adab ke saath lafzon mein roshni. Reels aur Shorts ke liye 9:16 film.</p></header><div class=\"layout\"><section class=\"film\" aria-label=\"Vertical video preview\"><div class=\"kicker\"><span>MADINAH MUNAWWARAH</span><span>9 : 16</span></div><div class=\"frame\"><canvas id=\"film\" width=\"720\" height=\"1280\" aria-label=\"Madinah background aur mutaharrik salawat captions\"></canvas></div><div class=\"row\" style=\"justify-content:space-between;margin-top:14px\"><button id=\"play\">Chalayein</button><button id=\"restart\">Shuru se</button><span id=\"clock\">0:00 / 0:32</span></div><label for=\"seek\" style=\"margin-top:12px\">Film ka waqt</label><input id=\"seek\" type=\"range\" min=\"0\" max=\"39\" value=\"0\" step=\"0.05\"></section><section class=\"panel\" aria-label=\"Audio aur export controls\"><span class=\"pill\">NO MUSIC · NO SFX</span><span class=\"pill\">LOCAL EXPORT</span><h2>Har lafz, pur-sukoon.</h2><p>Sabz gumbad, narm roshni aur phrase-by-phrase Urdu, Arabic aur Roman Urdu.</p><div class=\"box\"><label for=\"audioFile\">Audio file choose karein</label><small>Sirf ijazat-shuda, vocals-only naat. Audio is browser se kahin upload nahin hota.</small><input id=\"audioFile\" type=\"file\" accept=\"audio/*,.opus,.mp3,.ogg,.m4a,.wav\"><p id=\"audioLabel\" style=\"font-size:12px\">Audio dhoonda ja raha hai…</p><button id=\"silent\">Bina audio preview</button><div class=\"row\" style=\"margin-top:14px\"><button id=\"minus\" aria-label=\"Captions 0.1 second pehle\">− 0.1s</button><span id=\"offset\">Sync 0.0s</span><button id=\"plus\" aria-label=\"Captions 0.1 second baad\">+ 0.1s</button></div><small style=\"margin-top:8px\">Plus se captions der se aate hain. Yeh demo timings hain; nayi naat ke bol aur timings config mein badlein.</small></div><section class=\"box\" id=\"teleprompter\" aria-labelledby=\"tpTitle\"><h2 id=\"tpTitle\">Teleprompter</h2><p><small>Apna script likhein ya paste karein. Default: Hum Ko Bulana — Allama Nisar Ali Ujagar. Matn ke istemaal ki zimmedari owner ne qabool ki hai. Owner aur aalim ki review abhi baqi hai. Script isi browser mein save hota hai; kahin upload nahin hota. Isse film ke CONFIG captions khud nahin badalte.</small></p><label for=\"tpEdit\">Apna script — Urdu / Roman Urdu</label><textarea id=\"tpEdit\" dir=\"auto\" rows=\"6\" maxlength=\"30000\" style=\"box-sizing:border-box;width:100%;padding:14px;background:#091e15;color:#f0e6c8;border:1px solid #52735c;border-radius:8px;font-size:18px;line-height:2\" spellcheck=\"false\"></textarea><p id=\"tpSave\" role=\"status\" style=\"font-size:12px\"></p><div class=\"row\"><button id=\"tpSmaller\" aria-label=\"Prompt font chhota\">A −</button><output id=\"tpSize\">30px</output><button id=\"tpLarger\" aria-label=\"Prompt font bara\">A +</button></div><label for=\"tpSpeed\">Scroll speed <output id=\"tpSpeedValue\">24 px/s</output></label><input id=\"tpSpeed\" type=\"range\" min=\"5\" max=\"80\" value=\"24\" step=\"1\" style=\"width:100%\"><label style=\"display:flex;gap:10px;align-items:center;margin:14px 0\"><input id=\"tpWithMic\" type=\"checkbox\">Recording ke saath prompt bhi chalayein</label><div id=\"tpStage\"><div class=\"row\" id=\"tpToolbar\"><button id=\"tpToggle\">Prompt shuru karein</button><button id=\"tpReset\">Shuru se prompt</button><button id=\"tpFull\">Teleprompter full screen</button><span id=\"tpRec\" aria-live=\"off\">Mic band</span><button id=\"tpStopMic\" hidden>Recording rokein</button></div><p id=\"tpState\" role=\"status\" aria-live=\"polite\">Scroll se pehle 3-2-1 countdown. Script par tap se pause/resume.</p><div id=\"tpDisplay\" role=\"button\" tabindex=\"0\" aria-label=\"Script — tap ya Enter se pause resume\" style=\"height:340px;overflow-y:auto;overscroll-behavior:contain;padding:24px 18px;background:#04100b;border:1px solid #49624d;border-radius:10px;touch-action:pan-y\"><div id=\"tpLines\"></div><div style=\"height:210px\" aria-hidden=\"true\"></div></div></div></section><style>#tpStage{background:#07190f;color:#f1e5c5}#tpStage.tp-full{position:fixed;inset:0;z-index:10000;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden}#tpStage.tp-full #tpDisplay{flex:1;height:auto;min-height:0}#tpStage.tp-full .row{flex-wrap:wrap;gap:8px}#tpStage.tp-full button{padding:10px;font-size:12px}#tpStage.tp-full #tpState{font-size:12px;margin:8px 0}#tpLines>div{white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext;line-height:2.3;margin-bottom:.7em}#tpRec{font-variant-numeric:tabular-nums}#tpToolbar{position:relative;gap:8px;flex-wrap:wrap}</style><section class=\"box\" aria-labelledby=\"voiceTitle\"><h2 id=\"voiceTitle\">Apni awaaz, apna kalaam.</h2><p style=\"font-size:12px\">Naat record karein — microphone ki ijazat sirf button dabane par maangi jayegi. Recording isi browser mein rehti hai; kahin upload nahin hoti.</p><p class=\"notice\"><small>Ye aapki apni recording hai, copyright aapka hai</small><small>Sirf apni awaaz record karein. Kisi aur ke kalaam ke bol ya dhun ke huqooq alag ho sakte hain.</small></p><div class=\"row\"><button class=\"primary\" id=\"micStart\">Naat record karein</button><button id=\"micStop\" hidden>Recording rokein</button><span id=\"micClock\" aria-label=\"Recording waqt\">0:00</span></div><label for=\"micLevel\" style=\"margin-top:12px\">Awaaz ka level</label><meter id=\"micLevel\" min=\"0\" max=\"1\" value=\"0\" style=\"width:100%;height:18px\">0</meter><p id=\"micStatus\" role=\"status\" aria-live=\"polite\" style=\"font-size:12px\">Microphone abhi band hai. Pehle browser ki ijazat dein.</p><details><summary>Parhne ka prompt — Hum Ko Bulana</summary><small>Hum Ko Bulana — Allama Nisar Ali Ujagar. Film 39 sec hai; owner ke diye hue waqt: 0–6, 6–20, 20–26, 26–33, 33–39. Owner aur aalim ki review baqi hai.</small><ol id=\"micPrompt\" style=\"padding-inline-start:24px;color:#e4d6ac\"></ol></details><div id=\"micReview\" hidden><label for=\"micPreview\">Apni recording sunein</label><audio id=\"micPreview\" controls preload=\"metadata\" style=\"width:100%;max-width:100%\"></audio><div class=\"row\" style=\"margin-top:12px\"><button id=\"micAgain\">Phir se record karein</button><button class=\"primary\" id=\"micUse\">Isi awaz se video banayein</button></div><p><a id=\"micDownload\" download>Recording download karein</a></p><small>Recording save kar lein: page reload ya band karne par local recording chali jayegi. Is button se film ka soundtrack badlega, caption ke bol khud nahin badlenge.</small></div></section><div class=\"notice\"><small><strong>SILENT TIMING DEMO</strong> — Koi naat recording shamil nahin. Hum Ko Bulana ke 39 sec captions owner ke bataye hue timeline par hain. Asal audio yahan shamil nahin; apni recording chunein. Owner aur aalim ki review baqi hai. Apni copyright-free <b>naat.mp3</b> repo root mein rakhein ya upar file chunein.</small></div><div class=\"box\"><label for=\"quality\">Export size</label><select id=\"quality\"><option value=\"720\">720 × 1280 · behtar quality</option><option value=\"540\">540 × 960 · halkay phone ke liye</option></select><div class=\"row\" style=\"margin-top:15px\"><button class=\"primary\" id=\"export\">Video download karein</button><button id=\"test\">3 sec test export</button><button id=\"cancel\" hidden>Export rokein</button></div><progress id=\"progress\" max=\"100\" value=\"0\" aria-label=\"Export progress\"></progress><div id=\"status\" role=\"status\" aria-live=\"polite\">Tasveer tayyar ho rahi hai…</div><a id=\"download\" hidden download>Download tayyar hai</a><small>Export real-time hai. Tab khula aur screen on rakhein. MP4 supported ho to MP4, warna WebM. Hidden tab par export adhoora rok diya jayega.</small></div><details><summary>Istemaal, adab aur source notes</summary><p><small>Background apni image-library se copy ki gayi hai: Purani image 19 — Raat ka sabz gumbad. Owner ne copyright-free bataya; independent license document library mein nahin. Koi prominent chehra ya figurative religious art nahin.</small></p><p><small>Captions sample salawat aur asal likhe hue devotional phrases hain. Nabi ke naam ke saath poora “Sallallahu Alaihi Wasallam” diya gaya hai. Koi Sahabi ka naam nahin. Koi music, percussion ya ambient SFX nahin.</small></p><p><small>Auto-detect: naat.mp3, naat.ogg, naat.opus, naat.m4a (repo root). File choose karne se bol khud nahin badalte; config ko retune karein. Fonts internet na hone par system fallbacks use karte hain.</small></p><p><a href=\"ASSETS.md\">ASSETS.md · sources aur license notes</a></p><p><small>Reference ka audio label verify hua; playback black tha. Is design ki visual style ek original cinematic interpretation hai, exact reel reconstruction nahin. Redmi 8 par performance test nahin hua.</small></p></details></section></div><footer>MADINAH · VOCALS ONLY · NO BUILD STEP · NO API KEYS</footer></main>\n<script>\n/* ===== CAPTION / TIMING CONFIG — EDIT THIS ONE BLOCK =====\nOptional CONFIG.hook overlays the upper area WITHOUT shifting captions.\nSeparate urdu / roman / arabic fields; no classic-naat text is included.\nSilent placeholder: standard pace, NOT synchronized to a supplied recording.\nAfter adding a licensed naat: replace text AND start/end to match the vocals.\nstyle: ur = Noto Nastaliq Urdu; ar = Amiri; roman = Inter.\nPositive captionDelay delays captions; animation uses complete shaped phrases.\n*/\n// Hum Ko Bulana — Allama Nisar Ali Ujagar (contemporary credited poet).\n// Owner accepts responsibility for text use; own-voice recital; no audio committed.\n// Subject to owner and aalim review. Exact owner timeline; all times remain editable.\nconst CONFIG = {\n \"title\": \"Hum Ko Bulana\",\n \"review\": \"Kalaam: Hum Ko Bulana — Allama Nisar Ali Ujagar, contemporary credited poet; copyright/reuse not independently cleared. Owner accepts responsibility for text use and recites in his own voice. No audio committed. Owner and aalim review pending.\",\n \"duration\": 39,\n \"captionDelay\": 0,\n \"background\": \"assets/madinah-night.jpg\",\n \"teleprompterDefault\": \"Dhadak uthega ye dil\\nدھڑک اٹھے گا یہ دل\\n\\nDil-e-bismil ka is dar par tamasha hum bhi dekhenge\\nدلِ بسمل کا اس در پر تماشا ہم بھی دیکھیں گے\\n\\nDil-e-bismil ka is dar par tamasha hum bhi dekhenge\\nدلِ بسمل کا اس در پر تماشا ہم بھی دیکھیں گے\\n\\nHumein bulwayenge Aqa, Madina hum bhi dekhenge\\nہمیں بلوائیں گے آقا، مدینہ ہم بھی دیکھیں گے\\n\\nHum ko bulana, Ya Rasool Allah — Sallallahu Alaihi Wasallam\\nہم کو بلانا، یا رسول اللہ — صلی اللہ علیہ وسلم\",\n \"captions\": [\n  {\n   \"start\": 0,\n   \"end\": 6,\n   \"text\": \"دھڑک اٹھے گا یہ دل\",\n   \"style\": \"ur\",\n   \"urdu\": \"دھڑک اٹھے گا یہ دل\",\n   \"roman\": \"Dhadak uthega ye dil\",\n   \"arabic\": \"سكينة\",\n   \"phrases\": [\n    {\n     \"urdu\": \"دھڑک اٹھے گا\",\n     \"roman\": \"Dhadak uthega\"\n    },\n    {\n     \"urdu\": \"یہ دل\",\n     \"roman\": \"ye dil\"\n    }\n   ],\n   \"id\": \"caption-1\"\n  },\n  {\n   \"start\": 6,\n   \"end\": 20,\n   \"text\": \"دلِ بسمل کا اس در پر تماشا ہم بھی دیکھیں گے\",\n   \"style\": \"ur\",\n   \"urdu\": \"دلِ بسمل کا اس در پر تماشا ہم بھی دیکھیں گے\",\n   \"roman\": \"Dil-e-bismil ka is dar par tamasha hum bhi dekhenge\",\n   \"arabic\": \"المحبة\",\n   \"phrases\": [\n    {\n     \"urdu\": \"دلِ بسمل کا\",\n     \"roman\": \"Dil-e-bismil ka\"\n    },\n    {\n     \"urdu\": \"اس در پر\",\n     \"roman\": \"is dar par\"\n    },\n    {\n     \"urdu\": \"تماشا\",\n     \"roman\": \"tamasha\"\n    },\n    {\n     \"urdu\": \"ہم بھی دیکھیں گے\",\n     \"roman\": \"hum bhi dekhenge\"\n    }\n   ],\n   \"id\": \"caption-2\",\n   \"restartEntrance\": true\n  },\n  {\n   \"start\": 20,\n   \"end\": 26,\n   \"text\": \"دلِ بسمل کا اس در پر تماشا ہم بھی دیکھیں گے\",\n   \"style\": \"ur\",\n   \"urdu\": \"دلِ بسمل کا اس در پر تماشا ہم بھی دیکھیں گے\",\n   \"roman\": \"Dil-e-bismil ka is dar par tamasha hum bhi dekhenge\",\n   \"arabic\": \"المحبة\",\n   \"phrases\": [\n    {\n     \"urdu\": \"دلِ بسمل کا\",\n     \"roman\": \"Dil-e-bismil ka\"\n    },\n    {\n     \"urdu\": \"اس در پر\",\n     \"roman\": \"is dar par\"\n    },\n    {\n     \"urdu\": \"تماشا\",\n     \"roman\": \"tamasha\"\n    },\n    {\n     \"urdu\": \"ہم بھی دیکھیں گے\",\n     \"roman\": \"hum bhi dekhenge\"\n    }\n   ],\n   \"id\": \"caption-3\",\n   \"restartEntrance\": true\n  },\n  {\n   \"start\": 26,\n   \"end\": 33,\n   \"text\": \"ہمیں بلوائیں گے آقا، مدینہ ہم بھی دیکھیں گے\",\n   \"style\": \"ur\",\n   \"urdu\": \"ہمیں بلوائیں گے آقا، مدینہ ہم بھی دیکھیں گے\",\n   \"roman\": \"Humein bulwayenge Aqa, Madina hum bhi dekhenge\",\n   \"arabic\": \"المدينة المنورة\",\n   \"phrases\": [\n    {\n     \"urdu\": \"ہمیں بلوائیں گے آقا\",\n     \"roman\": \"Humein bulwayenge Aqa\"\n    },\n    {\n     \"urdu\": \"مدینہ ہم بھی دیکھیں گے\",\n     \"roman\": \"Madina hum bhi dekhenge\"\n    }\n   ],\n   \"id\": \"caption-4\"\n  },\n  {\n   \"start\": 33,\n   \"end\": 39,\n   \"text\": \"ہم کو بلانا، یا رسول اللہ — صلی اللہ علیہ وسلم\",\n   \"style\": \"ur\",\n   \"urdu\": \"ہم کو بلانا، یا رسول اللہ — صلی اللہ علیہ وسلم\",\n   \"roman\": \"Hum ko bulana, Ya Rasool Allah — Sallallahu Alaihi Wasallam\",\n   \"arabic\": \"يا رسول الله — صلى الله عليه وسلم\",\n   \"phrases\": [\n    {\n     \"urdu\": \"ہم کو بلانا\",\n     \"roman\": \"Hum ko bulana\"\n    },\n    {\n     \"urdu\": \"یا رسول اللہ\",\n     \"roman\": \"Ya Rasool Allah\"\n    }\n   ],\n   \"id\": \"caption-5\"\n  }\n ],\n \"captionStyle\": \"Editorial kinetic poster: changing phrase compositions, oversized Roman type and Urdu calligraphy; reference-inspired, not exact font reproduction\",\n \"hook\": {\n  \"enabled\": true,\n  \"start\": 0,\n  \"end\": 2.5,\n  \"urdu\": \"دل کو مدینے لے چلیں\",\n  \"roman\": \"Dil ko Madine le chalein\",\n  \"arabic\": \"المدينة المنورة\",\n  \"note\": \"Optional NON-SHIFTING overlay: edit text/start/end freely. Captions retain their own exact timings; hook occupies upper area.\"\n }\n};\n/* ===== END CONFIG ===== */\nconst $=id=>document.getElementById(id),canvas=$('film'),ctx=canvas.getContext('2d',{alpha:false}),image=new Image();\n$('seek').max=CONFIG.duration;\nlet ready=false,t=0,running=false,last=0,raf=0,audio=null,audioURL=null,ac=null,source=null,sourceAudio=null,mix=null,dest=null,recording=false,recorder=null,capture=null,limit=0,exportURL=null,chunks=[],aborted=false,wake=null,silentMode=false,busy=false,hadAudio=false;\nconst reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;\nfunction status(text){$('status').textContent=text}\nfunction fmt(n){return Math.floor(n/60)+':'+String(Math.floor(n%60)).padStart(2,'0')}\nfunction font(style,size){return (style==='ur'?'600 ':style==='ar'?'700 ':'600 ')+size+'px '+(style==='ur'?'\"Noto Nastaliq Urdu\",serif':style==='ar'?'Amiri,serif':'Inter,system-ui,sans-serif')}\nfunction wrap(text,max){let words=text.split(/\\s+/),lines=[],line='';for(let w of words){let next=line?line+' '+w:w;if(ctx.measureText(next).width>max&&line){lines.push(line);line=w}else line=next}if(line)lines.push(line);return lines}\nfunction draw(){let W=canvas.width,H=canvas.height,k=W/720;ctx.setTransform(k,0,0,k,0,0);ctx.globalAlpha=1;ctx.fillStyle='#06150f';ctx.fillRect(0,0,720,1280);\n if(ready){let zoom=reduced?1:1.025+0.035*t/CONFIG.duration;let s=Math.max(720/image.width,1280/image.height)*zoom;ctx.drawImage(image,(720-image.width*s)/2+Math.sin(t/12)*4,(1280-image.height*s)/2,image.width*s,image.height*s)}\n let shade=ctx.createLinearGradient(0,0,0,1280);shade.addColorStop(0,'#02130a44');shade.addColorStop(.42,'#00160c22');shade.addColorStop(.62,'#00150b99');shade.addColorStop(1,'#00130fdd');ctx.fillStyle=shade;ctx.fillRect(0,0,720,1280);\n let glow=ctx.createRadialGradient(360,840,20,360,840,360);glow.addColorStop(0,'#d0b76611');glow.addColorStop(1,'#d0b76600');ctx.fillStyle=glow;ctx.fillRect(0,450,720,830);\n if(!reduced)for(let i=0;i<18;i++){let x=(i*113.7+Math.sin(t*.13+i)*14)%720,y=(i*167.3-t*(2+i%3)+2560)%1280;ctx.globalAlpha=.12+.12*Math.sin(t*.4+i);ctx.fillStyle='#ead59b';ctx.beginPath();ctx.arc(x,y,1+i%2,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;\n ctx.textAlign='center';ctx.direction='ltr';ctx.fillStyle='#d3bf87';ctx.font='500 16px Inter,system-ui';ctx.fillText('M A D I N A H   M U N A W W A R A H',360,85);\n let ct=t-CONFIG.captionDelay,hook=CONFIG.hook,hookOn=hook?.enabled&&ct>=hook.start&&ct<hook.end,capIndex=CONFIG.captions.findIndex(c=>ct>=c.start&&ct<c.end),cap=CONFIG.captions[capIndex]||(hookOn?{start:hook.start,end:hook.end,urdu:'',roman:'',arabic:''}:null);\n // Select by occurrence index, NEVER by text: identical consecutive lines must replay.\n if(cap){let age=ct-cap.start,left=cap.end-ct,entrance=reduced||!cap.restartEntrance?1:Math.min(1,Math.max(0,age/.5)),fade=(reduced?1:Math.max(0,Math.min(1,left/.28)))*entrance;canvas.dataset.captionOccurrence=cap.id||String(capIndex);canvas.dataset.captionAge=age.toFixed(2);\n function label(txt,style,size,x,y,max,color,angle=0,alpha=1){ctx.save();ctx.translate(x,y);ctx.rotate(angle);ctx.globalAlpha=alpha;ctx.direction=style==='roman'?'ltr':'rtl';ctx.textAlign='center';ctx.fillStyle=color;ctx.shadowColor='#0008';ctx.shadowBlur=0;ctx.shadowOffsetY=3;ctx.font=style==='roman'?'900 '+size+'px Georgia,serif' :font(style,size);let rows=wrap(txt,max);while(rows.length>2&&size>24){size-=3;ctx.font=style==='roman'?'900 '+size+'px Georgia,serif':font(style,size);rows=wrap(txt,max)}for(let j=0;j<rows.length;j++)ctx.fillText(rows[j],0,j*size*(style==='ur'?1.8:1.12));ctx.restore()}\n if(hookOn){let ha=ct-hook.start,hf=reduced?1:Math.max(0,Math.min(1,ha/.2,(hook.end-ct)/.35));label(hook.arabic||'','ar',28,360,150,600,'#d7bf77',0,hf);label(hook.urdu||'','ur',54,360,250,610,'#fff0c2',-.025,hf);label(hook.roman||'','roman',25,360,370,610,'#e6d7a7',0,hf)}\n let phrases=cap.phrases||[{urdu:cap.urdu||cap.text,roman:cap.roman}],span=(cap.end-cap.start)/phrases.length,ix=Math.min(phrases.length-1,Math.floor(age/span)),ph=phrases[ix],pa=age-ix*span,pop=reduced?1:Math.min(1,pa/.3),ink=(ix%2?'#d6b9bf':'#b6c9b8');\n canvas.dataset.captionPhrase=ph.roman||'';ctx.save();ctx.translate(360,740);let entranceScale=cap.restartEntrance?(.86+.14*entrance):1;ctx.scale((.90+.10*pop)*entranceScale,(.90+.10*pop)*entranceScale);ctx.translate(-360,-740);\n label(cap.arabic||'','ar',30,520,495,330,'#c8b887',.04,fade*pop);\n label(ph.urdu||'','ur',76,350,615,590,ink,ix%2?.035:-.035,fade*pop);\n label((ph.roman||'').toUpperCase(),'roman',82,360,850,610,'#fff5e4',ix%2?-.025:.025,fade*pop);\n ctx.restore();\n if(cap.start===33){label('Sallallahu Alaihi Wasallam','roman',23,360,1060,610,'#e6d7a7',0,fade);label('صلى الله عليه وسلم','ar',30,360,1010,600,'#d7bf77',0,fade)}\n ctx.globalAlpha=1;ctx.shadowBlur=0;ctx.shadowOffsetY=0;ctx.direction='ltr';ctx.textAlign='center'}\n ctx.strokeStyle='#bd9d5955';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(245,1080);ctx.lineTo(475,1080);ctx.stroke();ctx.fillStyle='#a7b99f';ctx.font='400 15px Inter,system-ui';ctx.direction='ltr';ctx.fillText(audio&&!silentMode?'HUM KO BULANA · DRAFT':'SILENT · TIMING DEMO',360,1130);\n ctx.fillStyle='#d1b97888';ctx.fillRect(68,1205,584*Math.min(1,t/CONFIG.duration),2);$('seek').value=t;$('clock').textContent=fmt(t)+' / '+fmt(CONFIG.duration);\n}\nfunction loop(now){if(!running)return;let dt=Math.min(.2,(now-last)/1000);last=now;t=audio&&!silentMode&&!audio.paused?Math.min(CONFIG.duration,audio.currentTime):Math.min(CONFIG.duration,t+dt);draw();if(recording){$('progress').value=t/limit*100;if(t>=limit){finish(false);return}}if(t>=CONFIG.duration){pause();return}raf=requestAnimationFrame(loop)}\nfunction pause(){running=false;cancelAnimationFrame(raf);audio?.pause();$('play').textContent='Chalayein'}\nasync function sound(){if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();mix=ac.createGain();dest=ac.createMediaStreamDestination();mix.connect(ac.destination);mix.connect(dest)}if(audio&&sourceAudio!==audio){source?.disconnect();source=ac.createMediaElementSource(audio);source.connect(mix);sourceAudio=audio}await ac.resume()}\nasync function play(){if(!ready||busy||recording)return;if(running){pause();return}try{if(t>=CONFIG.duration)t=0;if(audio&&!silentMode){await sound();audio.currentTime=t;await audio.play()}running=true;last=performance.now();$('play').textContent='Rokein';raf=requestAnimationFrame(loop)}catch(e){status('Audio play nahin hua: '+e.message+'. Bina audio preview try karein.')}}\nfunction lock(on){busy=on;['play','restart','seek','audioFile','silent','minus','plus','quality','export','test','micStart','micAgain','micUse'].forEach(id=>$(id).disabled=on);$('cancel').hidden=!on}\nfunction chooseAudio(url,label){pause();if(source){source.disconnect();source=null;sourceAudio=null}audio?.pause();audio=new Audio();audio.preload='auto';audio.src=url;audio.load();silentMode=false;t=0;$('audioLabel').textContent=label+' · Sirf vocals aur reuse permission khud check karein.';audio.onerror=()=>status('Yeh audio decode nahin hui. MP3/OGG/WAV file try karein.');audio.onended=()=>{if(recording)finish(true,'Audio khatam: file adhoori. CONFIG.duration aur captions retune karein.');else pause()};draw()}\nasync function autodetect(){for(let name of ['naat.mp3','naat.ogg','naat.opus','naat.m4a']){try{let r=await fetch(name,{method:'HEAD',cache:'no-store'});if(r.ok&&!(r.headers.get('content-type')||'').includes('text/html')){chooseAudio(name,name+' mili');return}}catch{}}$('audioLabel').textContent='Koi naat file nahin mili — silent placeholder.';silentMode=true}\nfunction cleanup(){capture?.getTracks().forEach(tr=>tr.stop());capture=null;wake?.release().catch(()=>{});wake=null;lock(false);canvas.width=720;canvas.height=1280;draw()}\nasync function record(test=false){if(recording||busy||!ready)return;if(!window.MediaRecorder||!canvas.captureStream){status('Is browser mein export supported nahin. Chrome/Edge ka naya version ya screen-recording use karein.');return}let type=['video/mp4;codecs=avc1.42E01E,mp4a.40.2','video/mp4','video/webm;codecs=vp8,opus','video/webm'].find(x=>MediaRecorder.isTypeSupported(x));if(!type){status('Export codec nahin mila. Doosra browser try karein.');return}try{lock(true);pause();await document.fonts.ready;hadAudio=!!audio&&!silentMode;if(hadAudio){await sound();if(audio.readyState<2)await new Promise((resolve,reject)=>{audio.addEventListener('canplay',resolve,{once:true});audio.addEventListener('error',()=>reject(Error('Audio decode nahin hui')),{once:true});setTimeout(()=>reject(Error('Audio load timeout')),12000)});audio.currentTime=0}canvas.width=Number($('quality').value);canvas.height=canvas.width*16/9;t=0;draw();capture=canvas.captureStream(24);let tracks=[...capture.getVideoTracks()];if(hadAudio)tracks.push(...dest.stream.getAudioTracks());let stream=new MediaStream(tracks);recorder=new MediaRecorder(stream,{mimeType:type,videoBitsPerSecond:canvas.width===720?3200000:1800000,audioBitsPerSecond:128000});chunks=[];limit=test?Math.min(3,CONFIG.duration):CONFIG.duration;aborted=false;const rec=recorder;rec.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};rec.onerror=()=>finish(true,'Recorder error. Doosra browser try karein.');rec.onstop=()=>{let blob=new Blob(chunks,{type:rec.mimeType||type});if(exportURL)URL.revokeObjectURL(exportURL);exportURL=URL.createObjectURL(blob);let a=$('download'),ext=blob.type.includes('mp4')?'mp4':'webm';a.href=exportURL;a.download=(aborted?'madinah-adhoora':test?'madinah-test':'madinah-video')+'.'+ext;a.hidden=!blob.size;a.textContent=(aborted?'Adhoori file download karein':'Download tayyar hai')+' · '+ext.toUpperCase()+' · '+(blob.size/1048576).toFixed(2)+' MB';a.dataset.bytes=blob.size;a.dataset.audio=hadAudio;a.dataset.mime=blob.type;a.dataset.complete=!aborted;window.exportEvidence={bytes:blob.size,mime:blob.type,audioTracks:hadAudio?dest.stream.getAudioTracks().length:0,test,complete:!aborted};status(blob.size?(aborted?'Export adhoora — dobara shuru karein.':'Download tayyar hai. '+(hadAudio?'Chuni hui audio shamil hai.':'Silent demo — naat shamil nahin.')):'Khali export — doosra browser try karein.');cleanup()};$('download').hidden=true;$('progress').value=0;recording=true;recorder.start(250);if(hadAudio)await audio.play();try{wake=await navigator.wakeLock?.request('screen')}catch{}running=true;last=performance.now();status('Export chal raha hai — '+(hadAudio?'vocals/audio':'bina audio')+' · tab khula rakhein.');raf=requestAnimationFrame(loop)}catch(e){if(recording)finish(true);else cleanup();status('Export shuru nahin hua: '+e.message)}}\nfunction finish(interrupted,message){if(!recording)return;aborted=interrupted;recording=false;pause();if(recorder&&recorder.state!=='inactive')recorder.stop();if(message)status(message)}\n$('play').onclick=play;$('restart').onclick=()=>{pause();t=0;if(audio)audio.currentTime=0;draw()};$('seek').oninput=()=>{pause();t=+$('seek').value;if(audio)audio.currentTime=t;draw()};$('silent').onclick=()=>{pause();silentMode=true;status('Bina audio preview — original audio delete nahin hui. File dobara chun kar awaaz on karein.');draw()};$('minus').onclick=()=>{CONFIG.captionDelay=Math.max(-10,CONFIG.captionDelay-.1);$('offset').textContent='Sync '+CONFIG.captionDelay.toFixed(1)+'s';draw()};$('plus').onclick=()=>{CONFIG.captionDelay=Math.min(10,CONFIG.captionDelay+.1);$('offset').textContent='Sync '+CONFIG.captionDelay.toFixed(1)+'s';draw()};$('audioFile').onchange=e=>{let f=e.target.files[0];if(!f)return;if(audioURL)URL.revokeObjectURL(audioURL);audioURL=URL.createObjectURL(f);chooseAudio(audioURL,f.name);status('Local audio chuni gayi. Bol aur timings ko CONFIG mein match karein.')};$('export').onclick=()=>record(false);$('test').onclick=()=>record(true);$('cancel').onclick=()=>finish(true);document.addEventListener('visibilitychange',()=>{if(document.hidden){if(recording)finish(true,'Tab hidden — export adhoora rok diya gaya.');else pause()}});image.onload=()=>{ready=true;draw();status('Tasveer tayyar. Silent preview ya apni vocals-only audio chunein.')};image.onerror=()=>{status('Background load nahin hua. assets/madinah-night.jpg check karein.');$('export').disabled=$('test').disabled=true};image.src=CONFIG.background;draw();Promise.all([document.fonts.load('600 70px \\\"Noto Nastaliq Urdu\\\"'),document.fonts.load('700 64px Amiri'),document.fonts.load('600 56px Inter')]).then(draw).catch(()=>status('Fonts offline — system fallback istemaal ho raha hai.'));autodetect();\n\n/* ===== LOCAL MICROPHONE RECORDER — no upload, no music ===== */\nlet micStream=null,micRecorder=null,micContext=null,micAnalyser=null,micFrame=0,micBegan=0,micURL=null,micStarting=false,micActive=false,micParts=[],micFailed=false;\nfunction micMessage(s){$('micStatus').textContent=s}\nfunction micControls(on){['play','restart','seek','audioFile','silent','minus','plus','quality','export','test'].forEach(id=>$(id).disabled=on);$('micStart').disabled=on;$('micAgain').disabled=on;$('micUse').disabled=on;$('micStop').hidden=!on;$('micStop').disabled=micStarting;$('micPreview').controls=!on}\nfunction micCleanup(){cancelAnimationFrame(micFrame);micStream?.getTracks().forEach(tr=>{tr.onended=null;tr.stop()});micStream=null;micContext?.close().catch(()=>{});micContext=null;micAnalyser=null;$('micLevel').value=0;micActive=false;micStarting=false;micControls(false);$('micStop').hidden=true;$('tpStopMic').hidden=true;$('tpRec').textContent='Mic band';tpPause('Recording band — prompt pause hai.')}\nfunction micTick(){if(!micActive)return;let elapsed=(performance.now()-micBegan)/1000;$('micClock').textContent=fmt(elapsed);$('tpRec').textContent='Recording '+fmt(elapsed);if(micAnalyser){let data=new Uint8Array(micAnalyser.fftSize);micAnalyser.getByteTimeDomainData(data);let sum=0;for(let x of data)sum+=((x-128)/128)**2;$('micLevel').value=Math.min(1,Math.sqrt(sum/data.length)*3)}if(elapsed>=600){micMessage('10 minute ki had par recording rok di gayi.');stopMic();return}micFrame=requestAnimationFrame(micTick)}\nfunction stopMic(){if(micRecorder&&micRecorder.state!=='inactive'){micRecorder.stop();$('micStop').disabled=true;micMessage('Recording tayyar ho rahi hai…')}}\nasync function startMic(){if(micActive||micStarting||busy||recording)return;if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){micMessage('Is browser mein microphone recording supported nahin. HTTPS par Chrome/Safari ka naya version ya Audio file choose karein istemaal karein.');return}micStarting=true;micControls(true);pause();$('micPreview').pause();micMessage('Microphone ki ijazat maangi ja rahi hai…');try{let stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true},video:false});if(document.hidden){stream.getTracks().forEach(tr=>tr.stop());throw Error('Tab hidden hai — dobara koshish karein.')}micStream=stream;let type=['audio/mp4','audio/webm;codecs=opus','audio/webm','audio/ogg;codecs=opus'].find(x=>MediaRecorder.isTypeSupported(x));micRecorder=new MediaRecorder(stream,type?{mimeType:type}:{});micParts=[];micFailed=false;let mr=micRecorder;mr.ondataavailable=e=>{if(e.data.size)micParts.push(e.data)};mr.onerror=()=>{micFailed=true;micMessage('Recording mein masla hua. Audio file choose karein ya dobara koshish karein.');if(mr.state!=='inactive')mr.stop();else micCleanup()};mr.onstop=()=>{let blob=new Blob(micParts,{type:mr.mimeType||type||'audio/webm'});micCleanup();if(!blob.size||micFailed){micMessage('Mukammal recording nahin bani. Phir se record karein ya file chunein.');return}let previous=micURL;micURL=URL.createObjectURL(blob);$('micPreview').src=micURL;$('micPreview').load();let a=$('micDownload'),ext=blob.type.includes('mp4')?'m4a':blob.type.includes('ogg')?'ogg':'webm';a.href=micURL;a.download='meri-naat.'+ext;a.dataset.bytes=blob.size;a.dataset.mime=blob.type;$('micReview').hidden=false;$('micStart').hidden=true;micMessage('Recording tayyar hai — pehle sunein, phir isi awaz se video banayein.');if(previous&&previous!==audio?.src)URL.revokeObjectURL(previous)};stream.getAudioTracks().forEach(tr=>tr.onended=()=>{if(micActive)stopMic()});try{micContext=new(window.AudioContext||window.webkitAudioContext)();await micContext.resume();micAnalyser=micContext.createAnalyser();micAnalyser.fftSize=512;micContext.createMediaStreamSource(stream).connect(micAnalyser)}catch{micAnalyser=null}micStarting=false;micActive=true;micControls(true);$('micStop').disabled=false;micBegan=performance.now();$('micClock').textContent='0:00';micMessage('Recording chal rahi hai — sirf apni awaaz parhein.');mr.start(250);$('tpStopMic').hidden=false;if($('tpWithMic').checked){$('tpDisplay').scrollTop=0;$('tpStage').scrollIntoView({block:'start'});tpStart()}micTick()}catch(e){micCleanup();let denied=e.name==='NotAllowedError'||e.name==='SecurityError';micMessage(denied?'Microphone ki ijazat nahin mili. Browser ki site settings mein microphone allow karein, ya Audio file choose karein istemaal karein.':'Microphone shuru nahin hua: '+e.message+'. Audio file choose karein ka raasta ab bhi kaam karta hai.')}}\n$('micStart').onclick=startMic;$('micAgain').onclick=startMic;$('micStop').onclick=stopMic;$('micUse').onclick=()=>{if(!micURL||micActive||busy)return;$('micPreview').pause();chooseAudio(micURL,'Apni microphone recording');micMessage('Apni recording film mein lag gayi. Chalayein dabayein; sync +/- se milayein.');status('Apni recording soundtrack hai. CONFIG mein bol/duration match karein; phir video download karein.')};\nCONFIG.captions.forEach(c=>{let li=document.createElement('li'),line=document.createElement('div'),sub=document.createElement('small');line.textContent=c.text;line.dir=c.style==='roman'?'ltr':'rtl';line.style.fontFamily=c.style==='ur'?'Noto Nastaliq Urdu,serif':c.style==='ar'?'Amiri,serif':'Inter,system-ui';line.style.lineHeight='2.3';sub.textContent=fmt(c.start)+'–'+fmt(c.end)+' · '+c.roman;li.append(line,sub);$('micPrompt').append(li)});\ndocument.addEventListener('visibilitychange',()=>{if(document.hidden&&micActive)stopMic()});\n/* ===== END LOCAL MICROPHONE RECORDER ===== */\n/* ===== EDITABLE LOCAL TELEPROMPTER — no lyrics fetched ===== */\nlet tpRunning=false,tpFrame=0,tpLast=0,tpCarry=0,tpCountdown=0,tpCountToken=0,tpFont=30,tpFull=false;\nconst tpKey='madinah-video-prompt-v1';\nconst legacySample=\"مدینہ منورہ\\nMadinah Munawwarah\\n\\nDil ka sukoon\\nEk pur-sukoon yaad\\n\\nاللَّهُمَّ صَلِّ وَسَلِّمْ\\nAllahumma salli wa sallim\\n\\nعَلَى نَبِيِّنَا مُحَمَّدٍ\\nSallallahu Alaihi Wasallam\\n\\nدرود و سلام\\nDurood o salaam\\n\\nMadinah ki yaad\\nAdab • mohabbat • sukoon\";\nfunction tpRender(){let out=$('tpLines');out.replaceChildren();$('tpEdit').value.split('\\n').forEach(text=>{let line=document.createElement('div');line.dir='auto';line.textContent=text||' ';line.style.minHeight='1em';line.style.fontFamily=/[\\u0600-\\u06ff]/.test(text)?'Noto Nastaliq Urdu,Amiri,serif':'Inter,system-ui';out.append(line)});out.style.fontSize=tpFont+'px';$('tpSize').textContent=tpFont+'px'}\nfunction tpSave(){try{localStorage.setItem(tpKey,JSON.stringify({text:$('tpEdit').value,font:tpFont,speed:+$('tpSpeed').value,withMic:$('tpWithMic').checked}));$('tpSave').textContent='Script isi browser mein save hai.'}catch{$('tpSave').textContent='Browser storage band/full hai — text ki copy khud save karein.'}}\nfunction tpPause(message='Prompt pause hai. Tap se dobara chalayein.'){tpRunning=false;tpCountdown=0;tpCountToken++;cancelAnimationFrame(tpFrame);$('tpToggle').textContent='Prompt chalayein';$('tpState').textContent=message}\nfunction tpTick(now){if(!tpRunning)return;let d=$('tpDisplay');if(tpLast){tpCarry+=Math.min(.08,(now-tpLast)/1000)*(+$('tpSpeed').value);let px=Math.floor(tpCarry);if(px){d.scrollTop+=px;tpCarry-=px}}tpLast=now;if(d.scrollTop+d.clientHeight>=d.scrollHeight-2){tpPause('Script mukammal. Shuru se prompt dabayein.');return}tpFrame=requestAnimationFrame(tpTick)}\nasync function tpStart(){if(tpRunning||tpCountdown)return;if(!$('tpEdit').value.trim()){tpPause('Pehle apna script likhein.');return}let token=++tpCountToken;tpCountdown=3;$('tpToggle').textContent='Countdown rokein';for(let n=3;n>0;n--){if(token!==tpCountToken)return;$('tpState').textContent=String(n);await new Promise(r=>setTimeout(r,1000))}if(token!==tpCountToken||document.hidden)return;tpCountdown=0;tpRunning=true;tpLast=0;tpCarry=0;$('tpToggle').textContent='Prompt pause karein';$('tpState').textContent='Prompt chal raha hai — script par tap se pause.';tpFrame=requestAnimationFrame(tpTick)}\nfunction tpToggle(){if(tpRunning||tpCountdown)tpPause();else tpStart()}\nfunction tpFullscreen(){tpFull=!tpFull;$('tpStage').classList.toggle('tp-full',tpFull);$('tpFull').textContent=tpFull?'Full screen band karein':'Teleprompter full screen';if(tpFull){document.body.style.overflow='hidden';$('tpFull').focus()}else document.body.style.overflow=''}\ntry{let saved=JSON.parse(localStorage.getItem(tpKey)||'null');$('tpEdit').value=typeof saved?.text==='string'&&saved.text.trim()!==legacySample.trim()&&saved.text.trim()!==\"Madine ki raaton mein, gumbad-e-sabz damakta hai\\nHar aankh mein aansu hai, har dil ka diya jalta hai\\nمدینے کی راتوں میں گنبدِ سبز دمکتا ہے\\nہر آنکھ میں آنسو ہے ہر دل کا دیا جلتا ہے\\n\\nAap ke dar par aaye hain, dil lagaaye aaye hain\\nApne saare dard yahan, daal diye hain Ya Rasool Allah — Sallallahu Alaihi Wasallam\\nآپ کے در پر آئے ہیں دل لگائے آئے ہیں\\nاپنے سارے درد یہاں ڈال دیے ہیں یا رسول اللہ — صلی اللہ علیہ وسلم\\n\\nAap ka naam lete hi, dil ko sukoon aata hai\\nDurood Aap par bhejoon to, Madina qareeb aata hai\\nآپ کا نام لیتے ہی دل کو سکون آتا ہے\\nدرود آپ پہ بھیجوں تو مدینہ قریب آتا ہے\\n\\nMadina bulaa raha hai, chal parein ai mere dil\\nJahan hamaare Aqa hain, wahi hamaara ghar hai\\nمدینہ بلا رہا ہے چل پڑیں اے میرے دل\\nجہاں ہمارے آقا ہیں وہی ہمارا گھر ہے\"?saved.text:CONFIG.teleprompterDefault;tpFont=Math.max(18,Math.min(64,+saved?.font||30));$('tpSpeed').value=Math.max(5,Math.min(80,+saved?.speed||24));$('tpWithMic').checked=!!saved?.withMic}catch{$('tpEdit').value=CONFIG.teleprompterDefault}\ntpRender();$('tpSpeedValue').textContent=$('tpSpeed').value+' px/s';\n$('tpEdit').oninput=()=>{tpPause('Script badla — shuru se parhein.');$('tpDisplay').scrollTop=0;tpRender();tpSave()};\n$('tpSmaller').onclick=()=>{tpFont=Math.max(18,tpFont-2);tpRender();tpSave()};$('tpLarger').onclick=()=>{tpFont=Math.min(64,tpFont+2);tpRender();tpSave()};$('tpSpeed').oninput=()=>{$('tpSpeedValue').textContent=$('tpSpeed').value+' px/s';tpSave()};$('tpWithMic').onchange=tpSave;\n$('tpToggle').onclick=tpToggle;$('tpDisplay').onclick=tpToggle;$('tpDisplay').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();tpToggle()}};$('tpReset').onclick=()=>{tpPause('Shuru se tayyar. Prompt shuru karein.');$('tpDisplay').scrollTop=0};$('tpFull').onclick=tpFullscreen;$('tpStopMic').onclick=stopMic;\ndocument.addEventListener('keydown',e=>{if(e.key==='Escape'&&tpFull)tpFullscreen()});document.addEventListener('visibilitychange',()=>{if(document.hidden)tpPause('Tab chhupa — prompt pause hai.')});\n/* ===== END EDITABLE LOCAL TELEPROMPTER ===== */\n\n</script></body></html>\n"
+  }
 }
