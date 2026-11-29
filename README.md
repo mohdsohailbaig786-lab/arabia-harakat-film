@@ -1,3 +1,21 @@
+# SEHRA — Footage-first review 2
+
+Latest review changes: 56 distinct video sources drive 106 editable visual slots across 616.96 seconds / 18 chapters. Full-frame footage replaces the old procedural visual backbone. Roman Urdu key-line summaries, chapter titles, a pulsing world locator, quick cuts/sweeps/wipes, procedural score and ducking remain.
+
+## Size and streaming
+50 Pexels SD files were fully fetched with CORS access: 69,256,702 bytes total; largest 5,512,763 bytes. They stream on demand, with only current/next video elements loaded. Five NASA videos (three local, two remote) and one local CC0 Teri landscape bring the collection to 56 sources. Existing local narration/media is about 12.2 MB; full streamed viewing requires additional data and CDN availability. No 50-file bulk download on launch. No file over 100 MB was added.
+
+## Review limitations
+These are editable topic summaries, NOT a verbatim transcription or confirmed line-aligned subtitles. Each slot start/source/in-point/crop/transition/subtitle is in CONFIG.visuals. The page offers per-slot time/text editing, browser-local saving and JSON download. Listen and tune before publishing. Exact Rub al-Khali/Kalahari ground locations are not established; Saudi/African clips are illustrative and labeled. Pexels metadata/licenses and all 50 download URLs were checked; full individual visual screening of every source remains pending. NASA equipment/desert-testing clips have not been added: Commons NASA Desert RATS video search returned none, and unsuitable stills were not substituted. No speaker names are invented; the narrator is the owner's voiceover.
+
+## Rights
+Per-source URLs, creator credits, licenses and chapter usage: collection.json. Pexels License https://www.pexels.com/license/ permits free use/modification in websites/apps/video; no stock-platform redistribution or implied endorsement. The public CDN files are streamed, not resold as stock. NASA material: public-domain crew footage, credit Earth Science and Remote Sensing Unit, NASA Johnson Space Center; no endorsement. Teri sands CC0 is Tamil Nadu illustrative footage, not claimed Sahara.
+
+## Style
+Owner's later documentary sample is now the master style: real moving landscapes, Roman text, locator map, bold chapter cards, fact-style flow. No unlicensed reference footage was copied. His existing source engines remain archived/adapted as documented below; archived preset counts are not video-clip counts.
+
+---
+
 # SEHRA — World Desert Atlas
 
 Reviewable 16:9 animated documentary studio for the owner's 616.96-second worldwide-deserts narration. Repository name is historical: this is NOT an Arabia-only film or Fikr_e_Akhirat_77 release. Nothing has been uploaded to YouTube.
