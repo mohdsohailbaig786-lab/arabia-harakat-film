@@ -1,54 +1,68 @@
-# Arabia — Harakat Atlas (review draft)
+# SEHRA — World Desert Atlas
 
-Standalone geography film studio, not a devotional-channel release. Live: https://mohdsohailbaig786-lab.github.io/arabia-harakat-film/
+Reviewable 16:9 animated documentary studio for the owner's 616.96-second worldwide-deserts narration. Repository name is historical: this is NOT an Arabia-only film or Fikr_e_Akhirat_77 release. Nothing has been uploaded to YouTube.
 
-## Khulasa / istemal
-Chalayein se narration aur mixed soundtrack chalte hain. Default geography-audio-01-2026-11-29.mp3 isi repo mein hai: 616.96 seconds, mono 44.1 kHz, 7,404,190 bytes. Source: https://github.com/mohdsohailbaig786-lab/geography-audio . Local audio input override hai; file server ko upload nahin hoti. Timeline aur ±0.25s nudge maujood hain. Music / SFX OFF se narration-only playback/export. NASA OFF slow phone ke liye.
+## Open / export
+GitHub Pages: https://mohdsohailbaig786-lab.github.io/arabia-harakat-film/
 
-Pehle 5 sec test export karein. Video download karein full real-time render hai: taqreeban 10 min 17 sec, tab khula aur screen on rakhein. MP4 supported ho to MP4, warna asli WebM (extension rename nahin). 960x540, 24fps target, 1Mbps video +128kbps audio. Full export takreeban 87 MB ho sakta hai; memory/thermal limits phone par depend karti hain. Physical Redmi 8 par test nahin hua. Camera and all maps animate; no still-photo slideshow.
+Roman Urdu controls: Chalayein, Dobarah, Bina audio preview, Video download karein, 5 sec test export. Default narration is the owner's geography-audio-01-2026-11-29.mp3, copied with permission from https://github.com/mohdsohailbaig786-lab/geography-audio . Local audio selection overrides it without uploading the file. Duration auto-detects; seek and +/-0.25 second sync nudge are provided. Browsers require a tap to play sound.
+
+Export is real time (about 10:17), 960x540 at 24fps target, 1Mbps video and 128kbps audio. MP4 is preferred when MediaRecorder supports it; otherwise the actual WebM format is offered, never a renamed WebM. Narration, original score and SFX share the recorded Web Audio mix. Music/SFX can be disabled. Keep the tab visible and phone awake; interruption is reported. Test first on Redmi 8: full-film export and sustained frame rate on that physical phone are not guaranteed. External map libraries/data/font need internet on first load. Media loads lazily; low-resolution clips deliberately keep data costs small.
+
+## Collection FIRST
+The deserts-themed collection was assembled and its live register checked before final desert-edit integration. See [collection.json](collection.json): every media file, source, rights, credit, intended use; archived engine source snapshots; new renderer, sound and editable presets. 216 archived presets are NOT 216 rendered clips. This is a comprehensive collection for this film's planned topics, not every asset on the internet.
+
+- motion-graphics-pack: 108 Satr-e-Noor presets, 12 families x 9; archived source and adapted diagonal wipe / ink-ivory-copper typographic vocabulary.
+- map-motion-studio: 108 map studies (96 country / 12 historic); archived source, map/camera/locator treatment adapted.
+- arabia-video: eight-scene framework, globe/map/dune/particles/local-audio workflow adapted. Old Arabia narrative replaced.
+- madinah-video: typography and local-voice studio reference; archived source, not a claim every engine is reused.
+- ghazwat-video: inspected offline Python renderer, not used in browser.
+- image-library: inspected; no still photos used.
+
+All are the owner's repositories under https://github.com/mohdsohailbaig786-lab . Existing repositories remain read-only. New work: six-desert locator plan, layered dune/cold/salt/green/fog/oasis habitats, water-balance/types diagrams, animated labels, transitions, and original procedural score/SFX. Maps and terrain are explanatory illustrations, not surveyed desert boundaries.
+
+## Editable timeline / honest sync limits
+CONFIG in index.html holds Urdu/Roman text, start times, centers, colors, audio and shot duration. Cuts vary with six-second subshots, map match cuts, directional sweeps, diagonal wipes and continuously moving parallax layers. Approximate section cues are not word-aligned transcription. Review and adjust to the narration; no claim of exact narration-beat synchronization.
+
+- 0s: 0
+- 33s: 33
+- 83s: 83
+- 142s: 142
+- 180s: 180
+- 235s: 235
+- 265s: 265
+- 282s: 282
+- 304s: 304
+- 325s: 325
+- 355s: 355
+- 389s: 389
+- 431s: 431
+- 464s: 464
+- 485s: 485
+- 537s: 537
+- 577s: 577
+- 610s: 610
+
+Total: 616.96 seconds. Sahara, Rub al-Khali, Thar, Gobi, Kalahari and Namib are covered, with a hook and closing. No literal “space sound” claim: ambience is designed, not recorded in space.
 
 ## Reference editing analysis
-Read-only reference https://youtu.be/cDf98hISlDA . Onscreen title inferred at ~32s: “50 Most Incredible Geography Facts That Will Leave You Speechless”; onscreen channel branding ~47s: GeoMap Unveiled. Metadata title/channel not independently retrieved. Landscape 16:9, hence this studio 16:9. Opening map push-in, quick montage, geography facts in roughly 15–30s units, maps intercut with terrain footage and diagrams; quick cuts/whip movement, white sans-serif labels and yellow emphasis, blue oceans and green/brown land, energetic explanatory narration. Only editing language adopted; no reference footage/audio copied.
+Read-only reference: https://youtu.be/cDf98hISlDA . Onscreen title observed around 32s: “50 Most Incredible Geography Facts That Will Leave You Speechless”; branding appears as GeoMap Unveiled. Exact platform metadata could not be independently confirmed. Landscape 16:9, opening map zoom, fast fact montage, approximately 15–30-second fact units, map/real-footage/diagram alternation, quick cuts and whip movement, bold white/yellow typography, blue-ocean/earth-tone palette and energetic narration. This project adopts a moving documentary vocabulary, not the reference's footage/music or copyrighted edit. Its slower Urdu narration and Nastaliq headings require adaptation; it is not an identical replica.
 
-This is an adapted review edit, not a claim of frame-exact reproduction or final narration-beat alignment. The geography narration has not been transcribed. Chapters below are proportional estimates from the older Arabia eight-scene 228s structure; they MUST be checked against the actual words. A six-second subshot cadence adds moving maps, parallax layers, wipes and directional sweeps, but is not speech-verified.
+## Footage rights and exact usage
+All video sources are muted. Uniform navy/copper grade, grain and vignette unify the sources.
 
-## Editable scene plan
-Edit CONFIG starts / duration / Urdu / colors and SCENES Roman Urdu text in index.html.
+- [Day Pass down the Red Sea](https://commons.wikimedia.org/wiki/File:Day_Pass_down_the_Red_Sea.ogv): NASA ISS Expedition 29, 17 September 2011, public domain; 3–11s, orbital Arabia/Red Sea context only. Local nasa-red-sea-240p.webm, 289,713 bytes.
+- [Western Europe to the Arabian Peninsula](https://commons.wikimedia.org/wiki/File:Western_Europe_to_the_Arabian_Peninsula.ogv): NASA ISS Expedition 29, 21 October 2011, public domain; 18–26s, Arabia orbital context. Local nasa-arabia-night-240p.webm, 1,018,862 bytes.
+- [Evening Pass over the Sahara Desert and the Middle East](https://commons.wikimedia.org/wiki/File:Evening_Pass_over_the_Sahara_Desert_and_the_Middle_East.ogv): NASA ISS Expedition 29, 6 October 2011. [Official NASA listing](https://eol.jsc.nasa.gov/beyondthephotography/crewearthobservationsvideos/Africa.htm). Only 3–7s used for Sahara, excluding title cards and later Middle East. Local nasa-sahara-240p.webm, 451,169 bytes.
+- [Teri sands](https://commons.wikimedia.org/wiki/File:Teri_sands.webm), L. Shyamal, 2022, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). 1–14s, general sand/vegetation illustration, explicitly labeled TAMIL NADU; not represented as footage of a narrated desert. Local teri-sands-cc0-240p.webm, 3,042,814 bytes.
 
-|Start seconds|Chapter|
-|---|---|
-|0|Ibtida / Arabian peninsula hook|
-|35.18|Jazeerat-ul-Arab / three seas|
-|119.06|Hijaz / Makkah and Madinah|
-|205.65|Rub al-Khali / dunes|
-|292.24|Trade routes / Yemen–Hijaz–Sham and Misr|
-|376.13|Red Sea / orbital footage and illustrative sea layers|
-|446.48|Historic locations / Badr, Uhud, Khandaq|
-|549.31|Closing / geography context|
+NASA credit: Earth Science and Remote Sensing Unit, NASA Johnson Space Center; ISS Expedition 29 crew. [Official crew imagery/video reuse FAQ](https://esrs.jsc.nasa.gov/FAQ/) permits free use including commercial reuse, subject to noted exceptions and credit; no NASA endorsement is implied. All selected portions contain moving landscapes, not people. Commons delivery is used for compressed public-domain copies; official NASA source/policy were checked.
 
-Routes, reef points and landform cross-sections are illustrative, not survey data or historical border reconstructions. Modern Natural Earth boundaries are reference only. Geographic facts and section sync need owner review before publication.
+## Music / software / data
+The new procedural sine-pad score, filtered-noise ambience and transition sweeps are original work dedicated CC0-1.0. No third-party commercial music or field recordings. Narration RMS ducks the score; final perceived mix should be checked on headphones/phone. This CC0 dedication does not relicense the owner's narration or adapted repository code.
 
-## Comprehensive collection and actual reuse
-collection.json is the structured asset register, with source, permission/license, credit and use per asset. It archives the full source of the 108-entry Satr-e-Noor collection (12 engines x9 variations) and the 108 map studies (96 country +12 historic studies). These are reusable presets, NOT 216 individually rendered clips and NOT all 216 inserted into this film. Existing repositories remain unchanged.
-- arabia-video: eight chapter framework, globe, maps, dunes, routes, markers adapted.
-- motion-graphics-pack: diagonal wipe and ink/ivory/copper visual language adapted.
-- map-motion-studio: study collection archived; geographic motion vocabulary/historic locations reused through Arabia renderer.
-- madinah-video: Nastaliq/local-audio workflow inspiration, not wholesale code reuse.
-- ghazwat-video: offline Python renderer inspected, not used in browser.
-- image-library: inspected, no still photographs used.
-All six source repos: https://github.com/mohdsohailbaig786-lab (append repository name). Owner authorized reuse; this does not relicense their entire codebase.
-New: moving Urdu title/atlas reticle, light sweep, parallax terrain/sea sections, subshot editorial cadence, compact footage integration, mixed-audio export and original sound design.
-
-## Footage rights / credits
-NASA / ISS Expedition 29 crew, public domain according to the per-file Wikimedia Commons PD-USGov-NASA records:
-1. Day Pass down the Red Sea, 17 September 2011: https://commons.wikimedia.org/wiki/File:Day_Pass_down_the_Red_Sea.ogv . Local 240p derivative 289,713 bytes; moving segment 3–11s only.
-2. Western Europe to the Arabian Peninsula, 21 October 2011: https://commons.wikimedia.org/wiki/File:Western_Europe_to_the_Arabian_Peninsula.ogv . Local 240p derivative 1,018,862 bytes; moving segment 18–26s only.
-Opening/end title cards excluded. No people/faces in the selected segments. NASA credit is attribution, not endorsement. **Official NASA/eol/images/svs pages repeatedly failed through the browser network. Official per-clip terms verification remains unresolved; Commons per-file public-domain evidence was checked.** Do not mistake this for verified official NASA permission.
-
-Other free material: Natural Earth public-domain maps, official terms https://www.naturalearthdata.com/about/terms-of-use/ . Made with Natural Earth. D3 7.9.0 and topojson-client 3.1.0 ISC; Noto Nastaliq Urdu SIL OFL 1.1. CDN/font availability requires internet. NASA clips and narration are local to this repo; no heavy image collection loads on startup.
-
-## Sound design / new scope
-Owner explicitly requested documentary music and sound effects for this standalone geography project. No commercial music or third-party SFX recordings are used. The new procedural score and SFX are original: slow sine-pad harmony, seeded filtered-noise desert wind/water-like ambience and brief transition sweeps. They are illustrative sound design, not recordings of space or actual locations. Newly authored score/SFX dedicated CC0-1.0; this dedication does not cover owner narration, adapted engines or other third-party assets. Narration RMS ducks the score; checkbox disables music/SFX. All connect to one WebAudio mix captured by MediaRecorder alongside canvas. Final subjective balance still needs listening review.
+Natural Earth maps: public domain, https://www.naturalearthdata.com/about/terms-of-use/ . Credit: Made with Natural Earth. No warranty of geographic accuracy.
+D3 7.9.0, Copyright 2010–2023 Mike Bostock, ISC: https://cdn.jsdelivr.net/npm/d3@7.9.0/LICENSE . topojson-client 3.1.0, Copyright 2012–2019 Michael Bostock, ISC: https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/LICENSE . Preserve their copyright/permission notices when redistributing. Noto Nastaliq Urdu, Noto Project Authors, SIL OFL 1.1: https://raw.githubusercontent.com/notofonts/nastaliq/main/OFL.txt . Fonts and libraries remain linked to their upstream distributions.
 
 ## Review state
-No YouTube upload or social publication. Only this new repository changed. Owner review required before task closure. Timing/phone/performance/export results must be reported honestly; a short successful test is not proof of a complete 616.96s render. This project is not yet a verified final professional edit.
+This is a browser-rendered film project, not a pre-rendered ten-minute MP4. A short export is the verification target; full-length mobile rendering and exact speech-aligned cuts remain owner-review items. Nothing is submitted to a video platform. Owner review is required before considering the task closed.
