@@ -1,3 +1,13 @@
+# Desert film — motion-screened review 5
+
+Current audit: **63 candidate sources, 52 active real-video sources, 106 editable visual slots**. Seven former sources and four new candidates are excluded from playback for insufficient visible motion. The audit register retains them for transparency, not as usable collection claims.
+
+Active Pexels SD remote files total 66903845 bytes; NASA/Commons remote files and local narration/footage are additional. Clips stream on demand; these remote files are not committed to this repo. Slow data can cause buffering. The recorder pauses with the narration while waiting for footage.
+
+Six new candidates were watched completely; only the road-grid drone sweep and Ouarzazate oasis pan were accepted. The opening now uses a previously screened moving drone shot rather than near-static sand ripples.
+
+Review limits: subtitles are editable Roman Urdu summaries, not a verified transcript; all 106 timings are approximate, not speech-aligned. Geographic illustrative shots are labelled; not every shot depicts its named chapter location. NASA RATS footage is Arizona research context, with original source audio muted and NASA broadcast overlay retained. The full 616.96-second export is not yet certified.
+
 # SEHRA — Footage-first review 2
 
 Latest review changes: 57 distinct video sources drive 106 editable visual slots across 616.96 seconds / 18 chapters. Full-frame footage replaces the old procedural visual backbone. Roman Urdu key-line summaries, chapter titles, a pulsing world locator, quick cuts/sweeps/wipes, procedural score and ducking remain.
