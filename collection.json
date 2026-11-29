@@ -1,6 +1,6 @@
 {
-  "version": "footage-motion-screened-review-5",
-  "status": "63 audited sources; 52 active moving sources; 106 estimated editable visual slots. Owner review pending.",
+  "version": "review-6-repeat-limit-and-mobile-subtitles",
+  "status": "Collection audit retained; 52 real sources, each used at most twice, 74 footage slots and 32 original animated explanation slots. Narration script pending.",
   "narration": {
     "file": "geography-audio-01-2026-11-29.mp3",
     "source": "https://github.com/mohdsohailbaig786-lab/geography-audio",
@@ -554,7 +554,8 @@
       "bytes": 607033,
       "chapters": [],
       "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "px17629657",
@@ -576,7 +577,11 @@
         3
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        0,
+        142
+      ]
     },
     {
       "id": "px28782169",
@@ -597,7 +602,10 @@
         3
       ],
       "visualScreening": "Watched: real quad-bike/motorcycle activity in dunes; static camera but moving subjects; no watermark",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        148.33
+      ]
     },
     {
       "id": "px17629832",
@@ -619,7 +627,11 @@
         6
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        235,
+        265
+      ]
     },
     {
       "id": "px16381940",
@@ -638,7 +650,8 @@
       "bytes": 540283,
       "chapters": [],
       "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "px8865816",
@@ -657,7 +670,8 @@
       "bytes": 735905,
       "chapters": [],
       "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "px8865223",
@@ -675,11 +689,13 @@
       "label": "ILLUSTRATIVE LANDSCAPE / MART  PRODUCTION",
       "bytes": 763884,
       "chapters": [
-        4,
-        13
+        4
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        180
+      ]
     },
     {
       "id": "px33665977",
@@ -697,10 +713,15 @@
       "label": "ILLUSTRATIVE LANDSCAPE / João  Pavese",
       "bytes": 618662,
       "chapters": [
+        3,
         4
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        167.33,
+        222.78
+      ]
     },
     {
       "id": "px6573932",
@@ -718,10 +739,13 @@
       "label": "ILLUSTRATIVE LANDSCAPE / ArtHouse Studio",
       "bytes": 947960,
       "chapters": [
-        4
+        0
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        11
+      ]
     },
     {
       "id": "px8865766",
@@ -740,7 +764,8 @@
       "bytes": 925972,
       "chapters": [],
       "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "px4361415",
@@ -762,7 +787,11 @@
         9
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        204.44,
+        343
+      ]
     },
     {
       "id": "px6573938",
@@ -783,7 +812,10 @@
         4
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        198.33
+      ]
     },
     {
       "id": "px16905150",
@@ -802,7 +834,8 @@
       "bytes": 2338935,
       "chapters": [],
       "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "px10053336",
@@ -823,7 +856,10 @@
         8
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        304
+      ]
     },
     {
       "id": "px19745264",
@@ -844,7 +880,10 @@
         7
       ],
       "visualScreening": "Watched: wind visibly blows dune sand; no people/animals/watermark",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        282
+      ]
     },
     {
       "id": "px19745259",
@@ -865,7 +904,10 @@
         7
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        287.5
+      ]
     },
     {
       "id": "px29869528",
@@ -886,7 +928,10 @@
         8
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        309.25
+      ]
     },
     {
       "id": "px6573930",
@@ -905,11 +950,14 @@
       "bytes": 1279569,
       "chapters": [
         4,
-        8,
-        13
+        9
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        186.11,
+        331
+      ]
     },
     {
       "id": "px8397874",
@@ -928,11 +976,14 @@
       "bytes": 590345,
       "chapters": [
         4,
-        8,
         9
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        192.22,
+        337
+      ]
     },
     {
       "id": "px28916864",
@@ -950,11 +1001,15 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Florian Delée",
       "bytes": 683130,
       "chapters": [
-        9,
-        13
+        0,
+        9
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        22,
+        325
+      ]
     },
     {
       "id": "px33911366",
@@ -976,7 +1031,11 @@
         11
       ],
       "visualScreening": "Watched: continuous pan, tourists and domesticated camels; no watermark",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        355,
+        389
+      ]
     },
     {
       "id": "px36593776",
@@ -994,12 +1053,13 @@
       "label": "JAISALMER / THAR / In Old News LLC",
       "bytes": 811096,
       "chapters": [
-        10,
-        11,
         12
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        431
+      ]
     },
     {
       "id": "px36593798",
@@ -1017,12 +1077,13 @@
       "label": "JAISALMER / THAR / In Old News LLC",
       "bytes": 1467707,
       "chapters": [
-        10,
-        11,
         12
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        436.5
+      ]
     },
     {
       "id": "px36593695",
@@ -1040,12 +1101,13 @@
       "label": "JAISALMER / THAR / In Old News LLC",
       "bytes": 1102503,
       "chapters": [
-        10,
-        11,
         12
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        442
+      ]
     },
     {
       "id": "px36593795",
@@ -1063,12 +1125,13 @@
       "label": "JAISALMER / THAR / In Old News LLC",
       "bytes": 5512763,
       "chapters": [
-        10,
-        11,
         12
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        447.5
+      ]
     },
     {
       "id": "px36767962",
@@ -1087,11 +1150,14 @@
       "bytes": 1372295,
       "chapters": [
         10,
-        11,
-        12
+        11
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        360.67,
+        401
+      ]
     },
     {
       "id": "px4797159",
@@ -1109,13 +1175,15 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Amit Batra",
       "bytes": 1650958,
       "chapters": [
-        5,
-        6,
-        11,
-        12
+        10,
+        11
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        366.33,
+        395
+      ]
     },
     {
       "id": "px9318297",
@@ -1134,10 +1202,14 @@
       "bytes": 2991849,
       "chapters": [
         2,
-        14
+        4
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        83,
+        210.56
+      ]
     },
     {
       "id": "px28713590",
@@ -1155,10 +1227,15 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Jazz Singh",
       "bytes": 2597907,
       "chapters": [
+        4,
         14
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        216.67,
+        496.56
+      ]
     },
     {
       "id": "px4360140",
@@ -1180,7 +1257,11 @@
         14
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        94.8,
+        485
+      ]
     },
     {
       "id": "px4360053",
@@ -1199,7 +1280,8 @@
       "bytes": 951411,
       "chapters": [],
       "visualScreening": "EXCLUDED: watched near-static rocky landscape",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "px4360139",
@@ -1217,11 +1299,13 @@
       "label": "MONGOLIA / Adrien JACTA",
       "bytes": 773958,
       "chapters": [
-        2,
         14
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        490.78
+      ]
     },
     {
       "id": "px33660369",
@@ -1239,11 +1323,13 @@
       "label": "ILLUSTRATIVE LANDSCAPE / K",
       "bytes": 2186612,
       "chapters": [
-        5,
         15
       ],
       "visualScreening": "Watched: smooth forward drone movement over arid savanna; no people/animals/watermark",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        537
+      ]
     },
     {
       "id": "px33660358",
@@ -1261,11 +1347,13 @@
       "label": "ILLUSTRATIVE LANDSCAPE / K",
       "bytes": 1185268,
       "chapters": [
-        5,
         15
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        542.71
+      ]
     },
     {
       "id": "px11025493",
@@ -1286,7 +1374,10 @@
         15
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        548.43
+      ]
     },
     {
       "id": "px33660356",
@@ -1307,7 +1398,10 @@
         15
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        554.14
+      ]
     },
     {
       "id": "px33660380",
@@ -1328,7 +1422,10 @@
         15
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        559.86
+      ]
     },
     {
       "id": "px11563618",
@@ -1346,14 +1443,13 @@
       "label": "NAMIBIA / Deon van Rooyen",
       "bytes": 2225130,
       "chapters": [
-        0,
-        1,
-        2,
-        9,
         16
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        577
+      ]
     },
     {
       "id": "px34162311",
@@ -1375,7 +1471,11 @@
         16
       ],
       "visualScreening": "Watched: smooth pan across dunes, distant walker; no watermark",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        112.5,
+        582.5
+      ]
     },
     {
       "id": "px11563682",
@@ -1393,11 +1493,13 @@
       "label": "NAMIBIA / Deon van Rooyen",
       "bytes": 1144314,
       "chapters": [
-        2,
         16
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        588
+      ]
     },
     {
       "id": "px41192503",
@@ -1415,11 +1517,13 @@
       "label": "NAMIBIA / IRINA",
       "bytes": 777101,
       "chapters": [
-        2,
         16
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        593.5
+      ]
     },
     {
       "id": "px13831210",
@@ -1441,7 +1545,11 @@
         16
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        106.6,
+        599
+      ]
     },
     {
       "id": "px31761651",
@@ -1459,12 +1567,13 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Dubang chang",
       "bytes": 2377532,
       "chapters": [
-        1,
-        13,
         16
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        604.5
+      ]
     },
     {
       "id": "px27608394",
@@ -1486,7 +1595,11 @@
         14
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        33,
+        502.33
+      ]
     },
     {
       "id": "px6723893",
@@ -1508,7 +1621,11 @@
         14
       ],
       "visualScreening": "Watched: genuine cloud timelapse; fixed camera with moving clouds",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        39.25,
+        508.11
+      ]
     },
     {
       "id": "px27608392",
@@ -1527,10 +1644,14 @@
       "bytes": 676300,
       "chapters": [
         1,
-        14
+        5
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        45.5,
+        253
+      ]
     },
     {
       "id": "px9010836",
@@ -1552,7 +1673,11 @@
         5
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        51.75,
+        247
+      ]
     },
     {
       "id": "px27952578",
@@ -1570,12 +1695,13 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Alex Moliski",
       "bytes": 475854,
       "chapters": [
-        0,
-        14,
         17
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        610
+      ]
     },
     {
       "id": "px7639728",
@@ -1594,11 +1720,14 @@
       "bytes": 750666,
       "chapters": [
         0,
-        1,
-        9
+        8
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        5.5,
+        314.5
+      ]
     },
     {
       "id": "px4996615",
@@ -1617,7 +1746,8 @@
       "bytes": 502452,
       "chapters": [],
       "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
-      "activeInFilm": false
+      "activeInFilm": false,
+      "slotStarts": []
     },
     {
       "id": "nasa-sahara",
@@ -1630,7 +1760,10 @@
         3
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        154.67
+      ]
     },
     {
       "id": "nasa-night",
@@ -1643,7 +1776,10 @@
         7
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        293
+      ]
     },
     {
       "id": "nasa-red",
@@ -1656,7 +1792,10 @@
         7
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        298.5
+      ]
     },
     {
       "id": "teri",
@@ -1666,11 +1805,13 @@
       "label": "TERI, TAMIL NADU / ILLUSTRATION",
       "bytes": null,
       "chapters": [
-        6,
-        15
+        2
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        100.7
+      ]
     },
     {
       "id": "nasa-extra-0",
@@ -1685,11 +1826,15 @@
       "label": "NASA ISS / NORTH AFRICA CONTEXT",
       "bytes": null,
       "chapters": [
-        1,
+        0,
         3
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        16.5,
+        161
+      ]
     },
     {
       "id": "nasa-extra-1",
@@ -1704,11 +1849,13 @@
       "label": "NASA ISS / AFRICA NIGHT CONTEXT",
       "bytes": null,
       "chapters": [
-        0,
         15
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        565.57
+      ]
     },
     {
       "id": "nasa-rats",
@@ -1726,7 +1873,10 @@
         2
       ],
       "visualScreening": "Watched: 7–15 seconds equipment/mobility tests; original soundtrack/music excluded by muted video",
-      "activeInFilm": true
+      "activeInFilm": true,
+      "slotStarts": [
+        88.9
+      ]
     },
     {
       "id": "px33273198",
@@ -1745,7 +1895,8 @@
       "bytes": 510721,
       "activeInFilm": false,
       "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
-      "chapters": []
+      "chapters": [],
+      "slotStarts": []
     },
     {
       "id": "px8498207",
@@ -1764,7 +1915,8 @@
       "bytes": 1426782,
       "activeInFilm": false,
       "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
-      "chapters": []
+      "chapters": [],
+      "slotStarts": []
     },
     {
       "id": "px8865609",
@@ -1784,8 +1936,10 @@
       "activeInFilm": true,
       "visualScreening": "Watched complete clip: continuous real camera sweep/pan; no graphic overlays",
       "chapters": [
-        3,
-        4
+        12
+      ],
+      "slotStarts": [
+        453
       ]
     },
     {
@@ -1805,7 +1959,8 @@
       "bytes": 895501,
       "activeInFilm": false,
       "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
-      "chapters": []
+      "chapters": [],
+      "slotStarts": []
     },
     {
       "id": "px37525438",
@@ -1825,7 +1980,12 @@
       "activeInFilm": true,
       "visualScreening": "Watched complete clip: continuous real camera sweep/pan; no graphic overlays",
       "chapters": [
-        4
+        5,
+        6
+      ],
+      "slotStarts": [
+        241,
+        270.67
       ]
     },
     {
@@ -1845,7 +2005,8 @@
       "bytes": 251631,
       "activeInFilm": false,
       "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
-      "chapters": []
+      "chapters": [],
+      "slotStarts": []
     }
   ],
   "visualSlots": [
@@ -1858,62 +2019,74 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Jahan pani kahani likhta hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA"
     },
     {
       "start": 5.5,
       "chapter": 0,
-      "asset": "px17629657",
+      "asset": "px7639728",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Pehla sawal: sehra sirf rait hai?",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA"
     },
     {
       "start": 11,
       "chapter": 0,
-      "asset": "px27952578",
+      "asset": "px6573932",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Jahan pani kahani likhta hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA"
     },
     {
       "start": 16.5,
       "chapter": 0,
-      "asset": "px7639728",
+      "asset": "nasa-extra-0",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Pehla sawal: sehra sirf rait hai?",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA"
     },
     {
       "start": 22,
       "chapter": 0,
-      "asset": "px11563618",
+      "asset": "px28916864",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Jahan pani kahani likhta hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA"
     },
     {
       "start": 27.5,
       "chapter": 0,
-      "asset": "nasa-extra-1",
-      "in": 3,
+      "asset": null,
+      "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Pehla sawal: sehra sirf rait hai?",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for SEHRA"
     },
     {
       "start": 33,
@@ -1924,7 +2097,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Rait nahin — pani ka tawazun",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KAMI-E-AAB"
     },
     {
       "start": 39.25,
@@ -1935,7 +2110,9 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Barish • bukharat • zameen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KAMI-E-AAB"
     },
     {
       "start": 45.5,
@@ -1946,7 +2123,9 @@
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Rait nahin — pani ka tawazun",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KAMI-E-AAB"
     },
     {
       "start": 51.75,
@@ -1957,51 +2136,61 @@
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Barish • bukharat • zameen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KAMI-E-AAB"
     },
     {
       "start": 58,
       "chapter": 1,
-      "asset": "px11563618",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Rait nahin — pani ka tawazun",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for KAMI-E-AAB"
     },
     {
       "start": 64.25,
       "chapter": 1,
-      "asset": "px7639728",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Barish • bukharat • zameen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for KAMI-E-AAB"
     },
     {
       "start": 70.5,
       "chapter": 1,
-      "asset": "px31761651",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Rait nahin — pani ka tawazun",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for KAMI-E-AAB"
     },
     {
       "start": 76.75,
       "chapter": 1,
-      "asset": "nasa-extra-0",
-      "in": 21,
+      "asset": null,
+      "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Barish • bukharat • zameen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for KAMI-E-AAB"
     },
     {
       "start": 83,
@@ -2012,18 +2201,22 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Garm, sard aur sahili sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA KI AQSAAM"
     },
     {
       "start": 88.9,
       "chapter": 2,
       "asset": "nasa-rats",
-      "in": 7,
+      "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Har sehra aik jaisa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA KI AQSAAM"
     },
     {
       "start": 94.8,
@@ -2034,84 +2227,100 @@
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Garm, sard aur sahili sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA KI AQSAAM"
     },
     {
       "start": 100.7,
       "chapter": 2,
-      "asset": "px4360140",
+      "asset": "teri",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Har sehra aik jaisa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA KI AQSAAM"
     },
     {
       "start": 106.6,
       "chapter": 2,
-      "asset": "px4360139",
+      "asset": "px13831210",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Garm, sard aur sahili sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA KI AQSAAM"
     },
     {
       "start": 112.5,
       "chapter": 2,
-      "asset": "px11563618",
+      "asset": "px34162311",
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
       "graphic": "none",
       "subtitle": "Har sehra aik jaisa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SEHRA KI AQSAAM"
     },
     {
       "start": 118.4,
       "chapter": 2,
-      "asset": "px34162311",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Garm, sard aur sahili sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for SEHRA KI AQSAAM"
     },
     {
       "start": 124.3,
       "chapter": 2,
-      "asset": "px11563682",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Har sehra aik jaisa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for SEHRA KI AQSAAM"
     },
     {
       "start": 130.2,
       "chapter": 2,
-      "asset": "px41192503",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Garm, sard aur sahili sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for SEHRA KI AQSAAM"
     },
     {
       "start": 136.1,
       "chapter": 2,
-      "asset": "px13831210",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Har sehra aik jaisa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for SEHRA KI AQSAAM"
     },
     {
       "start": 142,
@@ -2122,73 +2331,87 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Shumali Africa ka wasee sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SAHARA"
     },
     {
       "start": 148.33,
       "chapter": 3,
-      "asset": "px17629657",
+      "asset": "px28782169",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Maqam ka naqsha — hudood tamseeli",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SAHARA"
     },
     {
       "start": 154.67,
       "chapter": 3,
-      "asset": "px28782169",
+      "asset": "nasa-sahara",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Shumali Africa ka wasee sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SAHARA"
     },
     {
       "start": 161,
       "chapter": 3,
-      "asset": "nasa-sahara",
-      "in": 3,
+      "asset": "nasa-extra-0",
+      "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Maqam ka naqsha — hudood tamseeli",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SAHARA"
     },
     {
       "start": 167.33,
       "chapter": 3,
-      "asset": "nasa-extra-0",
-      "in": 21,
+      "asset": "px33665977",
+      "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Shumali Africa ka wasee sehra",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for SAHARA"
     },
     {
       "start": 173.67,
       "chapter": 3,
-      "asset": "px8865609",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Maqam ka naqsha — hudood tamseeli",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for SAHARA"
     },
     {
       "start": 180,
       "chapter": 4,
-      "asset": "px8865609",
+      "asset": "px8865223",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Badalti zameen, hawa ke naqsh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 186.11,
@@ -2199,84 +2422,100 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 192.22,
       "chapter": 4,
-      "asset": "px8865223",
+      "asset": "px8397874",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Badalti zameen, hawa ke naqsh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 198.33,
       "chapter": 4,
-      "asset": "px33665977",
+      "asset": "px6573938",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 204.44,
       "chapter": 4,
-      "asset": "px6573932",
+      "asset": "px4361415",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Badalti zameen, hawa ke naqsh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 210.56,
       "chapter": 4,
-      "asset": "px8397874",
+      "asset": "px9318297",
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
       "graphic": "none",
       "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 216.67,
       "chapter": 4,
-      "asset": "px4361415",
+      "asset": "px28713590",
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Badalti zameen, hawa ke naqsh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 222.78,
       "chapter": 4,
-      "asset": "px6573938",
+      "asset": "px33665977",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Teelay aur pathreeli satah ka tamseeli manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RAIT AUR PATHAR"
     },
     {
       "start": 228.89,
       "chapter": 4,
-      "asset": "px37525438",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Badalti zameen, hawa ke naqsh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for RAIT AUR PATHAR"
     },
     {
       "start": 235,
@@ -2287,51 +2526,61 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Climate aur zameen ka badalta rishta",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA SAHARA"
     },
     {
       "start": 241,
       "chapter": 5,
-      "asset": "px4797159",
+      "asset": "px37525438",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Maazi mein aik mukhtalif manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA SAHARA"
     },
     {
       "start": 247,
       "chapter": 5,
-      "asset": "px33660369",
+      "asset": "px9010836",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Climate aur zameen ka badalta rishta",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA SAHARA"
     },
     {
       "start": 253,
       "chapter": 5,
-      "asset": "px33660358",
+      "asset": "px27608392",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Maazi mein aik mukhtalif manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA SAHARA"
     },
     {
       "start": 259,
       "chapter": 5,
-      "asset": "px9010836",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Climate aur zameen ka badalta rishta",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for BADALTA SAHARA"
     },
     {
       "start": 265,
@@ -2342,29 +2591,35 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Pani ke gird zindagi",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAKHLISTAN"
     },
     {
       "start": 270.67,
       "chapter": 6,
-      "asset": "px4797159",
+      "asset": "px37525438",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Tamseeli parallax manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAKHLISTAN"
     },
     {
       "start": 276.33,
       "chapter": 6,
-      "asset": "teri",
-      "in": 1,
+      "asset": null,
+      "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Pani ke gird zindagi",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for NAKHLISTAN"
     },
     {
       "start": 282,
@@ -2375,7 +2630,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "NASA ISS footage: Arabia / Red Sea context",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RUB AL-KHALI"
     },
     {
       "start": 287.5,
@@ -2386,29 +2643,35 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Jazeerat-ul-Arab ka raitila manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RUB AL-KHALI"
     },
     {
       "start": 293,
       "chapter": 7,
       "asset": "nasa-night",
-      "in": 18,
+      "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "NASA ISS footage: Arabia / Red Sea context",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RUB AL-KHALI"
     },
     {
       "start": 298.5,
       "chapter": 7,
       "asset": "nasa-red",
-      "in": 3,
+      "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Jazeerat-ul-Arab ka raitila manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for RUB AL-KHALI"
     },
     {
       "start": 304,
@@ -2419,7 +2682,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Rang aur harkat se mahaul ki tashreeh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GARAM HAWA"
     },
     {
       "start": 309.25,
@@ -2430,29 +2695,35 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Din, raat aur sehra ki satah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GARAM HAWA"
     },
     {
       "start": 314.5,
       "chapter": 8,
-      "asset": "px6573930",
+      "asset": "px7639728",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Rang aur harkat se mahaul ki tashreeh",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GARAM HAWA"
     },
     {
       "start": 319.75,
       "chapter": 8,
-      "asset": "px8397874",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Din, raat aur sehra ki satah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for GARAM HAWA"
     },
     {
       "start": 325,
@@ -2463,51 +2734,61 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Tamseeli wave diagram — field recording nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOONJTE TEELAY"
     },
     {
       "start": 331,
       "chapter": 9,
-      "asset": "px11563618",
+      "asset": "px6573930",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Rait ki harkat aur zindagi",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOONJTE TEELAY"
     },
     {
       "start": 337,
       "chapter": 9,
-      "asset": "px7639728",
+      "asset": "px8397874",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Tamseeli wave diagram — field recording nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOONJTE TEELAY"
     },
     {
       "start": 343,
       "chapter": 9,
-      "asset": "px8397874",
+      "asset": "px4361415",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Rait ki harkat aur zindagi",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOONJTE TEELAY"
     },
     {
       "start": 349,
       "chapter": 9,
-      "asset": "px4361415",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Tamseeli wave diagram — field recording nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for GOONJTE TEELAY"
     },
     {
       "start": 355,
@@ -2518,7 +2799,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Hindustan aur Pakistan",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for THAR"
     },
     {
       "start": 360.67,
@@ -2529,62 +2812,74 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Maqam ki nishandahi, sarhad ka daawa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for THAR"
     },
     {
       "start": 366.33,
       "chapter": 10,
-      "asset": "px36593776",
+      "asset": "px4797159",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Hindustan aur Pakistan",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for THAR"
     },
     {
       "start": 372,
       "chapter": 10,
-      "asset": "px36593798",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Maqam ki nishandahi, sarhad ka daawa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for THAR"
     },
     {
       "start": 377.67,
       "chapter": 10,
-      "asset": "px36593695",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Hindustan aur Pakistan",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for THAR"
     },
     {
       "start": 383.33,
       "chapter": 10,
-      "asset": "px36593795",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Maqam ki nishandahi, sarhad ka daawa nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for THAR"
     },
     {
       "start": 389,
       "chapter": 11,
-      "asset": "px36767962",
+      "asset": "px33911366",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Sehra khali nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for ZINDAGI KA NIZAM"
     },
     {
       "start": 395,
@@ -2595,62 +2890,74 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Zameen • pani • pauday • habitat",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for ZINDAGI KA NIZAM"
     },
     {
       "start": 401,
       "chapter": 11,
-      "asset": "px33911366",
+      "asset": "px36767962",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Sehra khali nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for ZINDAGI KA NIZAM"
     },
     {
       "start": 407,
       "chapter": 11,
-      "asset": "px36593776",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Zameen • pani • pauday • habitat",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for ZINDAGI KA NIZAM"
     },
     {
       "start": 413,
       "chapter": 11,
-      "asset": "px36593798",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Sehra khali nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for ZINDAGI KA NIZAM"
     },
     {
       "start": 419,
       "chapter": 11,
-      "asset": "px36593695",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Zameen • pani • pauday • habitat",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for ZINDAGI KA NIZAM"
     },
     {
       "start": 425,
       "chapter": 11,
-      "asset": "px36593795",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Sehra khali nahin",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for ZINDAGI KA NIZAM"
     },
     {
       "start": 431,
@@ -2661,7 +2968,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Har rang ek tamseeli layer hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA THAR"
     },
     {
       "start": 436.5,
@@ -2672,7 +2981,9 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Zameen aur sabzay ka rishta",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA THAR"
     },
     {
       "start": 442,
@@ -2683,7 +2994,9 @@
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Har rang ek tamseeli layer hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA THAR"
     },
     {
       "start": 447.5,
@@ -2694,73 +3007,87 @@
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Zameen aur sabzay ka rishta",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA THAR"
     },
     {
       "start": 453,
       "chapter": 12,
-      "asset": "px36767962",
+      "asset": "px8865609",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Har rang ek tamseeli layer hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for BADALTA THAR"
     },
     {
       "start": 458.5,
       "chapter": 12,
-      "asset": "px4797159",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Zameen aur sabzay ka rishta",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for BADALTA THAR"
     },
     {
       "start": 464,
       "chapter": 13,
-      "asset": "px6573930",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "locator",
+      "graphic": "topic",
       "subtitle": "Tamseeli namkeen satah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for RANN OF KUTCH"
     },
     {
       "start": 469.25,
       "chapter": 13,
-      "asset": "px8865223",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Namak, pani aur khula ufaq",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for RANN OF KUTCH"
     },
     {
       "start": 474.5,
       "chapter": 13,
-      "asset": "px28916864",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Tamseeli namkeen satah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for RANN OF KUTCH"
     },
     {
       "start": 479.75,
       "chapter": 13,
-      "asset": "px31761651",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Namak, pani aur khula ufaq",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for RANN OF KUTCH"
     },
     {
       "start": 485,
@@ -2771,95 +3098,113 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Sard sehra, pathar aur wasee faslay",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOBI"
     },
     {
       "start": 490.78,
       "chapter": 14,
-      "asset": "px4360140",
+      "asset": "px4360139",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Mongolia aur Cheen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOBI"
     },
     {
       "start": 496.56,
       "chapter": 14,
-      "asset": "px4360139",
+      "asset": "px28713590",
       "in": 0.25,
       "crop": 1.13,
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Sard sehra, pathar aur wasee faslay",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOBI"
     },
     {
       "start": 502.33,
       "chapter": 14,
-      "asset": "px9318297",
+      "asset": "px27608394",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Mongolia aur Cheen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOBI"
     },
     {
       "start": 508.11,
       "chapter": 14,
-      "asset": "px28713590",
+      "asset": "px6723893",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Sard sehra, pathar aur wasee faslay",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for GOBI"
     },
     {
       "start": 513.89,
       "chapter": 14,
-      "asset": "px27608394",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Mongolia aur Cheen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for GOBI"
     },
     {
       "start": 519.67,
       "chapter": 14,
-      "asset": "px27608392",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Sard sehra, pathar aur wasee faslay",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for GOBI"
     },
     {
       "start": 525.44,
       "chapter": 14,
-      "asset": "px27952578",
+      "asset": null,
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Mongolia aur Cheen",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for GOBI"
     },
     {
       "start": 531.22,
       "chapter": 14,
-      "asset": "px6723893",
+      "asset": null,
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Sard sehra, pathar aur wasee faslay",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for GOBI"
     },
     {
       "start": 537,
@@ -2870,7 +3215,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Junoobi Africa ka manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KALAHARI"
     },
     {
       "start": 542.71,
@@ -2881,7 +3228,9 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Botswana aur gird-o-nawah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KALAHARI"
     },
     {
       "start": 548.43,
@@ -2892,7 +3241,9 @@
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Junoobi Africa ka manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KALAHARI"
     },
     {
       "start": 554.14,
@@ -2903,7 +3254,9 @@
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Botswana aur gird-o-nawah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KALAHARI"
     },
     {
       "start": 559.86,
@@ -2914,29 +3267,35 @@
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Junoobi Africa ka manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KALAHARI"
     },
     {
       "start": 565.57,
       "chapter": 15,
-      "asset": "teri",
-      "in": 1,
+      "asset": "nasa-extra-1",
+      "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
       "graphic": "none",
       "subtitle": "Botswana aur gird-o-nawah",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for KALAHARI"
     },
     {
       "start": 571.29,
       "chapter": 15,
-      "asset": "nasa-extra-1",
-      "in": 3,
+      "asset": null,
+      "in": 0.25,
       "crop": 1,
       "transition": "wipe",
-      "graphic": "none",
+      "graphic": "topic",
       "subtitle": "Junoobi Africa ka manzar",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "motion",
+      "relevance": "Original animated explanation for KALAHARI"
     },
     {
       "start": 577,
@@ -2947,7 +3306,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Dhundle ufaq aur paudon ki duniya",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAMIB"
     },
     {
       "start": 582.5,
@@ -2958,7 +3319,9 @@
       "transition": "sweep",
       "graphic": "topic",
       "subtitle": "Sahil aur sehra ka milap",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAMIB"
     },
     {
       "start": 588,
@@ -2969,7 +3332,9 @@
       "transition": "wipe",
       "graphic": "none",
       "subtitle": "Dhundle ufaq aur paudon ki duniya",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAMIB"
     },
     {
       "start": 593.5,
@@ -2980,7 +3345,9 @@
       "transition": "cut",
       "graphic": "none",
       "subtitle": "Sahil aur sehra ka milap",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAMIB"
     },
     {
       "start": 599,
@@ -2991,7 +3358,9 @@
       "transition": "cut",
       "graphic": "topic",
       "subtitle": "Dhundle ufaq aur paudon ki duniya",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAMIB"
     },
     {
       "start": 604.5,
@@ -3002,7 +3371,9 @@
       "transition": "sweep",
       "graphic": "none",
       "subtitle": "Sahil aur sehra ka milap",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for NAMIB"
     },
     {
       "start": 610,
@@ -3013,7 +3384,9 @@
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "Ilm ka safar jaari hai",
-      "subtitleVerified": false
+      "subtitleVerified": false,
+      "kind": "footage",
+      "relevance": "Regional source or explicitly labelled closest illustrative landscape for IKHTITAM"
     }
   ],
   "delivery": {
@@ -3096,5 +3469,72 @@
       "px7045895"
     ],
     "note": "Six weak original clips replaced; four of six new candidates rejected. Active count intentionally reduced rather than include near-static footage."
+  },
+  "subtitleTrack": {
+    "status": "Awaiting owner narration script; summary placeholders are not transcription",
+    "language": "Roman Urdu",
+    "cues": [],
+    "editable": "CONFIG.subtitleCues [{start,end,text}] independent of visual slots"
+  },
+  "reuseAudit": {
+    "maxUses": 2,
+    "realVisualSlots": 74,
+    "motionVisualSlots": 32,
+    "uniqueRealSources": 52,
+    "counts": {
+      "px17629657": 2,
+      "px7639728": 2,
+      "px6573932": 1,
+      "nasa-extra-0": 2,
+      "px28916864": 2,
+      "px27608394": 2,
+      "px6723893": 2,
+      "px27608392": 2,
+      "px9010836": 2,
+      "px9318297": 2,
+      "nasa-rats": 1,
+      "px4360140": 2,
+      "teri": 1,
+      "px13831210": 2,
+      "px34162311": 2,
+      "px28782169": 1,
+      "nasa-sahara": 1,
+      "px33665977": 2,
+      "px8865223": 1,
+      "px6573930": 2,
+      "px8397874": 2,
+      "px6573938": 1,
+      "px4361415": 2,
+      "px28713590": 2,
+      "px17629832": 2,
+      "px37525438": 2,
+      "px19745264": 1,
+      "px19745259": 1,
+      "nasa-night": 1,
+      "nasa-red": 1,
+      "px10053336": 1,
+      "px29869528": 1,
+      "px33911366": 2,
+      "px36767962": 2,
+      "px4797159": 2,
+      "px36593776": 1,
+      "px36593798": 1,
+      "px36593695": 1,
+      "px36593795": 1,
+      "px8865609": 1,
+      "px4360139": 1,
+      "px33660369": 1,
+      "px33660358": 1,
+      "px11025493": 1,
+      "px33660356": 1,
+      "px33660380": 1,
+      "nasa-extra-1": 1,
+      "px11563618": 1,
+      "px11563682": 1,
+      "px41192503": 1,
+      "px31761651": 1,
+      "px27952578": 1
+    },
+    "note": "No real source used more than twice; motion slots replace unsupported or irrelevant filler. Exact narration synchronization awaits script."
   }
 }
