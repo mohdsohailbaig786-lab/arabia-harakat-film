@@ -1,6 +1,6 @@
 {
-  "version": "footage-56-collection",
-  "status": "Collection assembled; footage-first edit pending review",
+  "version": "footage-motion-screened-review-5",
+  "status": "63 audited sources; 52 active moving sources; 106 estimated editable visual slots. Owner review pending.",
   "narration": {
     "file": "geography-audio-01-2026-11-29.mp3",
     "source": "https://github.com/mohdsohailbaig786-lab/geography-audio",
@@ -552,12 +552,9 @@
       "height": 360,
       "label": "SAHARA / Taryn Elliott",
       "bytes": 607033,
-      "chapters": [
-        0,
-        3
-      ],
-      "visualScreening": "Watched: genuine moving dunes, no people or animals",
-      "activeInFilm": true
+      "chapters": [],
+      "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
+      "activeInFilm": false
     },
     {
       "id": "px17629657",
@@ -639,12 +636,9 @@
       "height": 360,
       "label": "ILLUSTRATIVE LANDSCAPE / Serg Alesenko",
       "bytes": 540283,
-      "chapters": [
-        3,
-        4
-      ],
-      "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "chapters": [],
+      "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
+      "activeInFilm": false
     },
     {
       "id": "px8865816",
@@ -661,12 +655,9 @@
       "height": 338,
       "label": "ILLUSTRATIVE LANDSCAPE / MART  PRODUCTION",
       "bytes": 735905,
-      "chapters": [
-        4,
-        13
-      ],
-      "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "chapters": [],
+      "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
+      "activeInFilm": false
     },
     {
       "id": "px8865223",
@@ -747,12 +738,9 @@
       "height": 338,
       "label": "ILLUSTRATIVE LANDSCAPE / MART  PRODUCTION",
       "bytes": 925972,
-      "chapters": [
-        4,
-        9
-      ],
-      "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "chapters": [],
+      "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
+      "activeInFilm": false
     },
     {
       "id": "px4361415",
@@ -812,11 +800,9 @@
       "height": 360,
       "label": "ILLUSTRATIVE LANDSCAPE / Scott Unfried",
       "bytes": 2338935,
-      "chapters": [
-        4
-      ],
-      "visualScreening": "Source metadata checked; full visual screening pending",
-      "activeInFilm": true
+      "chapters": [],
+      "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
+      "activeInFilm": false
     },
     {
       "id": "px10053336",
@@ -918,7 +904,9 @@
       "label": "ILLUSTRATIVE LANDSCAPE / ArtHouse Studio",
       "bytes": 1279569,
       "chapters": [
-        8
+        4,
+        8,
+        13
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
       "activeInFilm": true
@@ -939,7 +927,9 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Mikhail Nilov",
       "bytes": 590345,
       "chapters": [
-        8
+        4,
+        8,
+        9
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
       "activeInFilm": true
@@ -1165,7 +1155,6 @@
       "label": "ILLUSTRATIVE LANDSCAPE / Jazz Singh",
       "bytes": 2597907,
       "chapters": [
-        2,
         14
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
@@ -1208,10 +1197,7 @@
       "height": 360,
       "label": "GOBI / Adrien JACTA",
       "bytes": 951411,
-      "chapters": [
-        2,
-        14
-      ],
+      "chapters": [],
       "visualScreening": "EXCLUDED: watched near-static rocky landscape",
       "activeInFilm": false
     },
@@ -1360,7 +1346,10 @@
       "label": "NAMIBIA / Deon van Rooyen",
       "bytes": 2225130,
       "chapters": [
+        0,
+        1,
         2,
+        9,
         16
       ],
       "visualScreening": "Source metadata checked; full visual screening pending",
@@ -1626,13 +1615,9 @@
       "height": 338,
       "label": "ILLUSTRATIVE LANDSCAPE / kaboompics",
       "bytes": 502452,
-      "chapters": [
-        0,
-        1,
-        9
-      ],
-      "visualScreening": "Watched: close-up grains visibly blowing; fixed camera, real moving sand",
-      "activeInFilm": true
+      "chapters": [],
+      "visualScreening": "Excluded after full collection QA: movement too subtle for owner footage-first brief",
+      "activeInFilm": false
     },
     {
       "id": "nasa-sahara",
@@ -1742,13 +1727,132 @@
       ],
       "visualScreening": "Watched: 7–15 seconds equipment/mobility tests; original soundtrack/music excluded by muted video",
       "activeInFilm": true
+    },
+    {
+      "id": "px33273198",
+      "url": "https://videos.pexels.com/video-files/33273198/14174213_640_360_30fps.mp4",
+      "source": "https://www.pexels.com/video/serene-aerial-view-of-vast-desert-dunes-33273198/",
+      "title": "Serene Aerial View of Vast Desert Dunes",
+      "credit": "Walid Ahmad",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "start": 0.25,
+      "end": 12,
+      "duration": 17,
+      "width": 640,
+      "height": 360,
+      "label": "ILLUSTRATIVE / Walid Ahmad",
+      "bytes": 510721,
+      "activeInFilm": false,
+      "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
+      "chapters": []
+    },
+    {
+      "id": "px8498207",
+      "url": "https://videos.pexels.com/video-files/8498207/8498207-sd_640_360_24fps.mp4",
+      "source": "https://www.pexels.com/video/people-with-their-suv-in-a-desert-8498207/",
+      "title": "People with Their SUV in a Desert",
+      "credit": "Amir Hossein Forati",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "start": 0.25,
+      "end": 12,
+      "duration": 18,
+      "width": 640,
+      "height": 360,
+      "label": "ILLUSTRATIVE / Amir Hossein Forati",
+      "bytes": 1426782,
+      "activeInFilm": false,
+      "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
+      "chapters": []
+    },
+    {
+      "id": "px8865609",
+      "url": "https://videos.pexels.com/video-files/8865609/8865609-sd_426_240_25fps.mp4",
+      "source": "https://www.pexels.com/video/drone-footage-of-roads-built-on-a-desert-8865609/",
+      "title": "Drone Footage of Roads Built on a Desert",
+      "credit": "MART  PRODUCTION",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "start": 0.25,
+      "end": 12,
+      "duration": 21,
+      "width": 426,
+      "height": 240,
+      "label": "ILLUSTRATIVE / MART  PRODUCTION",
+      "bytes": 625226,
+      "activeInFilm": true,
+      "visualScreening": "Watched complete clip: continuous real camera sweep/pan; no graphic overlays",
+      "chapters": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "px3015516",
+      "url": "https://videos.pexels.com/video-files/3015516/3015516-sd_426_240_24fps.mp4",
+      "source": "https://www.pexels.com/video/aerial-view-of-a-landscape-at-sunset-3015516/",
+      "title": "Aerial View Of A Landscape At Sunset",
+      "credit": "Taryn Elliott",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "start": 0.25,
+      "end": 12,
+      "duration": 21,
+      "width": 426,
+      "height": 240,
+      "label": "ILLUSTRATIVE / Taryn Elliott",
+      "bytes": 895501,
+      "activeInFilm": false,
+      "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
+      "chapters": []
+    },
+    {
+      "id": "px37525438",
+      "url": "https://videos.pexels.com/video-files/37525438/15899534_640_360_30fps.mp4",
+      "source": "https://www.pexels.com/video/scenic-view-of-ouarzazate-s-red-clay-buildings-37525438/",
+      "title": "Scenic View of Ouarzazate's Red Clay Buildings",
+      "credit": "Fabio Le Saint",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "start": 0.25,
+      "end": 12,
+      "duration": 18,
+      "width": 640,
+      "height": 360,
+      "label": "ILLUSTRATIVE / Fabio Le Saint",
+      "bytes": 3623908,
+      "activeInFilm": true,
+      "visualScreening": "Watched complete clip: continuous real camera sweep/pan; no graphic overlays",
+      "chapters": [
+        4
+      ]
+    },
+    {
+      "id": "px7045895",
+      "url": "https://videos.pexels.com/video-files/7045895/7045895-sd_426_206_30fps.mp4",
+      "source": "https://www.pexels.com/video/footage-of-a-rough-surface-7045895/",
+      "title": "Footage of a Rough Surface",
+      "credit": "ROMAN ODINTSOV",
+      "license": "Pexels License",
+      "licenseURL": "https://www.pexels.com/license/",
+      "start": 0.25,
+      "end": 4.65,
+      "duration": 5,
+      "width": 426,
+      "height": 206,
+      "label": "ILLUSTRATIVE / ROMAN ODINTSOV",
+      "bytes": 251631,
+      "activeInFilm": false,
+      "visualScreening": "Watched complete clip: rejected near-static or overly subtle movement",
+      "chapters": []
     }
   ],
   "visualSlots": [
     {
       "start": 0,
       "chapter": 0,
-      "asset": "px5442713",
+      "asset": "px17629657",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
@@ -1792,7 +1896,7 @@
     {
       "start": 22,
       "chapter": 0,
-      "asset": "px4996615",
+      "asset": "px11563618",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
@@ -1858,7 +1962,7 @@
     {
       "start": 58,
       "chapter": 1,
-      "asset": "px4996615",
+      "asset": "px11563618",
       "in": 0.25,
       "crop": 1.07,
       "transition": "cut",
@@ -2012,7 +2116,7 @@
     {
       "start": 142,
       "chapter": 3,
-      "asset": "px5442713",
+      "asset": "px17629657",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
@@ -2067,7 +2171,7 @@
     {
       "start": 173.67,
       "chapter": 3,
-      "asset": "px16381940",
+      "asset": "px8865609",
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
@@ -2078,7 +2182,7 @@
     {
       "start": 180,
       "chapter": 4,
-      "asset": "px16381940",
+      "asset": "px8865609",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
@@ -2089,7 +2193,7 @@
     {
       "start": 186.11,
       "chapter": 4,
-      "asset": "px8865816",
+      "asset": "px6573930",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
@@ -2133,7 +2237,7 @@
     {
       "start": 210.56,
       "chapter": 4,
-      "asset": "px8865766",
+      "asset": "px8397874",
       "in": 0.25,
       "crop": 1.13,
       "transition": "sweep",
@@ -2166,7 +2270,7 @@
     {
       "start": 228.89,
       "chapter": 4,
-      "asset": "px16905150",
+      "asset": "px37525438",
       "in": 0.25,
       "crop": 1.13,
       "transition": "cut",
@@ -2364,7 +2468,7 @@
     {
       "start": 331,
       "chapter": 9,
-      "asset": "px4996615",
+      "asset": "px11563618",
       "in": 0.25,
       "crop": 1.07,
       "transition": "sweep",
@@ -2386,7 +2490,7 @@
     {
       "start": 343,
       "chapter": 9,
-      "asset": "px8865766",
+      "asset": "px8397874",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
@@ -2617,7 +2721,7 @@
     {
       "start": 464,
       "chapter": 13,
-      "asset": "px8865816",
+      "asset": "px6573930",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
@@ -2922,19 +3026,14 @@
     "auditSources": 57
   },
   "activeFootage": [
-    "px5442713",
     "px17629657",
     "px28782169",
     "px17629832",
-    "px16381940",
-    "px8865816",
     "px8865223",
     "px33665977",
     "px6573932",
-    "px8865766",
     "px4361415",
     "px6573938",
-    "px16905150",
     "px10053336",
     "px19745264",
     "px19745259",
@@ -2970,13 +3069,32 @@
     "px9010836",
     "px27952578",
     "px7639728",
-    "px4996615",
     "nasa-sahara",
     "nasa-night",
     "nasa-red",
     "teri",
     "nasa-extra-0",
     "nasa-extra-1",
-    "nasa-rats"
-  ]
+    "nasa-rats",
+    "px8865609",
+    "px37525438"
+  ],
+  "screening": {
+    "date": "2026-11-29",
+    "reel": "screening.html",
+    "excluded": [
+      "px5442713",
+      "px16381940",
+      "px8865816",
+      "px8865766",
+      "px16905150",
+      "px4360053",
+      "px4996615",
+      "px33273198",
+      "px8498207",
+      "px3015516",
+      "px7045895"
+    ],
+    "note": "Six weak original clips replaced; four of six new candidates rejected. Active count intentionally reduced rather than include near-static footage."
+  }
 }
