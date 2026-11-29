@@ -1,5 +1,5 @@
 {
-  "version": "deserts-script-review-7",
+  "version": "deserts-caption-review-7d",
   "status": "Collection audit retained; 52 real sources, each used at most twice, 74 footage slots and 32 original animated explanation slots. Narration script pending.",
   "narration": {
     "file": "geography-audio-01-2026-11-29.mp3",
@@ -2955,41 +2955,41 @@
     {
       "start": 387,
       "chapter": 11,
-      "asset": "px33911366",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "footage",
-      "relevance": "JAISALMER / THAR / Ex Route Adventures"
+      "kind": "motion-explainer",
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 392.43,
       "chapter": 11,
-      "asset": "px4797159",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "footage",
-      "relevance": "ILLUSTRATIVE LANDSCAPE / Amit Batra"
+      "kind": "motion-explainer",
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 397.86,
       "chapter": 11,
-      "asset": "px36767962",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "sweep",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "footage",
-      "relevance": "JAISALMER / THAR / In Old News LLC"
+      "kind": "motion-explainer",
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 403.29,
@@ -3252,7 +3252,7 @@
       "relevance": "Original animated topic explanation"
     },
     {
-      "start": 515.2,
+      "start": 514,
       "chapter": 14,
       "asset": null,
       "in": 0.25,
@@ -3265,7 +3265,7 @@
       "relevance": "Original animated topic explanation"
     },
     {
-      "start": 521.6,
+      "start": 521,
       "chapter": 14,
       "asset": "px10041486",
       "in": 0.25,
@@ -3332,28 +3332,28 @@
     {
       "start": 550.86,
       "chapter": 15,
-      "asset": "px33660380",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "footage",
-      "relevance": "ILLUSTRATIVE LANDSCAPE / K"
+      "kind": "motion-explainer",
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 556.57,
       "chapter": 15,
-      "asset": "nasa-extra-1",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "sweep",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "footage",
-      "relevance": "NASA ISS / AFRICA NIGHT CONTEXT"
+      "kind": "motion-explainer",
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 562.29,
@@ -3366,7 +3366,7 @@
       "subtitle": "",
       "subtitleVerified": true,
       "kind": "motion-explainer",
-      "relevance": "Original animated topic explanation"
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 568,
@@ -3423,7 +3423,7 @@
     {
       "start": 591.43,
       "chapter": 16,
-      "asset": "px13831210",
+      "asset": "px8150532",
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
@@ -3431,7 +3431,7 @@
       "subtitle": "",
       "subtitleVerified": true,
       "kind": "footage",
-      "relevance": "ILLUSTRATIVE LANDSCAPE / Diana Milena Rodriguez"
+      "relevance": "COASTAL FOG / ILLUSTRATIVE / ArtHouse Studio"
     },
     {
       "start": 597.29,
@@ -3449,20 +3449,20 @@
     {
       "start": 603.14,
       "chapter": 16,
-      "asset": "px8150532",
+      "asset": null,
       "in": 0.25,
       "crop": 1,
       "transition": "sweep",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "footage",
-      "relevance": "COASTAL FOG / ILLUSTRATIVE / ArtHouse Studio"
+      "kind": "motion-explainer",
+      "relevance": "Original animated schematic matching narration; not location footage"
     },
     {
       "start": 609,
       "chapter": 17,
-      "asset": "px27952578",
+      "asset": "px11563618",
       "in": 0.25,
       "crop": 1,
       "transition": "cut",
@@ -3470,29 +3470,29 @@
       "subtitle": "",
       "subtitleVerified": true,
       "kind": "footage",
-      "relevance": "ILLUSTRATIVE LANDSCAPE / Alex Moliski"
+      "relevance": "NAMIBIA / Deon van Rooyen"
     },
     {
       "start": 612.98,
       "chapter": 17,
-      "asset": null,
+      "asset": "px41192503",
       "in": 0.25,
       "crop": 1,
       "transition": "wipe",
       "graphic": "locator",
       "subtitle": "",
       "subtitleVerified": true,
-      "kind": "motion-explainer",
-      "relevance": "Original animated topic explanation"
+      "kind": "footage",
+      "relevance": "NAMIBIA / IRINA"
     }
   ],
   "delivery": {
     "pexelsStreamBytes": 69256702,
     "pexelsClipCount": 50,
     "realClipCount": 57,
-    "streaming": "Current/next clip only; 57 distinct real sources, no source assigned more than twice",
+    "streaming": "Current/next clip only; 54 distinct real sources, no source assigned more than twice",
     "limit": "Largest streamed source 5,512,763 bytes; complete remote collection plus existing local media exceeds 80 MB. Not all clips are exact named-desert locations; illustrative labels required.",
-    "activeRealClips": 57,
+    "activeRealClips": 54,
     "auditSources": 57
   },
   "activeFootage": [
@@ -3545,14 +3545,11 @@
     "px33660358",
     "px11025493",
     "px33660356",
-    "px33660380",
-    "nasa-extra-1",
     "px11563618",
     "px11563682",
     "px41192503",
-    "px31761651",
     "px8150532",
-    "px27952578"
+    "px31761651"
   ],
   "screening": {
     "date": "2026-11-29",
@@ -4840,7 +4837,7 @@
       "nasa-rats": 1,
       "px4360140": 2,
       "teri": 1,
-      "px13831210": 2,
+      "px13831210": 1,
       "px34162311": 2,
       "px28782169": 1,
       "nasa-sahara": 1,
@@ -4860,9 +4857,9 @@
       "px10053336": 1,
       "px29869528": 1,
       "px7469997": 1,
-      "px33911366": 2,
-      "px36767962": 2,
-      "px4797159": 2,
+      "px33911366": 1,
+      "px36767962": 1,
+      "px4797159": 1,
       "commons-godawan": 1,
       "px36593776": 1,
       "px36593798": 1,
@@ -4876,14 +4873,11 @@
       "px33660358": 1,
       "px11025493": 1,
       "px33660356": 1,
-      "px33660380": 1,
-      "nasa-extra-1": 1,
-      "px11563618": 1,
+      "px11563618": 2,
       "px11563682": 1,
-      "px41192503": 1,
-      "px31761651": 1,
+      "px41192503": 2,
       "px8150532": 1,
-      "px27952578": 1
+      "px31761651": 1
     }
   }
-}
+      }
