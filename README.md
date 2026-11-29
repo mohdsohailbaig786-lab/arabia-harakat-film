@@ -1,3 +1,9 @@
+# Review 8 — word-by-word karaoke subtitles
+
+The active word is highlighted gold on both the canvas export and mobile caption overlay. Previous words are white, upcoming words grey. Word timing is computed on demand from character-weighted cue duration, not detected from speech. It can run ahead or behind the narration. Adjust each cue start/end in the existing editor and CONFIG; global CONFIG.wordHighlight.offsetSeconds (also a UI control) advances or delays the highlight. Positive values advance it. No thousands of word timing entries or heavy font dependencies are added.
+
+All 155 verbatim cues, 106 visuals and 54 unique real clips remain unchanged; source assignments are still at most twice.
+
 # Current review 7d — subject correction
 
 106 editable visuals: **73 real-footage slots + 33 original animated explanation slots, 54 distinct active real sources, maximum two assignments per source**. Previous review counts below are historical.
