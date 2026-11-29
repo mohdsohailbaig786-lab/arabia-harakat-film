@@ -1,3 +1,16 @@
+# Review 6 — clip limit and phone subtitle repair
+
+Current plan: **106 slots = 74 real-footage slots + 32 animated explanation slots; 52 unique real sources, maximum two uses per source.** The source-level counts and slot starts are in collection.json / reuseAudit. Geographic footage is kept with its region; broad climate shots are marked illustrative. Salt-flat explanation uses original animation rather than mislabelled sand footage.
+
+## Narration subtitles pending script
+The existing summary lines are explicitly PLACEHOLDERS, not the words of the narration. Exact Roman Urdu subtitles require the owner narration script. Add individual `{start,end,text}` cues in `CONFIG.subtitleCues`; cues are independent of the 106 visual slots.
+
+Phone repair: removed remote Nastaliq font dependency; larger wrapped Arial/system-font canvas subtitles with solid backing; a separate 16px white-on-dark HTML subtitle overlay at widths up to 600px. Export includes the canvas subtitles.
+
+32 original animated explanations use moving parallax terrain, wind trails, thematic diagrams and a moving world-map layer. They are labelled illustrative, not real measured geographic data. This avoids repeating real clips more than twice when no suitable regional shot is available in the screened collection.
+
+All earlier review notes below are historical and superseded by these current counts. Full 616.96-second export remains unverified.
+
 # Desert film — motion-screened review 5
 
 Current audit: **63 candidate sources, 52 active real-video sources, 106 editable visual slots**. Seven former sources and four new candidates are excluded from playback for insufficient visible motion. The audit register retains them for transparency, not as usable collection claims.
